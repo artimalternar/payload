@@ -1,6 +1,6 @@
-import type { TextFieldServerComponent } from 'payload'
+import type { TextFieldServerComponent } from '@altenar/payload'
 
-import { TextField } from '@payloadcms/ui'
+import { TextField } from '@altenar-payloadcms/ui'
 
 export const CustomTextField: TextFieldServerComponent = ({ clientField, path }) => {
   return (

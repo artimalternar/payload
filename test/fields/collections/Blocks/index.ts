@@ -1,6 +1,6 @@
-import type { BlocksField, CollectionConfig } from 'payload'
+import type { BlocksField, CollectionConfig } from '@altenar/payload'
 
-import { slateEditor } from '@payloadcms/richtext-slate'
+import { slateEditor } from '@altenar-payloadcms/richtext-slate'
 
 import { blockFieldsSlug, textFieldsSlug } from '../../slugs.js'
 import { getBlocksFieldSeedData } from './shared.js'

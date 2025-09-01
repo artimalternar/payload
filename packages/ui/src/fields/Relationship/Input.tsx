@@ -1,8 +1,8 @@
 'use client'
-import type { FilterOptionsResult, PaginatedDocs, ValueWithRelation, Where } from 'payload'
+import type { FilterOptionsResult, PaginatedDocs, ValueWithRelation, Where } from '@altenar/payload'
 
 import { dequal } from 'dequal/lite'
-import { formatAdminURL, wordBoundariesRegex } from 'payload/shared'
+import { formatAdminURL, wordBoundariesRegex } from '@altenar/payload/shared'
 import * as qs from 'qs-esm'
 import React, { useCallback, useEffect, useMemo, useReducer, useRef, useState } from 'react'
 

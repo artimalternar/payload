@@ -3,7 +3,7 @@ import type {
   CollectionBeforeOperationHook,
   CollectionConfig,
   Config,
-} from 'payload'
+} from '@altenar/payload'
 
 import type { CollectionOverride, ImportExportPluginConfig } from './types.js'
 
@@ -31,7 +31,7 @@ export const getExportCollection = ({
     admin: {
       components: {
         edit: {
-          SaveButton: '@payloadcms/plugin-import-export/rsc#ExportSaveButton',
+          SaveButton: '@altenar-payloadcms/plugin-import-export/rsc#ExportSaveButton',
         },
       },
       custom: {

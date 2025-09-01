@@ -1,4 +1,4 @@
-import { isReactServerComponentOrFunction, serverProps } from 'payload/shared'
+import { isReactServerComponentOrFunction, serverProps } from '@altenar/payload/shared'
 import React from 'react'
 
 /**

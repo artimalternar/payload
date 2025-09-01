@@ -1,7 +1,7 @@
 import type { Page } from '@playwright/test'
 
 import { expect, test } from '@playwright/test'
-import { mapAsync } from 'payload'
+import { mapAsync } from '@altenar/payload'
 import * as qs from 'qs-esm'
 
 import type { Config, Geo, Post } from '../../payload-types.js'
@@ -45,7 +45,7 @@ import { toggleColumn, waitForColumnInURL } from 'helpers/e2e/toggleColumn.js'
 import { openDocDrawer } from 'helpers/e2e/toggleDocDrawer.js'
 import { closeListDrawer } from 'helpers/e2e/toggleListDrawer.js'
 import path from 'path'
-import { wait } from 'payload/shared'
+import { wait } from '@altenar/payload/shared'
 import { fileURLToPath } from 'url'
 
 import type { PayloadTestSDK } from '../../../helpers/sdk/index.js'

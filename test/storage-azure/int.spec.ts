@@ -1,5 +1,5 @@
 import type { ContainerClient } from '@azure/storage-blob'
-import type { CollectionSlug, Payload } from 'payload'
+import type { CollectionSlug, Payload } from '@altenar/payload'
 
 import { BlobServiceClient } from '@azure/storage-blob'
 import path from 'path'
@@ -16,7 +16,7 @@ const dirname = path.dirname(filename)
 let restClient: NextRESTClient
 let payload: Payload
 
-describe('@payloadcms/storage-azure', () => {
+describe('@altenar-payloadcms/storage-azure', () => {
   let TEST_CONTAINER: string
   let client: ContainerClient
 

@@ -1,13 +1,13 @@
 'use client'
 
-import type { groupNavItems } from '@payloadcms/ui/shared'
-import type { NavPreferences } from 'payload'
+import type { groupNavItems } from '@altenar-payloadcms/ui/shared'
+import type { NavPreferences } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
-import { BrowseByFolderButton, Link, NavGroup, useConfig, useTranslation } from '@payloadcms/ui'
-import { EntityType } from '@payloadcms/ui/shared'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { BrowseByFolderButton, Link, NavGroup, useConfig, useTranslation } from '@altenar-payloadcms/ui'
+import { EntityType } from '@altenar-payloadcms/ui/shared'
 import { usePathname } from 'next/navigation.js'
-import { formatAdminURL } from 'payload/shared'
+import { formatAdminURL } from '@altenar/payload/shared'
 import React, { Fragment } from 'react'
 
 const baseClass = 'nav'

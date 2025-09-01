@@ -2,9 +2,9 @@ import { fileURLToPath } from 'node:url'
 import path from 'path'
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
-import type { SanitizedConfig } from 'payload'
+import type { SanitizedConfig } from '@altenar/payload'
 
-import { APIError } from 'payload'
+import { APIError } from '@altenar/payload'
 
 import { buildConfigWithDefaults } from '../buildConfigWithDefaults.js'
 import { AfterOperationCollection } from './collections/AfterOperation/index.js'

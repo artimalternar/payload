@@ -1,5 +1,5 @@
 'use client'
-import type { RowFieldClientComponent } from 'payload'
+import type { RowFieldClientComponent } from '@altenar/payload'
 
 import React from 'react'
 

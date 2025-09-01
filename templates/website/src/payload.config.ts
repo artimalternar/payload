@@ -1,9 +1,9 @@
 // storage-adapter-import-placeholder
-import { mongooseAdapter } from '@payloadcms/db-mongodb' // database-adapter-import
+import { mongooseAdapter } from '@altenar-payloadcms/db-mongodb' // database-adapter-import
 
 import sharp from 'sharp' // sharp-import
 import path from 'path'
-import { buildConfig, PayloadRequest } from 'payload'
+import { buildConfig, PayloadRequest } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import { Categories } from './collections/Categories'

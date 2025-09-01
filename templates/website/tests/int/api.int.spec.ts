@@ -1,4 +1,4 @@
-import { getPayload, Payload } from 'payload'
+import { getPayload, Payload } from '@altenar/payload'
 import config from '@/payload.config'
 
 import { describe, it, beforeAll, expect } from 'vitest'

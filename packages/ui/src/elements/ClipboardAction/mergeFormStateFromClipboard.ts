@@ -1,4 +1,4 @@
-import type { FieldState, FormState } from 'payload'
+import type { FieldState, FormState } from '@altenar/payload'
 
 import type { ClipboardPasteData } from './types.js'
 

@@ -1,12 +1,12 @@
 import type { BrowserContext, Page } from '@playwright/test'
-import type { TypeWithID } from 'payload'
+import type { TypeWithID } from '@altenar/payload'
 
 import { expect, test } from '@playwright/test'
 import { devUser } from 'credentials.js'
 import { openDocControls } from 'helpers/e2e/openDocControls.js'
 import { openNav } from 'helpers/e2e/toggleNav.js'
 import path from 'path'
-import { wait } from 'payload/shared'
+import { wait } from '@altenar/payload/shared'
 import { fileURLToPath } from 'url'
 
 import type { PayloadTestSDK } from '../helpers/sdk/index.js'
@@ -493,7 +493,7 @@ describe('Access Control', () => {
         await addDocButton.click()
         const documentDrawer2 = page.locator('[id^=doc-drawer_user-restricted-collection_1_]')
         await expect(documentDrawer2).toBeVisible()
-        await documentDrawer2.locator('#field-name').fill('dev@payloadcms.com')
+        await documentDrawer2.locator('#field-name').fill('payloadcms-dev@altenar.com')
         await documentDrawer2.locator('#action-save').click()
         await expect(page.locator('.payload-toast-container')).toContainText('successfully')
         await expect(documentDrawer2.locator('#field-name')).toBeEnabled()
@@ -505,7 +505,7 @@ describe('Access Control', () => {
         await payload.updateGlobal({
           slug: userRestrictedGlobalSlug,
           data: {
-            name: 'dev@payloadcms.com',
+            name: 'payloadcms-dev@altenar.com',
           },
         })
 

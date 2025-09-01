@@ -1,68 +1,68 @@
-import type { RequiredDataFromCollection } from 'payload/types'
+import type { RequiredDataFromCollection } from "@altenar/payload/types";
 
-import type { ArrayField } from '../../payload-types.js'
+import type { ArrayField } from "../../payload-types.js";
 
 export const arrayDoc: RequiredDataFromCollection<ArrayField> = {
   arrayWithMinRows: [
     {
-      text: 'first row',
+      text: "first row",
     },
     {
-      text: 'second row',
+      text: "second row",
     },
   ],
   collapsedArray: [
     {
-      text: 'initialize collapsed',
+      text: "initialize collapsed",
     },
   ],
   items: [
     {
-      text: 'first row',
+      text: "first row",
     },
     {
-      text: 'second row',
+      text: "second row",
     },
     {
-      text: 'third row',
+      text: "third row",
     },
     {
-      text: 'fourth row',
+      text: "fourth row",
     },
     {
-      text: 'fifth row',
+      text: "fifth row",
     },
     {
-      text: 'sixth row',
+      text: "sixth row",
     },
   ],
-  title: 'array doc 1',
-}
+  title: "array doc 1",
+};
 
 export const anotherArrayDoc: RequiredDataFromCollection<ArrayField> = {
   arrayWithMinRows: [
     {
-      text: 'first row',
+      text: "first row",
     },
     {
-      text: 'second row',
+      text: "second row",
     },
   ],
   collapsedArray: [
     {
-      text: 'initialize collapsed',
+      text: "initialize collapsed",
     },
   ],
   items: [
     {
-      text: 'first row',
+      text: "first row",
     },
     {
-      text: 'second row',
+      text: "second row",
     },
     {
-      text: 'third row',
+      text: "third row",
     },
   ],
-  title: 'array doc 2',
-}
+  title: "array doc 2",
+};

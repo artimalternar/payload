@@ -1,4 +1,4 @@
-import { addSelectGenericsToGeneratedTypes } from './addSelectGenericsToGeneretedTypes.js'
+import { addSelectGenericsToGeneratedTypes } from "./addSelectGenericsToGeneretedTypes.js";
 
 const INPUT_AND_OUTPUT = [
   {
@@ -271,8 +271,8 @@ export interface Auth {
 }
 
 
-declare module 'payload' {
-  // @ts-ignore 
+declare module '@altenar/payload' {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }
 `,
@@ -545,22 +545,22 @@ export interface Auth {
 }
 
 
-declare module 'payload' {
-  // @ts-ignore 
+declare module '@altenar/payload' {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }
 `,
   },
-]
+];
 
-describe('addSelectGenericsToGeneratedTypes', () => {
-  it('should match return of given input with output', () => {
+describe("addSelectGenericsToGeneratedTypes", () => {
+  it("should match return of given input with output", () => {
     for (const { input, output } of INPUT_AND_OUTPUT) {
       expect(
         addSelectGenericsToGeneratedTypes({
           compiledGeneratedTypes: input,
-        }),
-      ).toStrictEqual(output)
+        })
+      ).toStrictEqual(output);
     }
-  })
-})
+  });
+});

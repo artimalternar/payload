@@ -15,9 +15,9 @@
     "start": "cross-env NODE_OPTIONS=--no-deprecation next start"
   },
   "dependencies": {
-    "@payloadcms/db-mongodb": "latest",
-    "@payloadcms/next": "latest",
-    "@payloadcms/richtext-lexical": "latest",
+    "@altenar-payloadcms/db-mongodb": "latest",
+    "@altenar-payloadcms/next": "latest",
+    "@altenar-payloadcms/richtext-lexical": "latest",
     "cross-env": "^7.0.3",
     "graphql": "^16.9.0",
     "next": "^15.2.3",
@@ -27,7 +27,7 @@
     "sharp": "0.32.6"
   },
   "devDependencies": {
-    "@payloadcms/graphql": "latest",
+    "@altenar-payloadcms/graphql": "latest",
     "@types/node": "^20.11.25",
     "@types/react": "19.0.1",
     "@types/react-dom": "19.0.1",

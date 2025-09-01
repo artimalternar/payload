@@ -1,11 +1,11 @@
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 import {
   defaultEditorFeatures,
   FixedToolbarFeature,
   lexicalEditor,
   RelationshipFeature,
-} from '@payloadcms/richtext-lexical'
+} from '@altenar-payloadcms/richtext-lexical'
 
 import { lexicalRelationshipFieldsSlug } from '../../slugs.js'
 

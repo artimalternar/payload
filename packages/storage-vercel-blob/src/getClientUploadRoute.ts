@@ -1,7 +1,7 @@
-import type { PayloadHandler, PayloadRequest, UploadCollectionSlug } from 'payload'
+import type { PayloadHandler, PayloadRequest, UploadCollectionSlug } from '@altenar/payload'
 
 import { handleUpload, type HandleUploadBody } from '@vercel/blob/client'
-import { APIError, Forbidden } from 'payload'
+import { APIError, Forbidden } from '@altenar/payload'
 
 type Args = {
   access?: (args: {

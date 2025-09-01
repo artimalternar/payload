@@ -13,53 +13,53 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji";
 
 export interface Config {
   auth: {
@@ -71,14 +71,14 @@ export interface Config {
     pages: Page;
     posts: Post;
     ssr: Ssr;
-    'ssr-autosave': SsrAutosave;
+    "ssr-autosave": SsrAutosave;
     tenants: Tenant;
     categories: Category;
     media: Media;
-    'collection-level-config': CollectionLevelConfig;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "collection-level-config": CollectionLevelConfig;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
@@ -86,14 +86,22 @@ export interface Config {
     pages: PagesSelect<false> | PagesSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
     ssr: SsrSelect<false> | SsrSelect<true>;
-    'ssr-autosave': SsrAutosaveSelect<false> | SsrAutosaveSelect<true>;
+    "ssr-autosave": SsrAutosaveSelect<false> | SsrAutosaveSelect<true>;
     tenants: TenantsSelect<false> | TenantsSelect<true>;
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
-    'collection-level-config': CollectionLevelConfigSelect<false> | CollectionLevelConfigSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "collection-level-config":
+      | CollectionLevelConfigSelect<false>
+      | CollectionLevelConfigSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
@@ -106,9 +114,9 @@ export interface Config {
     header: HeaderSelect<false> | HeaderSelect<true>;
     footer: FooterSelect<false> | FooterSelect<true>;
   };
-  locale: 'en' | 'es';
+  locale: "en" | "es";
   user: User & {
-    collection: 'users';
+    collection: "users";
   };
   jobs: {
     tasks: unknown;
@@ -167,7 +175,7 @@ export interface Page {
   tenant?: (string | null) | Tenant;
   title: string;
   hero: {
-    type: 'none' | 'highImpact' | 'lowImpact';
+    type: "none" | "highImpact" | "lowImpact";
     richText?:
       | {
           [k: string]: unknown;
@@ -187,15 +195,15 @@ export interface Page {
             links?:
               | {
                   link: {
-                    type?: ('reference' | 'custom') | null;
+                    type?: ("reference" | "custom") | null;
                     newTab?: boolean | null;
                     reference?:
                       | ({
-                          relationTo: 'posts';
+                          relationTo: "posts";
                           value: string | Post;
                         } | null)
                       | ({
-                          relationTo: 'pages';
+                          relationTo: "pages";
                           value: string | Page;
                         } | null);
                     url?: string | null;
@@ -203,20 +211,20 @@ export interface Page {
                     /**
                      * Choose how the link should be rendered.
                      */
-                    appearance?: ('primary' | 'secondary') | null;
+                    appearance?: ("primary" | "secondary") | null;
                   };
                   id?: string | null;
                 }[]
               | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'cta';
+            blockType: "cta";
           }
         | {
             invertBackground?: boolean | null;
             columns?:
               | {
-                  size?: ('oneThird' | 'half' | 'twoThirds' | 'full') | null;
+                  size?: ("oneThird" | "half" | "twoThirds" | "full") | null;
                   richText?:
                     | {
                         [k: string]: unknown;
@@ -224,15 +232,15 @@ export interface Page {
                     | null;
                   enableLink?: boolean | null;
                   link?: {
-                    type?: ('reference' | 'custom') | null;
+                    type?: ("reference" | "custom") | null;
                     newTab?: boolean | null;
                     reference?:
                       | ({
-                          relationTo: 'posts';
+                          relationTo: "posts";
                           value: string | Post;
                         } | null)
                       | ({
-                          relationTo: 'pages';
+                          relationTo: "pages";
                           value: string | Page;
                         } | null);
                     url?: string | null;
@@ -240,22 +248,22 @@ export interface Page {
                     /**
                      * Choose how the link should be rendered.
                      */
-                    appearance?: ('default' | 'primary' | 'secondary') | null;
+                    appearance?: ("default" | "primary" | "secondary") | null;
                   };
                   id?: string | null;
                 }[]
               | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'content';
+            blockType: "content";
           }
         | {
             invertBackground?: boolean | null;
-            position?: ('default' | 'fullscreen') | null;
+            position?: ("default" | "fullscreen") | null;
             media: string | Media;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'mediaBlock';
+            blockType: "mediaBlock";
           }
         | {
             introContent?:
@@ -263,13 +271,13 @@ export interface Page {
                   [k: string]: unknown;
                 }[]
               | null;
-            populateBy?: ('collection' | 'selection') | null;
-            relationTo?: 'posts' | null;
+            populateBy?: ("collection" | "selection") | null;
+            relationTo?: "posts" | null;
             categories?: (string | Category)[] | null;
             limit?: number | null;
             selectedDocs?:
               | {
-                  relationTo: 'posts';
+                  relationTo: "posts";
                   value: string | Post;
                 }[]
               | null;
@@ -278,7 +286,7 @@ export interface Page {
              */
             populatedDocs?:
               | {
-                  relationTo: 'posts';
+                  relationTo: "posts";
                   value: string | Post;
                 }[]
               | null;
@@ -288,7 +296,7 @@ export interface Page {
             populatedDocsTotal?: number | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'archive';
+            blockType: "archive";
           }
       )[]
     | null;
@@ -307,8 +315,8 @@ export interface Page {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -318,12 +326,12 @@ export interface Page {
   relationshipMonoHasOne?: (string | null) | Post;
   relationshipMonoHasMany?: (string | Post)[] | null;
   relationshipPolyHasOne?: {
-    relationTo: 'posts';
+    relationTo: "posts";
     value: string | Post;
   } | null;
   relationshipPolyHasMany?:
     | {
-        relationTo: 'posts';
+        relationTo: "posts";
         value: string | Post;
       }[]
     | null;
@@ -338,8 +346,15 @@ export interface Page {
               version: number;
               [k: string]: unknown;
             }[];
-            direction: ('ltr' | 'rtl') | null;
-            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            direction: ("ltr" | "rtl") | null;
+            format:
+              | "left"
+              | "start"
+              | "center"
+              | "right"
+              | "end"
+              | "justify"
+              | "";
             indent: number;
             version: number;
           };
@@ -348,12 +363,12 @@ export interface Page {
         relationshipInArrayMonoHasOne?: (string | null) | Post;
         relationshipInArrayMonoHasMany?: (string | Post)[] | null;
         relationshipInArrayPolyHasOne?: {
-          relationTo: 'posts';
+          relationTo: "posts";
           value: string | Post;
         } | null;
         relationshipInArrayPolyHasMany?:
           | {
-              relationTo: 'posts';
+              relationTo: "posts";
               value: string | Post;
             }[]
           | null;
@@ -411,7 +426,7 @@ export interface Post {
   tenant?: (string | null) | Tenant;
   title: string;
   hero: {
-    type: 'none' | 'highImpact' | 'lowImpact';
+    type: "none" | "highImpact" | "lowImpact";
     richText?:
       | {
           [k: string]: unknown;
@@ -431,15 +446,15 @@ export interface Post {
             links?:
               | {
                   link: {
-                    type?: ('reference' | 'custom') | null;
+                    type?: ("reference" | "custom") | null;
                     newTab?: boolean | null;
                     reference?:
                       | ({
-                          relationTo: 'posts';
+                          relationTo: "posts";
                           value: string | Post;
                         } | null)
                       | ({
-                          relationTo: 'pages';
+                          relationTo: "pages";
                           value: string | Page;
                         } | null);
                     url?: string | null;
@@ -447,20 +462,20 @@ export interface Post {
                     /**
                      * Choose how the link should be rendered.
                      */
-                    appearance?: ('primary' | 'secondary') | null;
+                    appearance?: ("primary" | "secondary") | null;
                   };
                   id?: string | null;
                 }[]
               | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'cta';
+            blockType: "cta";
           }
         | {
             invertBackground?: boolean | null;
             columns?:
               | {
-                  size?: ('oneThird' | 'half' | 'twoThirds' | 'full') | null;
+                  size?: ("oneThird" | "half" | "twoThirds" | "full") | null;
                   richText?:
                     | {
                         [k: string]: unknown;
@@ -468,15 +483,15 @@ export interface Post {
                     | null;
                   enableLink?: boolean | null;
                   link?: {
-                    type?: ('reference' | 'custom') | null;
+                    type?: ("reference" | "custom") | null;
                     newTab?: boolean | null;
                     reference?:
                       | ({
-                          relationTo: 'posts';
+                          relationTo: "posts";
                           value: string | Post;
                         } | null)
                       | ({
-                          relationTo: 'pages';
+                          relationTo: "pages";
                           value: string | Page;
                         } | null);
                     url?: string | null;
@@ -484,22 +499,22 @@ export interface Post {
                     /**
                      * Choose how the link should be rendered.
                      */
-                    appearance?: ('default' | 'primary' | 'secondary') | null;
+                    appearance?: ("default" | "primary" | "secondary") | null;
                   };
                   id?: string | null;
                 }[]
               | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'content';
+            blockType: "content";
           }
         | {
             invertBackground?: boolean | null;
-            position?: ('default' | 'fullscreen') | null;
+            position?: ("default" | "fullscreen") | null;
             media: string | Media;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'mediaBlock';
+            blockType: "mediaBlock";
           }
         | {
             introContent?:
@@ -507,13 +522,13 @@ export interface Post {
                   [k: string]: unknown;
                 }[]
               | null;
-            populateBy?: ('collection' | 'selection') | null;
-            relationTo?: 'posts' | null;
+            populateBy?: ("collection" | "selection") | null;
+            relationTo?: "posts" | null;
             categories?: (string | Category)[] | null;
             limit?: number | null;
             selectedDocs?:
               | {
-                  relationTo: 'posts';
+                  relationTo: "posts";
                   value: string | Post;
                 }[]
               | null;
@@ -522,7 +537,7 @@ export interface Post {
              */
             populatedDocs?:
               | {
-                  relationTo: 'posts';
+                  relationTo: "posts";
                   value: string | Post;
                 }[]
               | null;
@@ -532,7 +547,7 @@ export interface Post {
             populatedDocsTotal?: number | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'archive';
+            blockType: "archive";
           }
       )[]
     | null;
@@ -567,7 +582,7 @@ export interface Ssr {
   tenant?: (string | null) | Tenant;
   title: string;
   hero: {
-    type: 'none' | 'highImpact' | 'lowImpact';
+    type: "none" | "highImpact" | "lowImpact";
     richText?:
       | {
           [k: string]: unknown;
@@ -587,15 +602,15 @@ export interface Ssr {
             links?:
               | {
                   link: {
-                    type?: ('reference' | 'custom') | null;
+                    type?: ("reference" | "custom") | null;
                     newTab?: boolean | null;
                     reference?:
                       | ({
-                          relationTo: 'posts';
+                          relationTo: "posts";
                           value: string | Post;
                         } | null)
                       | ({
-                          relationTo: 'pages';
+                          relationTo: "pages";
                           value: string | Page;
                         } | null);
                     url?: string | null;
@@ -603,20 +618,20 @@ export interface Ssr {
                     /**
                      * Choose how the link should be rendered.
                      */
-                    appearance?: ('primary' | 'secondary') | null;
+                    appearance?: ("primary" | "secondary") | null;
                   };
                   id?: string | null;
                 }[]
               | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'cta';
+            blockType: "cta";
           }
         | {
             invertBackground?: boolean | null;
             columns?:
               | {
-                  size?: ('oneThird' | 'half' | 'twoThirds' | 'full') | null;
+                  size?: ("oneThird" | "half" | "twoThirds" | "full") | null;
                   richText?:
                     | {
                         [k: string]: unknown;
@@ -624,15 +639,15 @@ export interface Ssr {
                     | null;
                   enableLink?: boolean | null;
                   link?: {
-                    type?: ('reference' | 'custom') | null;
+                    type?: ("reference" | "custom") | null;
                     newTab?: boolean | null;
                     reference?:
                       | ({
-                          relationTo: 'posts';
+                          relationTo: "posts";
                           value: string | Post;
                         } | null)
                       | ({
-                          relationTo: 'pages';
+                          relationTo: "pages";
                           value: string | Page;
                         } | null);
                     url?: string | null;
@@ -640,22 +655,22 @@ export interface Ssr {
                     /**
                      * Choose how the link should be rendered.
                      */
-                    appearance?: ('default' | 'primary' | 'secondary') | null;
+                    appearance?: ("default" | "primary" | "secondary") | null;
                   };
                   id?: string | null;
                 }[]
               | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'content';
+            blockType: "content";
           }
         | {
             invertBackground?: boolean | null;
-            position?: ('default' | 'fullscreen') | null;
+            position?: ("default" | "fullscreen") | null;
             media: string | Media;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'mediaBlock';
+            blockType: "mediaBlock";
           }
         | {
             introContent?:
@@ -663,13 +678,13 @@ export interface Ssr {
                   [k: string]: unknown;
                 }[]
               | null;
-            populateBy?: ('collection' | 'selection') | null;
-            relationTo?: 'posts' | null;
+            populateBy?: ("collection" | "selection") | null;
+            relationTo?: "posts" | null;
             categories?: (string | Category)[] | null;
             limit?: number | null;
             selectedDocs?:
               | {
-                  relationTo: 'posts';
+                  relationTo: "posts";
                   value: string | Post;
                 }[]
               | null;
@@ -678,7 +693,7 @@ export interface Ssr {
              */
             populatedDocs?:
               | {
-                  relationTo: 'posts';
+                  relationTo: "posts";
                   value: string | Post;
                 }[]
               | null;
@@ -688,7 +703,7 @@ export interface Ssr {
             populatedDocsTotal?: number | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'archive';
+            blockType: "archive";
           }
       )[]
     | null;
@@ -710,7 +725,7 @@ export interface SsrAutosave {
   tenant?: (string | null) | Tenant;
   title: string;
   hero: {
-    type: 'none' | 'highImpact' | 'lowImpact';
+    type: "none" | "highImpact" | "lowImpact";
     richText?:
       | {
           [k: string]: unknown;
@@ -730,15 +745,15 @@ export interface SsrAutosave {
             links?:
               | {
                   link: {
-                    type?: ('reference' | 'custom') | null;
+                    type?: ("reference" | "custom") | null;
                     newTab?: boolean | null;
                     reference?:
                       | ({
-                          relationTo: 'posts';
+                          relationTo: "posts";
                           value: string | Post;
                         } | null)
                       | ({
-                          relationTo: 'pages';
+                          relationTo: "pages";
                           value: string | Page;
                         } | null);
                     url?: string | null;
@@ -746,20 +761,20 @@ export interface SsrAutosave {
                     /**
                      * Choose how the link should be rendered.
                      */
-                    appearance?: ('primary' | 'secondary') | null;
+                    appearance?: ("primary" | "secondary") | null;
                   };
                   id?: string | null;
                 }[]
               | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'cta';
+            blockType: "cta";
           }
         | {
             invertBackground?: boolean | null;
             columns?:
               | {
-                  size?: ('oneThird' | 'half' | 'twoThirds' | 'full') | null;
+                  size?: ("oneThird" | "half" | "twoThirds" | "full") | null;
                   richText?:
                     | {
                         [k: string]: unknown;
@@ -767,15 +782,15 @@ export interface SsrAutosave {
                     | null;
                   enableLink?: boolean | null;
                   link?: {
-                    type?: ('reference' | 'custom') | null;
+                    type?: ("reference" | "custom") | null;
                     newTab?: boolean | null;
                     reference?:
                       | ({
-                          relationTo: 'posts';
+                          relationTo: "posts";
                           value: string | Post;
                         } | null)
                       | ({
-                          relationTo: 'pages';
+                          relationTo: "pages";
                           value: string | Page;
                         } | null);
                     url?: string | null;
@@ -783,22 +798,22 @@ export interface SsrAutosave {
                     /**
                      * Choose how the link should be rendered.
                      */
-                    appearance?: ('default' | 'primary' | 'secondary') | null;
+                    appearance?: ("default" | "primary" | "secondary") | null;
                   };
                   id?: string | null;
                 }[]
               | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'content';
+            blockType: "content";
           }
         | {
             invertBackground?: boolean | null;
-            position?: ('default' | 'fullscreen') | null;
+            position?: ("default" | "fullscreen") | null;
             media: string | Media;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'mediaBlock';
+            blockType: "mediaBlock";
           }
         | {
             introContent?:
@@ -806,13 +821,13 @@ export interface SsrAutosave {
                   [k: string]: unknown;
                 }[]
               | null;
-            populateBy?: ('collection' | 'selection') | null;
-            relationTo?: 'posts' | null;
+            populateBy?: ("collection" | "selection") | null;
+            relationTo?: "posts" | null;
             categories?: (string | Category)[] | null;
             limit?: number | null;
             selectedDocs?:
               | {
-                  relationTo: 'posts';
+                  relationTo: "posts";
                   value: string | Post;
                 }[]
               | null;
@@ -821,7 +836,7 @@ export interface SsrAutosave {
              */
             populatedDocs?:
               | {
-                  relationTo: 'posts';
+                  relationTo: "posts";
                   value: string | Post;
                 }[]
               | null;
@@ -831,7 +846,7 @@ export interface SsrAutosave {
             populatedDocsTotal?: number | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'archive';
+            blockType: "archive";
           }
       )[]
     | null;
@@ -842,7 +857,7 @@ export interface SsrAutosave {
   };
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * Live Preview is enabled on this collection's own config, not the root config.
@@ -864,44 +879,44 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null)
     | ({
-        relationTo: 'pages';
+        relationTo: "pages";
         value: string | Page;
       } | null)
     | ({
-        relationTo: 'posts';
+        relationTo: "posts";
         value: string | Post;
       } | null)
     | ({
-        relationTo: 'ssr';
+        relationTo: "ssr";
         value: string | Ssr;
       } | null)
     | ({
-        relationTo: 'ssr-autosave';
+        relationTo: "ssr-autosave";
         value: string | SsrAutosave;
       } | null)
     | ({
-        relationTo: 'tenants';
+        relationTo: "tenants";
         value: string | Tenant;
       } | null)
     | ({
-        relationTo: 'categories';
+        relationTo: "categories";
         value: string | Category;
       } | null)
     | ({
-        relationTo: 'media';
+        relationTo: "media";
         value: string | Media;
       } | null)
     | ({
-        relationTo: 'collection-level-config';
+        relationTo: "collection-level-config";
         value: string | CollectionLevelConfig;
       } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   updatedAt: string;
@@ -914,7 +929,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: string;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   key?: string | null;
@@ -1479,15 +1494,15 @@ export interface Header {
   navItems?:
     | {
         link: {
-          type?: ('reference' | 'custom') | null;
+          type?: ("reference" | "custom") | null;
           newTab?: boolean | null;
           reference?:
             | ({
-                relationTo: 'posts';
+                relationTo: "posts";
                 value: string | Post;
               } | null)
             | ({
-                relationTo: 'pages';
+                relationTo: "pages";
                 value: string | Page;
               } | null);
           url?: string | null;
@@ -1495,7 +1510,7 @@ export interface Header {
           /**
            * Choose how the link should be rendered.
            */
-          appearance?: ('default' | 'primary' | 'secondary') | null;
+          appearance?: ("default" | "primary" | "secondary") | null;
         };
         id?: string | null;
       }[]
@@ -1512,15 +1527,15 @@ export interface Footer {
   navItems?:
     | {
         link: {
-          type?: ('reference' | 'custom') | null;
+          type?: ("reference" | "custom") | null;
           newTab?: boolean | null;
           reference?:
             | ({
-                relationTo: 'posts';
+                relationTo: "posts";
                 value: string | Post;
               } | null)
             | ({
-                relationTo: 'pages';
+                relationTo: "pages";
                 value: string | Page;
               } | null);
           url?: string | null;
@@ -1528,7 +1543,7 @@ export interface Footer {
           /**
            * Choose how the link should be rendered.
            */
-          appearance?: ('default' | 'primary' | 'secondary') | null;
+          appearance?: ("default" | "primary" | "secondary") | null;
         };
         id?: string | null;
       }[]
@@ -1592,8 +1607,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

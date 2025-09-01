@@ -1,7 +1,7 @@
 import type { SerializedEditorState, SerializedLexicalNode } from 'lexical'
-import type { Payload, PayloadRequest } from 'payload'
+import type { Payload, PayloadRequest } from '@altenar/payload'
 
-import { createLocalReq } from 'payload'
+import { createLocalReq } from '@altenar/payload'
 
 import type { HTMLConverter, SerializedLexicalNodeWithParent } from './types.js'
 

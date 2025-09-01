@@ -18,7 +18,7 @@ The Group Field allows [Fields](./overview) to be nested under a common property
 To add a Group Field, set the `type` to `group` in your [Field Config](./overview):
 
 ```ts
-import type { Field } from 'payload'
+import type { Field } from '@altenar/payload'
 
 export const MyGroupField: Field = {
   // ...
@@ -58,7 +58,7 @@ _\* An asterisk denotes that a property is required._
 To customize the appearance and behavior of the Group Field in the [Admin Panel](../admin/overview), you can use the `admin` option:
 
 ```ts
-import type { Field } from 'payload'
+import type { Field } from '@altenar/payload'
 
 export const MyGroupField: Field = {
   // ...
@@ -80,7 +80,7 @@ The Group Field inherits all of the default admin options from the base [Field A
 `collections/ExampleCollection.ts`
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const ExampleCollection: CollectionConfig = {
   slug: 'example-collection',
@@ -116,7 +116,7 @@ export const ExampleCollection: CollectionConfig = {
 You can also use the Group field to only visually group fields without affecting the data structure. Not defining a label will render just the grouped fields.
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const ExampleCollection: CollectionConfig = {
   slug: 'example-collection',

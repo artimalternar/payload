@@ -1,15 +1,15 @@
-import type { SerializedLinkNode, SerializedUploadNode } from '@payloadcms/richtext-lexical'
+import type { SerializedLinkNode, SerializedUploadNode } from '@altenar-payloadcms/richtext-lexical'
 import type {
   SerializedEditorState,
   SerializedParagraphNode,
   SerializedTextNode,
-} from '@payloadcms/richtext-lexical/lexical'
+} from '@altenar-payloadcms/richtext-lexical/lexical'
 import type { BrowserContext, Locator, Page } from '@playwright/test'
 
 import { expect, test } from '@playwright/test'
 import { except } from 'drizzle-orm/mysql-core'
 import path from 'path'
-import { wait } from 'payload/shared'
+import { wait } from '@altenar/payload/shared'
 import { fileURLToPath } from 'url'
 
 import type { PayloadTestSDK } from '../../../../../helpers/sdk/index.js'

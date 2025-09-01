@@ -1,19 +1,19 @@
 {
-  "name": "@payloadcms/payload-cloud",
-  "version": "3.53.0",
+  "name": "@altenar-payloadcms/payload-cloud",
+  "version": "3.54.15",
   "description": "The official Payload Cloud plugin",
   "homepage": "https://payloadcms.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/payloadcms/payload.git",
+    "url": "https://github.com/artimalternar/payload",
     "directory": "packages/payload-cloud"
   },
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "maintainers": [
     {
       "name": "Payload",
-      "email": "info@payloadcms.com",
+      "email": "payloadcms@altenar.com",
       "url": "https://payloadcms.com"
     }
   ],
@@ -42,21 +42,21 @@
     "test": "jest"
   },
   "dependencies": {
+    "@altenar-payloadcms/email-nodemailer": "workspace:*",
     "@aws-sdk/client-cognito-identity": "^3.614.0",
     "@aws-sdk/client-s3": "^3.614.0",
     "@aws-sdk/credential-providers": "^3.614.0",
     "@aws-sdk/lib-storage": "^3.614.0",
-    "@payloadcms/email-nodemailer": "workspace:*",
     "amazon-cognito-identity-js": "^6.1.2",
     "nodemailer": "6.9.16"
   },
   "devDependencies": {
+    "@altenar/payload": "workspace:*",
     "@types/jest": "29.5.12",
-    "@types/nodemailer": "6.4.17",
-    "payload": "workspace:*"
+    "@types/nodemailer": "6.4.17"
   },
   "peerDependencies": {
-    "payload": "workspace:*"
+    "@altenar/payload": "workspace:*"
   },
   "publishConfig": {
     "exports": {

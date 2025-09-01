@@ -1,9 +1,9 @@
 'use client'
 
-import type { PayloadAdminBarProps } from '@payloadcms/admin-bar'
+import type { PayloadAdminBarProps } from '@altenar-payloadcms/admin-bar'
 
 import { useRouter } from 'next/navigation'
-import { PayloadAdminBar } from '@payloadcms/admin-bar'
+import { PayloadAdminBar } from '@altenar-payloadcms/admin-bar'
 import React, { useState } from 'react'
 
 import { Gutter } from '../Gutter'

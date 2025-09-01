@@ -1,5 +1,5 @@
 import type { ScopeContext } from '@sentry/types'
-import type { APIError, Config } from 'payload'
+import type { APIError, Config } from '@altenar/payload'
 
 import type { PluginOptions } from './types.js'
 
@@ -45,7 +45,7 @@ export const sentryPlugin =
           ...config.admin?.components,
           providers: [
             ...(config.admin?.components?.providers ?? []),
-            '@payloadcms/plugin-sentry/client#AdminErrorBoundary',
+            '@altenar-payloadcms/plugin-sentry/client#AdminErrorBoundary',
           ],
         },
       },

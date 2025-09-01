@@ -1,19 +1,19 @@
 {
-  "name": "@payloadcms/storage-uploadthing",
-  "version": "3.53.0",
+  "name": "@altenar-payloadcms/storage-uploadthing",
+  "version": "3.54.15",
   "description": "Payload storage adapter for uploadthing",
   "homepage": "https://payloadcms.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/payloadcms/payload.git",
+    "url": "https://github.com/artimalternar/payload",
     "directory": "packages/storage-uploadthing"
   },
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "maintainers": [
     {
       "name": "Payload",
-      "email": "info@payloadcms.com",
+      "email": "payloadcms@altenar.com",
       "url": "https://payloadcms.com"
     }
   ],
@@ -47,14 +47,14 @@
     "prepublishOnly": "pnpm clean && pnpm turbo build"
   },
   "dependencies": {
-    "@payloadcms/plugin-cloud-storage": "workspace:*",
+    "@altenar-payloadcms/plugin-cloud-storage": "workspace:*",
     "uploadthing": "7.3.0"
   },
   "devDependencies": {
-    "payload": "workspace:*"
+    "@altenar/payload": "workspace:*"
   },
   "peerDependencies": {
-    "payload": "workspace:*"
+    "@altenar/payload": "workspace:*"
   },
   "engines": {
     "node": "^18.20.2 || >=20.9.0"

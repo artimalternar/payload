@@ -1,7 +1,7 @@
-import type { Payload, SanitizedConfig } from 'payload'
+import type { Payload, SanitizedConfig } from '@altenar/payload'
 
 import path from 'path'
-import { getPayload } from 'payload'
+import { getPayload } from '@altenar/payload'
 
 import { runInit } from '../runInit.js'
 import { NextRESTClient } from './NextRESTClient.js'

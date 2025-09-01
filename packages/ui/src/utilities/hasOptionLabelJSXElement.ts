@@ -1,4 +1,4 @@
-import type { DefaultCellComponentProps } from 'payload'
+import type { DefaultCellComponentProps } from '@altenar/payload'
 
 import { isValidReactElement } from './isValidReactElement.js'
 

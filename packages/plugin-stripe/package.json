@@ -1,6 +1,6 @@
 {
-  "name": "@payloadcms/plugin-stripe",
-  "version": "3.53.0",
+  "name": "@altenar-payloadcms/plugin-stripe",
+  "version": "3.54.15",
   "description": "Stripe plugin for Payload",
   "keywords": [
     "payload",
@@ -15,15 +15,15 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/payloadcms/payload.git",
+    "url": "https://github.com/artimalternar/payload",
     "directory": "packages/plugin-stripe"
   },
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "maintainers": [
     {
       "name": "Payload",
-      "email": "info@payloadcms.com",
+      "email": "payloadcms@altenar.com",
       "url": "https://payloadcms.com"
     }
   ],
@@ -62,23 +62,23 @@
     "prepublishOnly": "pnpm clean && pnpm turbo build"
   },
   "dependencies": {
-    "@payloadcms/translations": "workspace:*",
-    "@payloadcms/ui": "workspace:*",
+    "@altenar-payloadcms/translations": "workspace:*",
+    "@altenar-payloadcms/ui": "workspace:*",
     "lodash.get": "^4.4.2",
     "stripe": "^10.2.0",
     "uuid": "10.0.0"
   },
   "devDependencies": {
-    "@payloadcms/eslint-config": "workspace:*",
-    "@payloadcms/next": "workspace:*",
+    "@altenar-payloadcms/eslint-config": "workspace:*",
+    "@altenar-payloadcms/next": "workspace:*",
+    "@altenar/payload": "workspace:*",
     "@types/lodash.get": "^4.4.7",
     "@types/react": "19.1.8",
     "@types/react-dom": "19.1.6",
-    "@types/uuid": "10.0.0",
-    "payload": "workspace:*"
+    "@types/uuid": "10.0.0"
   },
   "peerDependencies": {
-    "payload": "workspace:*"
+    "@altenar/payload": "workspace:*"
   },
   "publishConfig": {
     "exports": {
@@ -99,7 +99,7 @@
       }
     },
     "main": "./dist/index.js",
-    "registry": "https://registry.npmjs.org/",
+    "registry": "https://https://artifactory.tech.altenar.net/artifactory/api/npm/npm-virtual-Frontend/",
     "types": "./dist/index.d.ts"
   },
   "homepage:": "https://payloadcms.com"

@@ -1,6 +1,6 @@
 import type { Locator, Page } from 'playwright'
 
-import { wait } from 'payload/shared'
+import { wait } from '@altenar/payload/shared'
 
 import { openArrayRowActions } from './openArrayRowActions.js'
 

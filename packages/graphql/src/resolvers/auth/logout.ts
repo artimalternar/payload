@@ -1,6 +1,6 @@
-import type { Collection } from 'payload'
+import type { Collection } from '@altenar/payload'
 
-import { generateExpiredPayloadCookie, isolateObjectProperty, logoutOperation } from 'payload'
+import { generateExpiredPayloadCookie, isolateObjectProperty, logoutOperation } from '@altenar/payload'
 
 import type { Context } from '../types.js'
 

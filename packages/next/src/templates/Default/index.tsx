@@ -5,7 +5,7 @@ import type {
   ServerProps,
   ViewTypes,
   VisibleEntities,
-} from 'payload'
+} from '@altenar/payload'
 
 import {
   ActionsProvider,
@@ -13,8 +13,8 @@ import {
   BulkUploadProvider,
   EntityVisibilityProvider,
   NavToggler,
-} from '@payloadcms/ui'
-import { RenderServerComponent } from '@payloadcms/ui/elements/RenderServerComponent'
+} from '@altenar-payloadcms/ui'
+import { RenderServerComponent } from '@altenar-payloadcms/ui/elements/RenderServerComponent'
 
 import './index.scss'
 

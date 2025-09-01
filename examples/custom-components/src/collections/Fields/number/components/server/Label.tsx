@@ -1,6 +1,6 @@
-import type { NumberFieldLabelServerComponent } from 'payload'
+import type { NumberFieldLabelServerComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomNumberFieldLabelServer: NumberFieldLabelServerComponent = ({

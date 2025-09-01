@@ -1,6 +1,6 @@
 import type { PipelineStage } from 'mongoose'
 
-import { type FindDistinct, getFieldByPath } from 'payload'
+import { type FindDistinct, getFieldByPath } from '@altenar/payload'
 
 import type { MongooseAdapter } from './index.js'
 

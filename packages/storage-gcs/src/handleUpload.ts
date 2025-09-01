@@ -1,6 +1,6 @@
 import type { Storage } from '@google-cloud/storage'
-import type { HandleUpload } from '@payloadcms/plugin-cloud-storage/types'
-import type { CollectionConfig } from 'payload'
+import type { HandleUpload } from '@altenar-payloadcms/plugin-cloud-storage/types'
+import type { CollectionConfig } from '@altenar/payload'
 
 import path from 'path'
 

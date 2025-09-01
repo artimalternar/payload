@@ -1,1 +1,1 @@
-export { vi } from '@payloadcms/translations/languages/vi'
+export { vi } from '@altenar-payloadcms/translations/languages/vi'

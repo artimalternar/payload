@@ -1,11 +1,11 @@
 'use client'
 
-import type { ClientCollectionConfig, ClientGlobalConfig } from 'payload'
+import type { ClientCollectionConfig, ClientGlobalConfig } from '@altenar/payload'
 import type React from 'react'
 
-import { getTranslation } from '@payloadcms/translations'
-import { useConfig, useLocale, useStepNav, useTranslation } from '@payloadcms/ui'
-import { fieldAffectsData, formatAdminURL } from 'payload/shared'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { useConfig, useLocale, useStepNav, useTranslation } from '@altenar-payloadcms/ui'
+import { fieldAffectsData, formatAdminURL } from '@altenar/payload/shared'
 import { useEffect } from 'react'
 
 export const SetStepNav: React.FC<{

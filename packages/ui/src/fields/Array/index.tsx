@@ -3,9 +3,9 @@ import type {
   ArrayFieldClientComponent,
   ArrayFieldClientProps,
   ArrayField as ArrayFieldType,
-} from 'payload'
+} from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import React, { Fragment, useCallback } from 'react'
 import { toast } from 'sonner'
 

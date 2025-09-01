@@ -1,6 +1,6 @@
-import type { Collection, CollectionSlug, DataFromCollectionSlug, PayloadRequest } from 'payload'
+import type { Collection, CollectionSlug, DataFromCollectionSlug, PayloadRequest } from '@altenar/payload'
 
-import { deleteByIDOperation, isolateObjectProperty } from 'payload'
+import { deleteByIDOperation, isolateObjectProperty } from '@altenar/payload'
 
 import type { Context } from '../types.js'
 

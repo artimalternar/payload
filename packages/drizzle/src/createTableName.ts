@@ -1,6 +1,6 @@
-import type { DBIdentifierName } from 'payload'
+import type { DBIdentifierName } from '@altenar/payload'
 
-import { APIError } from 'payload'
+import { APIError } from '@altenar/payload'
 import toSnakeCase from 'to-snake-case'
 
 import type { DrizzleAdapter } from './types.js'

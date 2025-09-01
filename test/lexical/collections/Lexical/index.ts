@@ -1,6 +1,6 @@
-import type { ServerEditorConfig } from '@payloadcms/richtext-lexical'
-import type { SerializedEditorState } from '@payloadcms/richtext-lexical/lexical'
-import type { Block, BlockSlug, CollectionConfig } from 'payload'
+import type { ServerEditorConfig } from '@altenar-payloadcms/richtext-lexical'
+import type { SerializedEditorState } from '@altenar-payloadcms/richtext-lexical/lexical'
+import type { Block, BlockSlug, CollectionConfig } from '@altenar/payload'
 
 import {
   BlocksFeature,
@@ -14,9 +14,9 @@ import {
   sanitizeServerEditorConfig,
   TreeViewFeature,
   UploadFeature,
-} from '@payloadcms/richtext-lexical'
-import { createHeadlessEditor } from '@payloadcms/richtext-lexical/lexical/headless'
-import { $convertToMarkdownString } from '@payloadcms/richtext-lexical/lexical/markdown'
+} from '@altenar-payloadcms/richtext-lexical'
+import { createHeadlessEditor } from '@altenar-payloadcms/richtext-lexical/lexical/headless'
+import { $convertToMarkdownString } from '@altenar-payloadcms/richtext-lexical/lexical/markdown'
 
 import { lexicalFieldsSlug } from '../../slugs.js'
 import {

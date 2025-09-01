@@ -8,7 +8,7 @@ To spin up this example locally, follow the steps below:
 
 1. Run the following command to create a project from the example:
 
-- `npx create-payload-app --example auth`
+- `npx @altenar/create-payload-app --example auth`
 
 2. Start the server:
    - Depending on your package manager, run `pnpm dev`, `yarn dev` or `npm run dev`
@@ -37,7 +37,7 @@ See the [Collections](https://payloadcms.com/docs/configuration/collections) doc
 
   ```ts
     import { headers as getHeaders } from 'next/headers.js'
-    import { getPayload } from 'payload'
+    import { getPayload } from '@altenar/payload'
     import config from '../../payload.config'
 
     export default async function AccountPage({ searchParams }) {

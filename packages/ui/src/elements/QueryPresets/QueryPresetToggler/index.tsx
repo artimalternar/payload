@@ -1,7 +1,7 @@
 'use client'
-import type { QueryPreset } from 'payload'
+import type { QueryPreset } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 
 import { PeopleIcon } from '../../../icons/People/index.js'
 import { XIcon } from '../../../icons/X/index.js'

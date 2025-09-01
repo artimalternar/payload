@@ -1,6 +1,6 @@
-import type { Field, JsonObject, PayloadRequest, RequestContext } from 'payload'
+import type { Field, JsonObject, PayloadRequest, RequestContext } from '@altenar/payload'
 
-import { afterReadTraverseFields } from 'payload'
+import { afterReadTraverseFields } from '@altenar/payload'
 
 import type { PopulationPromise } from '../features/typesServer.js'
 

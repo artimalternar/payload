@@ -1,7 +1,7 @@
 import type { SQL } from 'drizzle-orm'
 
-import { APIError, createArrayFromCommaDelineated, type Field, type TabAsField } from 'payload'
-import { fieldAffectsData } from 'payload/shared'
+import { APIError, createArrayFromCommaDelineated, type Field, type TabAsField } from '@altenar/payload'
+import { fieldAffectsData } from '@altenar/payload/shared'
 import { validate as uuidValidate } from 'uuid'
 
 import type { DrizzleAdapter } from '../types.js'

@@ -1,6 +1,6 @@
-import type { WithServerSidePropsComponent } from 'payload'
+import type { WithServerSidePropsComponent } from '@altenar/payload'
 
-import { isReactServerComponentOrFunction } from 'payload/shared'
+import { isReactServerComponentOrFunction } from '@altenar/payload/shared'
 import React from 'react'
 
 export const WithServerSideProps: WithServerSidePropsComponent = ({

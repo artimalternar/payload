@@ -9,13 +9,13 @@
  *       There is no way currently to have lint-staged ignore the templates directory.
  */
 
-import type { DbType, StorageAdapterType } from 'create-payload-app/types'
+import type { DbType, StorageAdapterType } from '@altenar/create-payload-app/types'
 
 import { PROJECT_ROOT, TEMPLATES_DIR } from '@tools/constants'
 import chalk from 'chalk'
 import { execSync } from 'child_process'
-import { configurePayloadConfig } from 'create-payload-app/lib/configure-payload-config.js'
-import { copyRecursiveSync } from 'create-payload-app/utils/copy-recursive-sync.js'
+import { configurePayloadConfig } from '@altenar/create-payload-app/lib/configure-payload-config.js'
+import { copyRecursiveSync } from '@altenar/create-payload-app/utils/copy-recursive-sync.js'
 import minimist from 'minimist'
 import * as fs from 'node:fs/promises'
 import path from 'path'
@@ -158,7 +158,7 @@ async function main() {
       skipConfig: true, // Do not copy the payload.config.ts file from the base template
       skipReadme: true, // Do not copy the README.md file from the base template
       storage: 'localDisk',
-      // The blank template is used as a base for create-payload-app functionality,
+      // The blank template is used as a base for @altenar/create-payload-app functionality,
       // so we do not configure the payload.config.ts file, which leaves the placeholder comments.
       configureConfig: false,
       workspace: true,
@@ -172,7 +172,7 @@ async function main() {
       sharp: true,
       skipConfig: true, // Do not copy the payload.config.ts file from the base template
       storage: 'localDisk',
-      // The blank template is used as a base for create-payload-app functionality,
+      // The blank template is used as a base for @altenar/create-payload-app functionality,
       // so we do not configure the payload.config.ts file, which leaves the placeholder comments.
       configureConfig: false,
       base: 'none',
@@ -488,7 +488,7 @@ function execSyncSafe(command: string, options?: Parameters<typeof execSync>[1])
   }
 }
 
-const DO_NOT_BUMP = ['@payloadcms/eslint-config', '@payloadcms/eslint-plugin']
+const DO_NOT_BUMP = ['@altenar-payloadcms/eslint-config', '@altenar-payloadcms/eslint-config']
 async function bumpPackageJson({
   templateDir,
   latestVersion,
@@ -531,14 +531,14 @@ async function getLatestPackageVersion({
   /**
    * Package name to fetch the latest version for based on the NPM registry URL
    *
-   * Eg. for `'payload'`, it will fetch the version from `https://registry.npmjs.org/payload`
+   * Eg. for `'payload'`, it will fetch the version from `https://https://artifactory.tech.altenar.net/artifactory/api/npm/npm-virtual-Frontend/payload`
    *
    * @default 'payload'
    */
   packageName?: string
 }) {
   try {
-    const response = await fetch(`https://registry.npmjs.org/-/package/${packageName}/dist-tags`)
+    const response = await fetch(`https://https://artifactory.tech.altenar.net/artifactory/api/npm/npm-virtual-Frontend/-/package/${packageName}/dist-tags`)
     const data = await response.json()
 
     // Monster chaining for type safety just checking for data.latest

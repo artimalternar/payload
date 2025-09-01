@@ -1,4 +1,4 @@
-import type { DocumentEvent } from 'payload'
+import type { DocumentEvent } from '@altenar/payload'
 
 import type { PopulationsByCollection } from './types.js'
 

@@ -4,7 +4,7 @@ import { getConfig } from './getConfig.js'
 
 const config = getConfig()
 
-import { postgresAdapter } from '@payloadcms/db-postgres'
+import { postgresAdapter } from '@altenar-payloadcms/db-postgres'
 
 export const databaseAdapter = postgresAdapter({
   pool: {

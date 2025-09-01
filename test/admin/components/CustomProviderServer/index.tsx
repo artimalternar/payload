@@ -1,4 +1,4 @@
-import type { ServerProps } from 'payload'
+import type { ServerProps } from '@altenar/payload'
 
 import React, { Fragment } from 'react'
 

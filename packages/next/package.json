@@ -1,18 +1,18 @@
 {
-  "name": "@payloadcms/next",
-  "version": "3.53.0",
+  "name": "@altenar-payloadcms/next",
+  "version": "3.54.15",
   "homepage": "https://payloadcms.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/payloadcms/payload.git",
+    "url": "https://github.com/artimalternar/payload",
     "directory": "packages/next"
   },
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "maintainers": [
     {
       "name": "Payload",
-      "email": "info@payloadcms.com",
+      "email": "payloadcms@altenar.com",
       "url": "https://payloadcms.com"
     }
   ],
@@ -96,10 +96,10 @@
     ]
   },
   "dependencies": {
+    "@altenar-payloadcms/graphql": "workspace:*",
+    "@altenar-payloadcms/translations": "workspace:*",
+    "@altenar-payloadcms/ui": "workspace:*",
     "@dnd-kit/core": "6.0.8",
-    "@payloadcms/graphql": "workspace:*",
-    "@payloadcms/translations": "workspace:*",
-    "@payloadcms/ui": "workspace:*",
     "busboy": "^1.6.0",
     "dequal": "2.0.3",
     "file-type": "19.3.0",
@@ -112,13 +112,14 @@
     "uuid": "10.0.0"
   },
   "devDependencies": {
+    "@altenar-payloadcms/eslint-config": "workspace:*",
+    "@altenar/payload": "workspace:*",
     "@babel/cli": "7.27.2",
     "@babel/core": "7.27.3",
     "@babel/preset-env": "7.27.2",
     "@babel/preset-react": "7.27.1",
     "@babel/preset-typescript": "7.27.1",
     "@next/eslint-plugin-next": "15.4.4",
-    "@payloadcms/eslint-config": "workspace:*",
     "@types/busboy": "1.5.4",
     "@types/react": "19.1.8",
     "@types/react-dom": "19.1.6",
@@ -126,13 +127,12 @@
     "babel-plugin-react-compiler": "19.1.0-rc.2",
     "esbuild": "0.25.5",
     "esbuild-sass-plugin": "3.3.1",
-    "payload": "workspace:*",
     "swc-plugin-transform-remove-imports": "4.0.4"
   },
   "peerDependencies": {
+    "@altenar/payload": "workspace:*",
     "graphql": "^16.8.1",
-    "next": "^15.2.3",
-    "payload": "workspace:*"
+    "next": "^15.2.3"
   },
   "engines": {
     "node": "^18.20.2 || >=20.9.0"
@@ -180,7 +180,7 @@
       }
     },
     "main": "./dist/index.js",
-    "registry": "https://registry.npmjs.org/",
+    "registry": "https://https://artifactory.tech.altenar.net/artifactory/api/npm/npm-virtual-Frontend/",
     "types": "./dist/index.js"
   }
 }

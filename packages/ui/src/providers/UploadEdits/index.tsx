@@ -1,5 +1,5 @@
 'use client'
-import type { UploadEdits } from 'payload'
+import type { UploadEdits } from '@altenar/payload'
 
 import React from 'react'
 

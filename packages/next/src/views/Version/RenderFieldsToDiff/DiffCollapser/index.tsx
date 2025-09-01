@@ -1,8 +1,8 @@
 'use client'
-import type { ClientField } from 'payload'
+import type { ClientField } from '@altenar/payload'
 
-import { ChevronIcon, FieldDiffLabel, useConfig, useTranslation } from '@payloadcms/ui'
-import { fieldIsArrayType, fieldIsBlockType } from 'payload/shared'
+import { ChevronIcon, FieldDiffLabel, useConfig, useTranslation } from '@altenar-payloadcms/ui'
+import { fieldIsArrayType, fieldIsBlockType } from '@altenar/payload/shared'
 import React, { useState } from 'react'
 
 import './index.scss'

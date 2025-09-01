@@ -1,5 +1,5 @@
 'use client'
-import type { ClientUser } from 'payload'
+import type { ClientUser } from '@altenar/payload'
 
 import React, { useEffect } from 'react'
 

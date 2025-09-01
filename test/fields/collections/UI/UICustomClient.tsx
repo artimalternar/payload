@@ -1,5 +1,5 @@
 'use client'
-import type { TextFieldClientComponent } from 'payload'
+import type { TextFieldClientComponent } from '@altenar/payload'
 
 import React from 'react'
 

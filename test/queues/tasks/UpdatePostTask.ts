@@ -1,4 +1,4 @@
-import type { TaskConfig } from 'payload'
+import type { TaskConfig } from '@altenar/payload'
 
 import { updatePostStep1 } from '../runners/updatePost.js'
 

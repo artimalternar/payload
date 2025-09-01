@@ -1,8 +1,8 @@
 'use client'
-import type { NumberFieldClientComponent, NumberFieldClientProps } from 'payload'
+import type { NumberFieldClientComponent, NumberFieldClientProps } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
-import { isNumber } from 'payload/shared'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { isNumber } from '@altenar/payload/shared'
 import React, { useCallback, useEffect, useMemo, useState } from 'react'
 
 import type { Option } from '../../elements/ReactSelect/types.js'

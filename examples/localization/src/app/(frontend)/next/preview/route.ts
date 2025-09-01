@@ -1,9 +1,9 @@
 import jwt from 'jsonwebtoken'
 import { draftMode } from 'next/headers'
 import { redirect } from 'next/navigation'
-import { getPayload } from 'payload'
+import { getPayload } from '@altenar/payload'
 import configPromise from '@payload-config'
-import { CollectionSlug, TypedLocale } from 'payload'
+import { CollectionSlug, TypedLocale } from '@altenar/payload'
 
 const payloadToken = 'payload-token'
 

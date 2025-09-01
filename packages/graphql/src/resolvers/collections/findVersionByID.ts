@@ -1,6 +1,6 @@
-import type { Collection, PayloadRequest, TypeWithID, TypeWithVersion } from 'payload'
+import type { Collection, PayloadRequest, TypeWithID, TypeWithVersion } from '@altenar/payload'
 
-import { findVersionByIDOperation, isolateObjectProperty } from 'payload'
+import { findVersionByIDOperation, isolateObjectProperty } from '@altenar/payload'
 
 import type { Context } from '../types.js'
 

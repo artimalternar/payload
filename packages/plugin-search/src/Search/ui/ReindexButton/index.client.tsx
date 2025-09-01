@@ -9,7 +9,7 @@ import {
   useLocale,
   useModal,
   useTranslation,
-} from '@payloadcms/ui'
+} from '@altenar-payloadcms/ui'
 import { useRouter } from 'next/navigation.js'
 import React, { useCallback, useMemo, useState } from 'react'
 

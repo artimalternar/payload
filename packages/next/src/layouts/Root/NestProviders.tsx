@@ -1,7 +1,7 @@
-import type { Config, ImportMap, ServerProps } from 'payload'
+import type { Config, ImportMap, ServerProps } from '@altenar/payload'
 
-import { RenderServerComponent } from '@payloadcms/ui/elements/RenderServerComponent'
-import '@payloadcms/ui/scss/app.scss'
+import { RenderServerComponent } from '@altenar-payloadcms/ui/elements/RenderServerComponent'
+import '@altenar-payloadcms/ui/scss/app.scss'
 import React from 'react'
 
 type Args = {

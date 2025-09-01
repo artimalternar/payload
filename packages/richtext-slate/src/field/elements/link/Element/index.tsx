@@ -1,7 +1,7 @@
 'use client'
-import type { FormState } from 'payload'
+import type { FormState } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import {
   Button,
   Popup,
@@ -13,8 +13,8 @@ import {
   useModal,
   useServerFunctions,
   useTranslation,
-} from '@payloadcms/ui'
-import { deepCopyObject, reduceFieldsToValues } from 'payload/shared'
+} from '@altenar-payloadcms/ui'
+import { deepCopyObject, reduceFieldsToValues } from '@altenar/payload/shared'
 import { useCallback, useEffect, useState } from 'react'
 import { Editor, Node, Transforms } from 'slate'
 import { ReactEditor, useSlate } from 'slate-react'

@@ -4,9 +4,9 @@ import type {
   DefaultCellComponentProps,
   TextFieldClient,
   UploadFieldClient,
-} from 'payload'
+} from '@altenar/payload'
 
-import { getBestFitFromSizes, isImage } from 'payload/shared'
+import { getBestFitFromSizes, isImage } from '@altenar/payload/shared'
 import React from 'react'
 
 import './index.scss'

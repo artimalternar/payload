@@ -1,4 +1,4 @@
-import type { PayloadHandler } from 'payload'
+import type { PayloadHandler } from '@altenar/payload'
 
 import {
   addLocalesToRequestFromData,
@@ -7,7 +7,7 @@ import {
   headersWithCors,
   initTransaction,
   killTransaction,
-} from 'payload'
+} from '@altenar/payload'
 
 import type { SanitizedSearchPluginConfig } from '../types.js'
 

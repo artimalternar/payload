@@ -1,6 +1,6 @@
-import type { PayloadRequest } from 'payload'
+import type { PayloadRequest } from '@altenar/payload'
 
-import { addDataAndFileToRequest, Forbidden } from 'payload'
+import { addDataAndFileToRequest, Forbidden } from '@altenar/payload'
 
 import type { StripePluginConfig } from '../types.js'
 

@@ -1,7 +1,7 @@
 'use client'
 
-import { AnimateHeight } from '@payloadcms/ui'
-import { PillSelector, type SelectablePill } from '@payloadcms/ui'
+import { AnimateHeight } from '@altenar-payloadcms/ui'
+import { PillSelector, type SelectablePill } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 const baseClass = 'select-version-locales'

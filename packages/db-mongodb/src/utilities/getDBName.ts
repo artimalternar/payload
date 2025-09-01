@@ -1,4 +1,4 @@
-import { APIError, type DBIdentifierName } from 'payload'
+import { APIError, type DBIdentifierName } from '@altenar/payload'
 
 type Args = {
   config: {

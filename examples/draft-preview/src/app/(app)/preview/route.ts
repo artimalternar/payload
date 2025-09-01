@@ -1,5 +1,5 @@
-import type { CollectionSlug, PayloadRequest } from 'payload'
-import { getPayload } from 'payload'
+import type { CollectionSlug, PayloadRequest } from '@altenar/payload'
+import { getPayload } from '@altenar/payload'
 
 import { draftMode } from 'next/headers'
 import { redirect } from 'next/navigation'

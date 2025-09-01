@@ -1,8 +1,8 @@
 'use client'
 
-import type { ListDrawerProps } from '@payloadcms/ui'
+import type { ListDrawerProps } from '@altenar-payloadcms/ui'
 
-import { useListDrawer, useTranslation } from '@payloadcms/ui'
+import { useListDrawer, useTranslation } from '@altenar-payloadcms/ui'
 import React, { Fragment, useCallback } from 'react'
 import { ReactEditor, useSlate } from 'slate-react'
 

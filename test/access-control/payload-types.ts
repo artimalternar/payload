@@ -13,119 +13,147 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji";
 
 export interface Config {
   auth: {
     users: UserAuthOperations;
-    'public-users': PublicUserAuthOperations;
-    'auth-collection': AuthCollectionAuthOperations;
+    "public-users": PublicUserAuthOperations;
+    "auth-collection": AuthCollectionAuthOperations;
   };
   blocks: {};
   collections: {
     users: User;
-    'public-users': PublicUser;
+    "public-users": PublicUser;
     posts: Post;
     unrestricted: Unrestricted;
-    'relation-restricted': RelationRestricted;
-    'fully-restricted': FullyRestricted;
-    'read-only-collection': ReadOnlyCollection;
-    'user-restricted-collection': UserRestrictedCollection;
-    'create-not-update-collection': CreateNotUpdateCollection;
-    'restricted-versions': RestrictedVersion;
-    'restricted-versions-admin-panel': RestrictedVersionsAdminPanel;
-    'sibling-data': SiblingDatum;
-    'rely-on-request-headers': RelyOnRequestHeader;
-    'doc-level-access': DocLevelAccess;
-    'hidden-fields': HiddenField;
-    'hidden-access': HiddenAccess;
-    'hidden-access-count': HiddenAccessCount;
-    'fields-and-top-access': FieldsAndTopAccess;
+    "relation-restricted": RelationRestricted;
+    "fully-restricted": FullyRestricted;
+    "read-only-collection": ReadOnlyCollection;
+    "user-restricted-collection": UserRestrictedCollection;
+    "create-not-update-collection": CreateNotUpdateCollection;
+    "restricted-versions": RestrictedVersion;
+    "restricted-versions-admin-panel": RestrictedVersionsAdminPanel;
+    "sibling-data": SiblingDatum;
+    "rely-on-request-headers": RelyOnRequestHeader;
+    "doc-level-access": DocLevelAccess;
+    "hidden-fields": HiddenField;
+    "hidden-access": HiddenAccess;
+    "hidden-access-count": HiddenAccessCount;
+    "fields-and-top-access": FieldsAndTopAccess;
     disabled: Disabled;
-    'rich-text': RichText;
+    "rich-text": RichText;
     regression1: Regression1;
     regression2: Regression2;
     hooks: Hook;
-    'auth-collection': AuthCollection;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "auth-collection": AuthCollection;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
     users: UsersSelect<false> | UsersSelect<true>;
-    'public-users': PublicUsersSelect<false> | PublicUsersSelect<true>;
+    "public-users": PublicUsersSelect<false> | PublicUsersSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
     unrestricted: UnrestrictedSelect<false> | UnrestrictedSelect<true>;
-    'relation-restricted': RelationRestrictedSelect<false> | RelationRestrictedSelect<true>;
-    'fully-restricted': FullyRestrictedSelect<false> | FullyRestrictedSelect<true>;
-    'read-only-collection': ReadOnlyCollectionSelect<false> | ReadOnlyCollectionSelect<true>;
-    'user-restricted-collection': UserRestrictedCollectionSelect<false> | UserRestrictedCollectionSelect<true>;
-    'create-not-update-collection': CreateNotUpdateCollectionSelect<false> | CreateNotUpdateCollectionSelect<true>;
-    'restricted-versions': RestrictedVersionsSelect<false> | RestrictedVersionsSelect<true>;
-    'restricted-versions-admin-panel': RestrictedVersionsAdminPanelSelect<false> | RestrictedVersionsAdminPanelSelect<true>;
-    'sibling-data': SiblingDataSelect<false> | SiblingDataSelect<true>;
-    'rely-on-request-headers': RelyOnRequestHeadersSelect<false> | RelyOnRequestHeadersSelect<true>;
-    'doc-level-access': DocLevelAccessSelect<false> | DocLevelAccessSelect<true>;
-    'hidden-fields': HiddenFieldsSelect<false> | HiddenFieldsSelect<true>;
-    'hidden-access': HiddenAccessSelect<false> | HiddenAccessSelect<true>;
-    'hidden-access-count': HiddenAccessCountSelect<false> | HiddenAccessCountSelect<true>;
-    'fields-and-top-access': FieldsAndTopAccessSelect<false> | FieldsAndTopAccessSelect<true>;
+    "relation-restricted":
+      | RelationRestrictedSelect<false>
+      | RelationRestrictedSelect<true>;
+    "fully-restricted":
+      | FullyRestrictedSelect<false>
+      | FullyRestrictedSelect<true>;
+    "read-only-collection":
+      | ReadOnlyCollectionSelect<false>
+      | ReadOnlyCollectionSelect<true>;
+    "user-restricted-collection":
+      | UserRestrictedCollectionSelect<false>
+      | UserRestrictedCollectionSelect<true>;
+    "create-not-update-collection":
+      | CreateNotUpdateCollectionSelect<false>
+      | CreateNotUpdateCollectionSelect<true>;
+    "restricted-versions":
+      | RestrictedVersionsSelect<false>
+      | RestrictedVersionsSelect<true>;
+    "restricted-versions-admin-panel":
+      | RestrictedVersionsAdminPanelSelect<false>
+      | RestrictedVersionsAdminPanelSelect<true>;
+    "sibling-data": SiblingDataSelect<false> | SiblingDataSelect<true>;
+    "rely-on-request-headers":
+      | RelyOnRequestHeadersSelect<false>
+      | RelyOnRequestHeadersSelect<true>;
+    "doc-level-access":
+      | DocLevelAccessSelect<false>
+      | DocLevelAccessSelect<true>;
+    "hidden-fields": HiddenFieldsSelect<false> | HiddenFieldsSelect<true>;
+    "hidden-access": HiddenAccessSelect<false> | HiddenAccessSelect<true>;
+    "hidden-access-count":
+      | HiddenAccessCountSelect<false>
+      | HiddenAccessCountSelect<true>;
+    "fields-and-top-access":
+      | FieldsAndTopAccessSelect<false>
+      | FieldsAndTopAccessSelect<true>;
     disabled: DisabledSelect<false> | DisabledSelect<true>;
-    'rich-text': RichTextSelect<false> | RichTextSelect<true>;
+    "rich-text": RichTextSelect<false> | RichTextSelect<true>;
     regression1: Regression1Select<false> | Regression1Select<true>;
     regression2: Regression2Select<false> | Regression2Select<true>;
     hooks: HooksSelect<false> | HooksSelect<true>;
-    'auth-collection': AuthCollectionSelect<false> | AuthCollectionSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "auth-collection": AuthCollectionSelect<false> | AuthCollectionSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
@@ -133,27 +161,33 @@ export interface Config {
   globals: {
     settings: Setting;
     test: Test;
-    'read-only-global': ReadOnlyGlobal;
-    'user-restricted-global': UserRestrictedGlobal;
-    'read-not-update-global': ReadNotUpdateGlobal;
+    "read-only-global": ReadOnlyGlobal;
+    "user-restricted-global": UserRestrictedGlobal;
+    "read-not-update-global": ReadNotUpdateGlobal;
   };
   globalsSelect: {
     settings: SettingsSelect<false> | SettingsSelect<true>;
     test: TestSelect<false> | TestSelect<true>;
-    'read-only-global': ReadOnlyGlobalSelect<false> | ReadOnlyGlobalSelect<true>;
-    'user-restricted-global': UserRestrictedGlobalSelect<false> | UserRestrictedGlobalSelect<true>;
-    'read-not-update-global': ReadNotUpdateGlobalSelect<false> | ReadNotUpdateGlobalSelect<true>;
+    "read-only-global":
+      | ReadOnlyGlobalSelect<false>
+      | ReadOnlyGlobalSelect<true>;
+    "user-restricted-global":
+      | UserRestrictedGlobalSelect<false>
+      | UserRestrictedGlobalSelect<true>;
+    "read-not-update-global":
+      | ReadNotUpdateGlobalSelect<false>
+      | ReadNotUpdateGlobalSelect<true>;
   };
   locale: null;
   user:
     | (User & {
-        collection: 'users';
+        collection: "users";
       })
     | (PublicUser & {
-        collection: 'public-users';
+        collection: "public-users";
       })
     | (AuthCollection & {
-        collection: 'auth-collection';
+        collection: "auth-collection";
       });
   jobs: {
     tasks: unknown;
@@ -220,7 +254,7 @@ export interface AuthCollectionAuthOperations {
  */
 export interface User {
   id: string;
-  roles?: ('admin' | 'user')[] | null;
+  roles?: ("admin" | "user")[] | null;
   updatedAt: string;
   createdAt: string;
   email: string;
@@ -454,7 +488,7 @@ export interface FieldsAndTopAccess {
   secret?: string | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -494,8 +528,15 @@ export interface RichText {
               version: number;
               [k: string]: unknown;
             }[];
-            direction: ('ltr' | 'rtl') | null;
-            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            direction: ("ltr" | "rtl") | null;
+            format:
+              | "left"
+              | "start"
+              | "center"
+              | "right"
+              | "end"
+              | "justify"
+              | "";
             indent: number;
             version: number;
           };
@@ -503,7 +544,7 @@ export interface RichText {
         } | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'richText';
+        blockType: "richText";
       }[]
     | null;
   updatedAt: string;
@@ -524,8 +565,8 @@ export interface Regression1 {
           version: number;
           [k: string]: unknown;
         }[];
-        direction: ('ltr' | 'rtl') | null;
-        format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+        direction: ("ltr" | "rtl") | null;
+        format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
         indent: number;
         version: number;
       };
@@ -542,8 +583,8 @@ export interface Regression1 {
           version: number;
           [k: string]: unknown;
         }[];
-        direction: ('ltr' | 'rtl') | null;
-        format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+        direction: ("ltr" | "rtl") | null;
+        format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
         indent: number;
         version: number;
       };
@@ -559,8 +600,15 @@ export interface Regression1 {
                 version: number;
                 [k: string]: unknown;
               }[];
-              direction: ('ltr' | 'rtl') | null;
-              format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+              direction: ("ltr" | "rtl") | null;
+              format:
+                | "left"
+                | "start"
+                | "center"
+                | "right"
+                | "end"
+                | "justify"
+                | "";
               indent: number;
               version: number;
             };
@@ -568,7 +616,7 @@ export interface Regression1 {
           } | null;
           id?: string | null;
           blockName?: string | null;
-          blockType: 'myBlock';
+          blockType: "myBlock";
         }[]
       | null;
   };
@@ -580,8 +628,8 @@ export interface Regression1 {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -597,8 +645,15 @@ export interface Regression1 {
               version: number;
               [k: string]: unknown;
             }[];
-            direction: ('ltr' | 'rtl') | null;
-            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            direction: ("ltr" | "rtl") | null;
+            format:
+              | "left"
+              | "start"
+              | "center"
+              | "right"
+              | "end"
+              | "justify"
+              | "";
             indent: number;
             version: number;
           };
@@ -606,7 +661,7 @@ export interface Regression1 {
         } | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'myBlock2';
+        blockType: "myBlock2";
       }[]
     | null;
   array?:
@@ -619,8 +674,15 @@ export interface Regression1 {
               version: number;
               [k: string]: unknown;
             }[];
-            direction: ('ltr' | 'rtl') | null;
-            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            direction: ("ltr" | "rtl") | null;
+            format:
+              | "left"
+              | "start"
+              | "center"
+              | "right"
+              | "end"
+              | "justify"
+              | "";
             indent: number;
             version: number;
           };
@@ -639,8 +701,15 @@ export interface Regression1 {
               version: number;
               [k: string]: unknown;
             }[];
-            direction: ('ltr' | 'rtl') | null;
-            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            direction: ("ltr" | "rtl") | null;
+            format:
+              | "left"
+              | "start"
+              | "center"
+              | "right"
+              | "end"
+              | "justify"
+              | "";
             indent: number;
             version: number;
           };
@@ -659,8 +728,15 @@ export interface Regression1 {
               version: number;
               [k: string]: unknown;
             }[];
-            direction: ('ltr' | 'rtl') | null;
-            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            direction: ("ltr" | "rtl") | null;
+            format:
+              | "left"
+              | "start"
+              | "center"
+              | "right"
+              | "end"
+              | "justify"
+              | "";
             indent: number;
             version: number;
           };
@@ -668,7 +744,7 @@ export interface Regression1 {
         } | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'myBlock3';
+        blockType: "myBlock3";
       }[]
     | null;
   updatedAt: string;
@@ -689,8 +765,8 @@ export interface Regression2 {
           version: number;
           [k: string]: unknown;
         }[];
-        direction: ('ltr' | 'rtl') | null;
-        format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+        direction: ("ltr" | "rtl") | null;
+        format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
         indent: number;
         version: number;
       };
@@ -708,8 +784,15 @@ export interface Regression2 {
               version: number;
               [k: string]: unknown;
             }[];
-            direction: ('ltr' | 'rtl') | null;
-            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            direction: ("ltr" | "rtl") | null;
+            format:
+              | "left"
+              | "start"
+              | "center"
+              | "right"
+              | "end"
+              | "justify"
+              | "";
             indent: number;
             version: number;
           };
@@ -740,7 +823,7 @@ export interface Hook {
 export interface AuthCollection {
   id: string;
   password?: string | null;
-  roles?: ('admin' | 'user')[] | null;
+  roles?: ("admin" | "user")[] | null;
   updatedAt: string;
   createdAt: string;
   email: string;
@@ -768,113 +851,113 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null)
     | ({
-        relationTo: 'public-users';
+        relationTo: "public-users";
         value: string | PublicUser;
       } | null)
     | ({
-        relationTo: 'posts';
+        relationTo: "posts";
         value: string | Post;
       } | null)
     | ({
-        relationTo: 'unrestricted';
+        relationTo: "unrestricted";
         value: string | Unrestricted;
       } | null)
     | ({
-        relationTo: 'relation-restricted';
+        relationTo: "relation-restricted";
         value: string | RelationRestricted;
       } | null)
     | ({
-        relationTo: 'fully-restricted';
+        relationTo: "fully-restricted";
         value: string | FullyRestricted;
       } | null)
     | ({
-        relationTo: 'read-only-collection';
+        relationTo: "read-only-collection";
         value: string | ReadOnlyCollection;
       } | null)
     | ({
-        relationTo: 'user-restricted-collection';
+        relationTo: "user-restricted-collection";
         value: string | UserRestrictedCollection;
       } | null)
     | ({
-        relationTo: 'create-not-update-collection';
+        relationTo: "create-not-update-collection";
         value: string | CreateNotUpdateCollection;
       } | null)
     | ({
-        relationTo: 'restricted-versions';
+        relationTo: "restricted-versions";
         value: string | RestrictedVersion;
       } | null)
     | ({
-        relationTo: 'restricted-versions-admin-panel';
+        relationTo: "restricted-versions-admin-panel";
         value: string | RestrictedVersionsAdminPanel;
       } | null)
     | ({
-        relationTo: 'sibling-data';
+        relationTo: "sibling-data";
         value: string | SiblingDatum;
       } | null)
     | ({
-        relationTo: 'rely-on-request-headers';
+        relationTo: "rely-on-request-headers";
         value: string | RelyOnRequestHeader;
       } | null)
     | ({
-        relationTo: 'doc-level-access';
+        relationTo: "doc-level-access";
         value: string | DocLevelAccess;
       } | null)
     | ({
-        relationTo: 'hidden-fields';
+        relationTo: "hidden-fields";
         value: string | HiddenField;
       } | null)
     | ({
-        relationTo: 'hidden-access';
+        relationTo: "hidden-access";
         value: string | HiddenAccess;
       } | null)
     | ({
-        relationTo: 'hidden-access-count';
+        relationTo: "hidden-access-count";
         value: string | HiddenAccessCount;
       } | null)
     | ({
-        relationTo: 'fields-and-top-access';
+        relationTo: "fields-and-top-access";
         value: string | FieldsAndTopAccess;
       } | null)
     | ({
-        relationTo: 'disabled';
+        relationTo: "disabled";
         value: string | Disabled;
       } | null)
     | ({
-        relationTo: 'rich-text';
+        relationTo: "rich-text";
         value: string | RichText;
       } | null)
     | ({
-        relationTo: 'regression1';
+        relationTo: "regression1";
         value: string | Regression1;
       } | null)
     | ({
-        relationTo: 'regression2';
+        relationTo: "regression2";
         value: string | Regression2;
       } | null)
     | ({
-        relationTo: 'hooks';
+        relationTo: "hooks";
         value: string | Hook;
       } | null)
     | ({
-        relationTo: 'auth-collection';
+        relationTo: "auth-collection";
         value: string | AuthCollection;
       } | null);
   globalSlug?: string | null;
   user:
     | {
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       }
     | {
-        relationTo: 'public-users';
+        relationTo: "public-users";
         value: string | PublicUser;
       }
     | {
-        relationTo: 'auth-collection';
+        relationTo: "auth-collection";
         value: string | AuthCollection;
       };
   updatedAt: string;
@@ -888,15 +971,15 @@ export interface PayloadPreference {
   id: string;
   user:
     | {
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       }
     | {
-        relationTo: 'public-users';
+        relationTo: "public-users";
         value: string | PublicUser;
       }
     | {
-        relationTo: 'auth-collection';
+        relationTo: "auth-collection";
         value: string | AuthCollection;
       };
   key?: string | null;
@@ -1453,8 +1536,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

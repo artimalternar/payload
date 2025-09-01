@@ -1,5 +1,5 @@
-import { fieldSchemasToFormState } from '@payloadcms/ui/forms/fieldSchemasToFormState'
-import { isValidID } from 'payload'
+import { fieldSchemasToFormState } from '@altenar-payloadcms/ui/forms/fieldSchemasToFormState'
+import { isValidID } from '@altenar/payload'
 
 import type { NodeValidation } from '../../typesServer.js'
 import type { UploadFeatureProps } from './index.js'

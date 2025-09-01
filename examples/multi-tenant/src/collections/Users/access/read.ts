@@ -1,6 +1,6 @@
 import type { User } from '@/payload-types'
-import type { Access, Where } from 'payload'
-import { getTenantFromCookie } from '@payloadcms/plugin-multi-tenant/utilities'
+import type { Access, Where } from '@altenar/payload'
+import { getTenantFromCookie } from '@altenar-payloadcms/plugin-multi-tenant/utilities'
 
 import { isSuperAdmin } from '../../../access/isSuperAdmin'
 import { getUserTenantIDs } from '../../../utilities/getUserTenantIDs'

@@ -1,4 +1,4 @@
-import type { CollectionConfig, Field } from 'payload'
+import type { CollectionConfig, Field } from '@altenar/payload'
 
 import { disabledSlug } from '../../shared.js'
 

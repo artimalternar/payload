@@ -1,4 +1,4 @@
-import type { UpdateGlobalArgs } from 'payload'
+import type { UpdateGlobalArgs } from '@altenar/payload'
 
 import toSnakeCase from 'to-snake-case'
 

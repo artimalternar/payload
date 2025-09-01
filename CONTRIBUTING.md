@@ -8,9 +8,9 @@ Before you submit an issue, please check all existing [open and closed issues](h
 
 ## Security issues & vulnerabilities
 
-If you come across an issue related to security, or a potential attack vector within Payload or one of its dependencies, please DO NOT create a publicly viewable issue. Instead, please contact us directly at [`dev@payloadcms.com`](mailto:dev@payloadcms.com). We will do everything we can to respond to the issue as soon as possible.
+If you come across an issue related to security, or a potential attack vector within Payload or one of its dependencies, please DO NOT create a publicly viewable issue. Instead, please contact us directly at [`payloadcms-dev@altenar.com`](mailto:payloadcms-dev@altenar.com). We will do everything we can to respond to the issue as soon as possible.
 
-If you find a vulnerability within the core Payload repository, and we determine that it is remediable and of significant nature, we will be happy to pay you a reward for your findings and diligence. [`Contact us`](mailto:dev@payloadcms.com) to find out more.
+If you find a vulnerability within the core Payload repository, and we determine that it is remediable and of significant nature, we will be happy to pay you a reward for your findings and diligence. [`Contact us`](mailto:payloadcms-dev@altenar.com) to find out more.
 
 ## Documentation edits
 
@@ -65,7 +65,7 @@ The following command will start Payload with your config: `pnpm dev my-test-dir
 
 By default, payload will [automatically log you in](https://payloadcms.com/docs/authentication/overview#auto-login) with the default credentials. To disable that, you can either pass in the --no-auto-login flag (example: `pnpm dev my-test-dir --no-auto-login`) or set the `PAYLOAD_PUBLIC_DISABLE_AUTO_LOGIN` environment variable to `false`.
 
-The default credentials are `dev@payloadcms.com` as E-Mail and `test` as password. These are used in the auto-login.
+The default credentials are `payloadcms-dev@altenar.com` as E-Mail and `test` as password. These are used in the auto-login.
 
 ### Testing with your own MongoDB database
 

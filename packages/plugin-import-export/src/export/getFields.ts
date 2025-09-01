@@ -1,5 +1,5 @@
-import type { TFunction } from '@payloadcms/translations'
-import type { Config, Field, SelectField } from 'payload'
+import type { TFunction } from '@altenar-payloadcms/translations'
+import type { Config, Field, SelectField } from '@altenar/payload'
 
 import type { ImportExportPluginConfig } from '../types.js'
 
@@ -90,7 +90,7 @@ export const getFields = (config: Config, pluginConfig?: ImportExportPluginConfi
               type: 'number',
               admin: {
                 components: {
-                  Field: '@payloadcms/plugin-import-export/rsc#Page',
+                  Field: '@altenar-payloadcms/plugin-import-export/rsc#Page',
                 },
                 condition: ({ limit }) => {
                   // Show the page field only if limit is set
@@ -112,7 +112,7 @@ export const getFields = (config: Config, pluginConfig?: ImportExportPluginConfi
               type: 'text',
               admin: {
                 components: {
-                  Field: '@payloadcms/plugin-import-export/rsc#SortBy',
+                  Field: '@altenar-payloadcms/plugin-import-export/rsc#SortBy',
                 },
               },
               // @ts-expect-error - this is not correctly typed in plugins right now
@@ -123,7 +123,7 @@ export const getFields = (config: Config, pluginConfig?: ImportExportPluginConfi
               type: 'select',
               admin: {
                 components: {
-                  Field: '@payloadcms/plugin-import-export/rsc#SortOrder',
+                  Field: '@altenar-payloadcms/plugin-import-export/rsc#SortOrder',
                 },
                 // Only show when `sort` has a value
                 condition: ({ sort }) => typeof sort === 'string' && sort.trim().length > 0,
@@ -183,7 +183,7 @@ export const getFields = (config: Config, pluginConfig?: ImportExportPluginConfi
           type: 'radio',
           admin: {
             components: {
-              Field: '@payloadcms/plugin-import-export/rsc#SelectionToUseField',
+              Field: '@altenar-payloadcms/plugin-import-export/rsc#SelectionToUseField',
             },
           },
           options: [
@@ -210,7 +210,7 @@ export const getFields = (config: Config, pluginConfig?: ImportExportPluginConfi
           type: 'text',
           admin: {
             components: {
-              Field: '@payloadcms/plugin-import-export/rsc#FieldsToExport',
+              Field: '@altenar-payloadcms/plugin-import-export/rsc#FieldsToExport',
             },
           },
           hasMany: true,
@@ -222,7 +222,7 @@ export const getFields = (config: Config, pluginConfig?: ImportExportPluginConfi
           type: 'text',
           admin: {
             components: {
-              Field: '@payloadcms/plugin-import-export/rsc#CollectionField',
+              Field: '@altenar-payloadcms/plugin-import-export/rsc#CollectionField',
             },
             hidden: true,
           },
@@ -252,7 +252,7 @@ export const getFields = (config: Config, pluginConfig?: ImportExportPluginConfi
       type: 'ui',
       admin: {
         components: {
-          Field: '@payloadcms/plugin-import-export/rsc#Preview',
+          Field: '@altenar-payloadcms/plugin-import-export/rsc#Preview',
         },
       },
     },

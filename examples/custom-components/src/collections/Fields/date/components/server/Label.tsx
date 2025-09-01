@@ -1,6 +1,6 @@
-import type { DateFieldLabelServerComponent } from 'payload'
+import type { DateFieldLabelServerComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomDateFieldLabelServer: DateFieldLabelServerComponent = ({

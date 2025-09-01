@@ -21,7 +21,7 @@ The Edit View can be swapped out in its entirety for a Custom View, or it can be
 To swap out the entire Edit View with a [Custom View](./custom-views), use the `views.edit.default` property in your [Collection Config](../configuration/collections) or [Global Config](../configuration/globals):
 
 ```tsx
-import { buildConfig } from 'payload'
+import { buildConfig } from '@altenar/payload'
 
 const config = buildConfig({
   // ...
@@ -47,7 +47,7 @@ Here is an example of a custom Edit View:
 
 ```tsx
 import React from 'react'
-import type { DocumentViewServerProps } from 'payload'
+import type { DocumentViewServerProps } from '@altenar/payload'
 
 export function MyCustomServerEditView(props: DocumentViewServerProps) {
   return <div>This is a custom Edit View (Server)</div>
@@ -59,7 +59,7 @@ export function MyCustomServerEditView(props: DocumentViewServerProps) {
 ```tsx
 'use client'
 import React from 'react'
-import type { DocumentViewClientProps } from 'payload'
+import type { DocumentViewClientProps } from '@altenar/payload'
 
 export function MyCustomClientEditView(props: DocumentViewClientProps) {
   return <div>This is a custom Edit View (Client)</div>
@@ -83,7 +83,7 @@ In addition to swapping out the entire Edit View with a [Custom View](./custom-v
 To override Edit View components for a Collection, use the `admin.components.edit` property in your [Collection Config](../configuration/collections):
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const MyCollection: CollectionConfig = {
   // ...
@@ -117,7 +117,7 @@ The following options are available:
 To override Edit View components for Globals, use the `admin.components.elements` property in your [Global Config](../configuration/globals):
 
 ```ts
-import type { GlobalConfig } from 'payload'
+import type { GlobalConfig } from '@altenar/payload'
 
 export const MyGlobal: GlobalConfig = {
   // ...
@@ -152,7 +152,7 @@ The `SaveButton` property allows you to render a custom Save Button in the Edit 
 To add a `SaveButton` component, use the `components.edit.SaveButton` property in your [Collection Config](../configuration/collections) or `components.elements.SaveButton` in your [Global Config](../configuration/globals):
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const MyCollection: CollectionConfig = {
   // ...
@@ -174,8 +174,8 @@ Here's an example of a custom `SaveButton` component:
 
 ```tsx
 import React from 'react'
-import { SaveButton } from '@payloadcms/ui'
-import type { SaveButtonServerProps } from 'payload'
+import { SaveButton } from '@altenar-payloadcms/ui'
+import type { SaveButtonServerProps } from '@altenar/payload'
 
 export function MySaveButton(props: SaveButtonServerProps) {
   return <SaveButton label="Save" />
@@ -187,8 +187,8 @@ export function MySaveButton(props: SaveButtonServerProps) {
 ```tsx
 'use client'
 import React from 'react'
-import { SaveButton } from '@payloadcms/ui'
-import type { SaveButtonClientProps } from 'payload'
+import { SaveButton } from '@altenar-payloadcms/ui'
+import type { SaveButtonClientProps } from '@altenar/payload'
 
 export function MySaveButton(props: SaveButtonClientProps) {
   return <SaveButton label="Save" />
@@ -239,7 +239,7 @@ Here's an example of a custom `beforeDocumentControls` component:
 
 ```tsx
 import React from 'react'
-import type { BeforeDocumentControlsServerProps } from 'payload'
+import type { BeforeDocumentControlsServerProps } from '@altenar/payload'
 
 export function MyCustomDocumentControlButton(
   props: BeforeDocumentControlsServerProps,
@@ -253,7 +253,7 @@ export function MyCustomDocumentControlButton(
 ```tsx
 'use client'
 import React from 'react'
-import type { BeforeDocumentControlsClientProps } from 'payload'
+import type { BeforeDocumentControlsClientProps } from '@altenar/payload'
 
 export function MyCustomDocumentControlButton(
   props: BeforeDocumentControlsClientProps,
@@ -271,7 +271,7 @@ To add `editMenuItems`, use the `components.edit.editMenuItems` property in your
 #### Config Example
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const Pages: CollectionConfig = {
   slug: 'pages',
@@ -294,7 +294,7 @@ Here's an example of a custom `editMenuItems` component:
 ```tsx
 import React from 'react'
 
-import type { EditMenuItemsServerProps } from 'payload'
+import type { EditMenuItemsServerProps } from '@altenar/payload'
 
 export const EditMenuItems = async (props: EditMenuItemsServerProps) => {
   const href = `/custom-action?id=${props.id}`
@@ -316,9 +316,9 @@ export const EditMenuItems = async (props: EditMenuItemsServerProps) => {
 'use client'
 
 import React from 'react'
-import { PopupList } from '@payloadcms/ui'
+import { PopupList } from '@altenar-payloadcms/ui'
 
-import type { EditViewMenuItemClientProps } from 'payload'
+import type { EditViewMenuItemClientProps } from '@altenar/payload'
 
 export const EditMenuItems = (props: EditViewMenuItemClientProps) => {
   const handleClick = () => {
@@ -354,7 +354,7 @@ The `SaveDraftButton` property allows you to render a custom Save Draft Button i
 To add a `SaveDraftButton` component, use the `components.edit.SaveDraftButton` property in your [Collection Config](../configuration/collections) or `components.elements.SaveDraftButton` in your [Global Config](../configuration/globals):
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const MyCollection: CollectionConfig = {
   // ...
@@ -376,8 +376,8 @@ Here's an example of a custom `SaveDraftButton` component:
 
 ```tsx
 import React from 'react'
-import { SaveDraftButton } from '@payloadcms/ui'
-import type { SaveDraftButtonServerProps } from 'payload'
+import { SaveDraftButton } from '@altenar-payloadcms/ui'
+import type { SaveDraftButtonServerProps } from '@altenar/payload'
 
 export function MySaveDraftButton(props: SaveDraftButtonServerProps) {
   return <SaveDraftButton />
@@ -389,8 +389,8 @@ export function MySaveDraftButton(props: SaveDraftButtonServerProps) {
 ```tsx
 'use client'
 import React from 'react'
-import { SaveDraftButton } from '@payloadcms/ui'
-import type { SaveDraftButtonClientProps } from 'payload'
+import { SaveDraftButton } from '@altenar-payloadcms/ui'
+import type { SaveDraftButtonClientProps } from '@altenar/payload'
 
 export function MySaveDraftButton(props: SaveDraftButtonClientProps) {
   return <SaveDraftButton />
@@ -404,7 +404,7 @@ The `PublishButton` property allows you to render a custom Publish Button in the
 To add a `PublishButton` component, use the `components.edit.PublishButton` property in your [Collection Config](../configuration/collections) or `components.elements.PublishButton` in your [Global Config](../configuration/globals):
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const MyCollection: CollectionConfig = {
   // ...
@@ -426,8 +426,8 @@ Here's an example of a custom `PublishButton` component:
 
 ```tsx
 import React from 'react'
-import { PublishButton } from '@payloadcms/ui'
-import type { PublishButtonClientProps } from 'payload'
+import { PublishButton } from '@altenar-payloadcms/ui'
+import type { PublishButtonClientProps } from '@altenar/payload'
 
 export function MyPublishButton(props: PublishButtonServerProps) {
   return <PublishButton label="Publish" />
@@ -439,8 +439,8 @@ export function MyPublishButton(props: PublishButtonServerProps) {
 ```tsx
 'use client'
 import React from 'react'
-import { PublishButton } from '@payloadcms/ui'
-import type { PublishButtonClientProps } from 'payload'
+import { PublishButton } from '@altenar-payloadcms/ui'
+import type { PublishButtonClientProps } from '@altenar/payload'
 
 export function MyPublishButton(props: PublishButtonClientProps) {
   return <PublishButton label="Publish" />
@@ -454,7 +454,7 @@ The `PreviewButton` property allows you to render a custom Preview Button in the
 To add a `PreviewButton` component, use the `components.edit.PreviewButton` property in your [Collection Config](../configuration/collections) or `components.elements.PreviewButton` in your [Global Config](../configuration/globals):
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const MyCollection: CollectionConfig = {
   // ...
@@ -476,8 +476,8 @@ Here's an example of a custom `PreviewButton` component:
 
 ```tsx
 import React from 'react'
-import { PreviewButton } from '@payloadcms/ui'
-import type { PreviewButtonServerProps } from 'payload'
+import { PreviewButton } from '@altenar-payloadcms/ui'
+import type { PreviewButtonServerProps } from '@altenar/payload'
 
 export function MyPreviewButton(props: PreviewButtonServerProps) {
   return <PreviewButton />
@@ -489,8 +489,8 @@ export function MyPreviewButton(props: PreviewButtonServerProps) {
 ```tsx
 'use client'
 import React from 'react'
-import { PreviewButton } from '@payloadcms/ui'
-import type { PreviewButtonClientProps } from 'payload'
+import { PreviewButton } from '@altenar-payloadcms/ui'
+import type { PreviewButtonClientProps } from '@altenar/payload'
 
 export function MyPreviewButton(props: PreviewButtonClientProps) {
   return <PreviewButton />
@@ -504,7 +504,7 @@ The `Description` property allows you to render a custom description of the Coll
 To add a `Description` component, use the `components.edit.Description` property in your [Collection Config](../configuration/collections) or `components.elements.Description` in your [Global Config](../configuration/globals):
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const MyCollection: CollectionConfig = {
   // ...
@@ -529,7 +529,7 @@ Here's an example of a custom `Description` component:
 
 ```tsx
 import React from 'react'
-import type { ViewDescriptionServerProps } from 'payload'
+import type { ViewDescriptionServerProps } from '@altenar/payload'
 
 export function MyDescriptionComponent(props: ViewDescriptionServerProps) {
   return <div>This is a custom description component (Server)</div>
@@ -541,7 +541,7 @@ export function MyDescriptionComponent(props: ViewDescriptionServerProps) {
 ```tsx
 'use client'
 import React from 'react'
-import type { ViewDescriptionClientProps } from 'payload'
+import type { ViewDescriptionClientProps } from '@altenar/payload'
 
 export function MyDescriptionComponent(props: ViewDescriptionClientProps) {
   return <div>This is a custom description component (Client)</div>
@@ -555,7 +555,7 @@ The `Upload` property allows you to render a custom file upload component in the
 To add an `Upload` component, use the `components.edit.Upload` property in your [Collection Config](../configuration/collections):
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const MyCollection: CollectionConfig = {
   // ...

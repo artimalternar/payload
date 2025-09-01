@@ -1,7 +1,7 @@
 'use client'
 
-import { CopyToClipboard, Link, useConfig, useField } from '@payloadcms/ui'
-import { formatAdminURL } from 'payload/shared'
+import { CopyToClipboard, Link, useConfig, useField } from '@altenar-payloadcms/ui'
+import { formatAdminURL } from '@altenar/payload/shared'
 import React from 'react'
 
 export const LinkToDocClient: React.FC = () => {

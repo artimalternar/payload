@@ -1,11 +1,11 @@
-import type { Field } from 'payload'
+import type { Field } from '@altenar/payload'
 
 import {
   FixedToolbarFeature,
   HeadingFeature,
   InlineToolbarFeature,
   lexicalEditor,
-} from '@payloadcms/richtext-lexical'
+} from '@altenar-payloadcms/richtext-lexical'
 
 import { linkGroup } from '@/fields/linkGroup'
 

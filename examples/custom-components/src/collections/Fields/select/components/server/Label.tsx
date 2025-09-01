@@ -1,6 +1,6 @@
-import type { SelectFieldLabelServerComponent } from 'payload'
+import type { SelectFieldLabelServerComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomSelectFieldLabelServer: SelectFieldLabelServerComponent = ({

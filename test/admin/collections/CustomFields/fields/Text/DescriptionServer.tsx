@@ -1,4 +1,4 @@
-import type { TextFieldDescriptionServerComponent } from 'payload'
+import type { TextFieldDescriptionServerComponent } from '@altenar/payload'
 
 import React from 'react'
 

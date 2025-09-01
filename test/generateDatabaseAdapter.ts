@@ -7,7 +7,7 @@ const dirname = path.dirname(filename)
 
 export const allDatabaseAdapters = {
   mongodb: `
-  import { mongooseAdapter } from '@payloadcms/db-mongodb'
+  import { mongooseAdapter } from '@altenar-payloadcms/db-mongodb'
 
   export const databaseAdapter = mongooseAdapter({
     ensureIndexes: true,
@@ -22,7 +22,7 @@ export const allDatabaseAdapters = {
     },
   })`,
   firestore: `
-  import { mongooseAdapter, compatibilityOptions } from '@payloadcms/db-mongodb'
+  import { mongooseAdapter, compatibilityOptions } from '@altenar-payloadcms/db-mongodb'
 
   export const databaseAdapter = mongooseAdapter({
     ...compatibilityOptions.firestore,
@@ -41,7 +41,7 @@ export const allDatabaseAdapters = {
     useAlternativeDropDatabase: false,
   })`,
   postgres: `
-  import { postgresAdapter } from '@payloadcms/db-postgres'
+  import { postgresAdapter } from '@altenar-payloadcms/db-postgres'
 
   export const databaseAdapter = postgresAdapter({
     pool: {
@@ -49,7 +49,7 @@ export const allDatabaseAdapters = {
     },
   })`,
   'postgres-custom-schema': `
-  import { postgresAdapter } from '@payloadcms/db-postgres'
+  import { postgresAdapter } from '@altenar-payloadcms/db-postgres'
 
   export const databaseAdapter = postgresAdapter({
     pool: {
@@ -58,7 +58,7 @@ export const allDatabaseAdapters = {
     schemaName: 'custom',
   })`,
   'postgres-uuid': `
-    import { postgresAdapter } from '@payloadcms/db-postgres'
+    import { postgresAdapter } from '@altenar-payloadcms/db-postgres'
 
   export const databaseAdapter = postgresAdapter({
     idType: 'uuid',
@@ -67,7 +67,7 @@ export const allDatabaseAdapters = {
     },
   })`,
   'postgres-read-replica': `
-  import { postgresAdapter } from '@payloadcms/db-postgres'
+  import { postgresAdapter } from '@altenar-payloadcms/db-postgres'
 
   export const databaseAdapter = postgresAdapter({
     pool: {
@@ -77,7 +77,7 @@ export const allDatabaseAdapters = {
   })
   `,
   'vercel-postgres-read-replica': `
-  import { vercelPostgresAdapter } from '@payloadcms/db-vercel-postgres'
+  import { vercelPostgresAdapter } from '@altenar-payloadcms/db-vercel-postgres'
 
   export const databaseAdapter = vercelPostgresAdapter({
     pool: {
@@ -105,7 +105,7 @@ export const allDatabaseAdapters = {
     },
   })`,
   supabase: `
-  import { postgresAdapter } from '@payloadcms/db-postgres'
+  import { postgresAdapter } from '@altenar-payloadcms/db-postgres'
 
   export const databaseAdapter = postgresAdapter({
     pool: {

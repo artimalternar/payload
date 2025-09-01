@@ -26,7 +26,7 @@ import {
   TableCellNode,
 } from '@lexical/table'
 import { mergeRegister } from '@lexical/utils'
-import { useScrollInfo } from '@payloadcms/ui'
+import { useScrollInfo } from '@altenar-payloadcms/ui'
 import {
   $createParagraphNode,
   $getRoot,

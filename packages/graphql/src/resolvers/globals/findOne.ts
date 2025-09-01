@@ -1,6 +1,6 @@
-import type { Document, SanitizedGlobalConfig } from 'payload'
+import type { Document, SanitizedGlobalConfig } from '@altenar/payload'
 
-import { findOneOperation, isolateObjectProperty } from 'payload'
+import { findOneOperation, isolateObjectProperty } from '@altenar/payload'
 
 import type { Context } from '../types.js'
 

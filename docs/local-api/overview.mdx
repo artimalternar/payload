@@ -47,7 +47,7 @@ const afterChangeHook: CollectionAfterChangeHook = async ({
 If you want to import Payload in places where you don't have the option to access it from function arguments or `req`, you can import it and initialize it.
 
 ```ts
-import { getPayload } from 'payload'
+import { getPayload } from '@altenar/payload'
 import config from '@payload-config'
 
 const payload = await getPayload({ config })
@@ -372,7 +372,7 @@ const result = await payload.login({
   collection: 'users', // required
   data: {
     // required
-    email: 'dev@payloadcms.com',
+    email: 'payloadcms-dev@altenar.com',
     password: 'rip',
   },
   req: req, // optional, pass a Request object to be provided to all hooks
@@ -392,7 +392,7 @@ const token = await payload.forgotPassword({
   collection: 'users', // required
   data: {
     // required
-    email: 'dev@payloadcms.com',
+    email: 'payloadcms-dev@altenar.com',
   },
   req: req, // pass a Request object to be provided to all hooks
 })
@@ -425,7 +425,7 @@ const result = await payload.unlock({
   collection: 'users', // required
   data: {
     // required
-    email: 'dev@payloadcms.com',
+    email: 'payloadcms-dev@altenar.com',
   },
   req: req, // optional, pass a Request object to be provided to all hooks
   overrideAccess: true,

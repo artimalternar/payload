@@ -4,11 +4,11 @@ import type {
   FieldPaths,
   FlattenedBlock,
   ServerComponentProps,
-} from 'payload'
+} from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
-import { createClientField, MissingEditorProp } from 'payload'
-import { fieldIsHiddenOrDisabled } from 'payload/shared'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { createClientField, MissingEditorProp } from '@altenar/payload'
+import { fieldIsHiddenOrDisabled } from '@altenar/payload/shared'
 
 import type { RenderFieldMethod } from './types.js'
 

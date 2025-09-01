@@ -1,6 +1,6 @@
-import { nodemailerAdapter } from '@payloadcms/email-nodemailer'
+import { nodemailerAdapter } from '@altenar-payloadcms/email-nodemailer'
 import path from 'path'
-import { getFileByPath } from 'payload'
+import { getFileByPath } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import { buildConfigWithDefaults } from '../buildConfigWithDefaults.js'

@@ -1,4 +1,4 @@
-import type { SetColumnID } from '@payloadcms/drizzle/types'
+import type { SetColumnID } from '@altenar-payloadcms/drizzle/types'
 
 import type { SQLiteAdapter } from '../types.js'
 

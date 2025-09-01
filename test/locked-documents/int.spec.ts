@@ -1,8 +1,8 @@
-import type { Payload, SanitizedCollectionConfig, SanitizedGlobalConfig } from 'payload'
+import type { Payload, SanitizedCollectionConfig, SanitizedGlobalConfig } from '@altenar/payload'
 
 import path from 'path'
-import { Locked, NotFound } from 'payload'
-import { wait } from 'payload/shared'
+import { Locked, NotFound } from '@altenar/payload'
+import { wait } from '@altenar/payload/shared'
 import { fileURLToPath } from 'url'
 
 import type { Post, User } from './payload-types.js'

@@ -1,7 +1,7 @@
 'use client'
 
-import type { Data, ViewTypes } from 'payload'
-import type { FolderOrDocument } from 'payload/shared'
+import type { Data, ViewTypes } from '@altenar/payload'
+import type { FolderOrDocument } from '@altenar/payload/shared'
 
 import React, { useEffect } from 'react'
 

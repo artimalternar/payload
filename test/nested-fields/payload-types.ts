@@ -13,53 +13,53 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji";
 
 export interface Config {
   auth: {
@@ -67,19 +67,25 @@ export interface Config {
   };
   blocks: {};
   collections: {
-    'nested-fields': NestedField;
+    "nested-fields": NestedField;
     users: User;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
-    'nested-fields': NestedFieldsSelect<false> | NestedFieldsSelect<true>;
+    "nested-fields": NestedFieldsSelect<false> | NestedFieldsSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
@@ -88,7 +94,7 @@ export interface Config {
   globalsSelect: {};
   locale: null;
   user: User & {
-    collection: 'users';
+    collection: "users";
   };
   jobs: {
     tasks: unknown;
@@ -134,7 +140,7 @@ export interface NestedField {
                     | null;
                   id?: string | null;
                   blockName?: string | null;
-                  blockType: 'blockWithFields';
+                  blockType: "blockWithFields";
                 }[]
               | null;
           };
@@ -154,7 +160,7 @@ export interface NestedField {
                 | null;
               id?: string | null;
               blockName?: string | null;
-              blockType: 'block-1';
+              blockType: "block-1";
             }
           | {
               items?:
@@ -165,7 +171,7 @@ export interface NestedField {
                 | null;
               id?: string | null;
               blockName?: string | null;
-              blockType: 'block-2';
+              blockType: "block-2";
             }
         )[]
       | null;
@@ -181,7 +187,7 @@ export interface NestedField {
               | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'block-1';
+            blockType: "block-1";
           }
         | {
             items?:
@@ -192,7 +198,7 @@ export interface NestedField {
               | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'block-2';
+            blockType: "block-2";
           }
       )[]
     | null;
@@ -224,16 +230,16 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'nested-fields';
+        relationTo: "nested-fields";
         value: string | NestedField;
       } | null)
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   updatedAt: string;
@@ -246,7 +252,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: string;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   key?: string | null;
@@ -314,7 +320,7 @@ export interface NestedFieldsSelect<T extends boolean = true> {
         layout?:
           | T
           | {
-              'block-1'?:
+              "block-1"?:
                 | T
                 | {
                     items?:
@@ -326,7 +332,7 @@ export interface NestedFieldsSelect<T extends boolean = true> {
                     id?: T;
                     blockName?: T;
                   };
-              'block-2'?:
+              "block-2"?:
                 | T
                 | {
                     items?:
@@ -343,7 +349,7 @@ export interface NestedFieldsSelect<T extends boolean = true> {
   blocksWithSimilarConfigs?:
     | T
     | {
-        'block-1'?:
+        "block-1"?:
           | T
           | {
               items?:
@@ -355,7 +361,7 @@ export interface NestedFieldsSelect<T extends boolean = true> {
               id?: T;
               blockName?: T;
             };
-        'block-2'?:
+        "block-2"?:
           | T
           | {
               items?:
@@ -426,8 +432,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

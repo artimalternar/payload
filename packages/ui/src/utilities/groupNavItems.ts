@@ -1,12 +1,12 @@
-import type { I18nClient } from '@payloadcms/translations'
+import type { I18nClient } from '@altenar-payloadcms/translations'
 import type {
   SanitizedCollectionConfig,
   SanitizedGlobalConfig,
   SanitizedPermissions,
   StaticLabel,
-} from 'payload'
+} from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 
 export enum EntityType {
   collection = 'collections',

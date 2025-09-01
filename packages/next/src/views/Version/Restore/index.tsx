@@ -1,8 +1,8 @@
 'use client'
 
-import type { ClientCollectionConfig, ClientGlobalConfig, SanitizedCollectionConfig } from 'payload'
+import type { ClientCollectionConfig, ClientGlobalConfig, SanitizedCollectionConfig } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import {
   Button,
   ConfirmationModal,
@@ -12,10 +12,10 @@ import {
   useModal,
   useRouteTransition,
   useTranslation,
-} from '@payloadcms/ui'
-import { requests } from '@payloadcms/ui/shared'
+} from '@altenar-payloadcms/ui'
+import { requests } from '@altenar-payloadcms/ui/shared'
 import { useRouter } from 'next/navigation.js'
-import { formatAdminURL } from 'payload/shared'
+import { formatAdminURL } from '@altenar/payload/shared'
 
 import './index.scss'
 

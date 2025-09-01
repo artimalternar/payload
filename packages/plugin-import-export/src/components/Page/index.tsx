@@ -1,8 +1,8 @@
 'use client'
 
-import type { NumberFieldClientComponent } from 'payload'
+import type { NumberFieldClientComponent } from '@altenar/payload'
 
-import { NumberField, useField } from '@payloadcms/ui'
+import { NumberField, useField } from '@altenar-payloadcms/ui'
 import React, { useEffect } from 'react'
 
 import './index.scss'

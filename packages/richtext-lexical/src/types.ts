@@ -9,7 +9,7 @@ import type {
   SanitizedConfig,
   ServerFieldBase,
   StaticLabel,
-} from 'payload'
+} from '@altenar/payload'
 
 import type {
   BaseClientFeatureProps,

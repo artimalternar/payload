@@ -1,4 +1,4 @@
-import type { RelationshipFieldSingleValidation, SingleRelationshipField } from 'payload'
+import type { RelationshipFieldSingleValidation, SingleRelationshipField } from '@altenar/payload'
 
 import type { RootTenantFieldConfigOverrides } from '../../types.js'
 
@@ -58,7 +58,7 @@ export const tenantField = ({
       components: {
         ...(overrides.admin?.components || {}),
         Field: {
-          path: '@payloadcms/plugin-multi-tenant/client#TenantField',
+          path: '@altenar-payloadcms/plugin-multi-tenant/client#TenantField',
           ...(typeof overrides.admin?.components?.Field !== 'string'
             ? overrides.admin?.components?.Field || {}
             : {}),

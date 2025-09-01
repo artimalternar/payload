@@ -1,4 +1,4 @@
-import type { FlattenedField, Where } from 'payload'
+import type { FlattenedField, Where } from '@altenar/payload'
 
 import type { MongooseAdapter } from '../index.js'
 

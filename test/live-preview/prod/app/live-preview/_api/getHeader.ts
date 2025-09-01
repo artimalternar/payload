@@ -1,5 +1,5 @@
 import config from '@payload-config'
-import { getPayload } from 'payload'
+import { getPayload } from '@altenar/payload'
 
 import type { Header } from '../../../../payload-types.js'
 

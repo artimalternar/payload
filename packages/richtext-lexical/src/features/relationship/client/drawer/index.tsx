@@ -1,5 +1,5 @@
 'use client'
-import type { ListDrawerProps } from '@payloadcms/ui'
+import type { ListDrawerProps } from '@altenar-payloadcms/ui'
 import type { LexicalEditor } from 'lexical'
 
 import { useLexicalComposerContext } from '@lexical/react/LexicalComposerContext.js'

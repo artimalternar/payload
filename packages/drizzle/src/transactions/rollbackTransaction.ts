@@ -1,4 +1,4 @@
-import type { RollbackTransaction } from 'payload'
+import type { RollbackTransaction } from '@altenar/payload'
 
 export const rollbackTransaction: RollbackTransaction = async function rollbackTransaction(
   incomingID = '',

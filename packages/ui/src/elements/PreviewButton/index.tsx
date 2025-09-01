@@ -1,5 +1,5 @@
 'use client'
-import type { PreviewButtonClientProps } from 'payload'
+import type { PreviewButtonClientProps } from '@altenar/payload'
 
 import React from 'react'
 

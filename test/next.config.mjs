@@ -1,6 +1,6 @@
 import bundleAnalyzer from '@next/bundle-analyzer'
 
-import { withPayload } from '@payloadcms/next/withPayload'
+import { withPayload } from '@altenar-payloadcms/next/withPayload'
 import path from 'path'
 import { fileURLToPath } from 'url'
 

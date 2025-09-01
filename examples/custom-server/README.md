@@ -2,7 +2,7 @@
 
 Run the following command to create a project from the example:
 
-- `npx create-payload-app --example custom-server`
+- `npx @altenar/create-payload-app --example custom-server`
 
 Uses a [Next.js Custom Server](https://nextjs.org/docs/pages/building-your-application/configuring/custom-server) with express.
 

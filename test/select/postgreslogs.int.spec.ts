@@ -1,5 +1,5 @@
 /* eslint-disable jest/require-top-level-describe */
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
 import path from 'path'
 import { assert } from 'ts-essentials'

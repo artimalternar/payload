@@ -1,5 +1,5 @@
 import type { Klass, LexicalNode, LexicalNodeReplacement, SerializedEditorState } from 'lexical'
-import type { ClientBlock } from 'payload'
+import type { ClientBlock } from '@altenar/payload'
 
 import { createHeadlessEditor } from '@lexical/headless'
 

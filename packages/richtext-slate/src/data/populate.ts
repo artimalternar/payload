@@ -1,6 +1,6 @@
-import type { Collection, Field, PayloadRequest, RichTextField, SelectType } from 'payload'
+import type { Collection, Field, PayloadRequest, RichTextField, SelectType } from '@altenar/payload'
 
-import { createDataloaderCacheKey } from 'payload'
+import { createDataloaderCacheKey } from '@altenar/payload'
 
 import type { AdapterArguments } from '../types.js'
 

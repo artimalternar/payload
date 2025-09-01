@@ -1,6 +1,6 @@
 'use client'
 
-import { fieldIsHiddenOrDisabled, getFieldPaths, getFieldPermissions } from 'payload/shared'
+import { fieldIsHiddenOrDisabled, getFieldPaths, getFieldPermissions } from '@altenar/payload/shared'
 import React from 'react'
 
 import type { RenderFieldsProps } from './types.js'

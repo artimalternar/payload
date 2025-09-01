@@ -1,8 +1,8 @@
-import type { MongooseAdapter } from '@payloadcms/db-mongodb'
+import type { MongooseAdapter } from '@altenar-payloadcms/db-mongodb'
 import type { IndexDirection, IndexOptions } from 'mongoose'
 
 import path from 'path'
-import { type Payload, reload } from 'payload'
+import { type Payload, reload } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import type { NextRESTClient } from '../helpers/NextRESTClient.js'

@@ -1,9 +1,9 @@
 'use client'
 
-import type { ListDrawerProps } from '@payloadcms/ui'
-import type { ClientCollectionConfig } from 'payload'
+import type { ListDrawerProps } from '@altenar-payloadcms/ui'
+import type { ClientCollectionConfig } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import {
   Button,
   DrawerToggler,
@@ -14,7 +14,7 @@ import {
   useListDrawer,
   usePayloadAPI,
   useTranslation,
-} from '@payloadcms/ui'
+} from '@altenar-payloadcms/ui'
 import React, { useCallback, useReducer, useState } from 'react'
 import { Transforms } from 'slate'
 import { ReactEditor, useFocused, useSelected, useSlateStatic } from 'slate-react'

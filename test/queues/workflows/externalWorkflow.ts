@@ -1,4 +1,4 @@
-import type { WorkflowConfig } from 'payload'
+import type { WorkflowConfig } from '@altenar/payload'
 
 import path from 'path'
 import { fileURLToPath } from 'url'

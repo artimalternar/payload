@@ -1,7 +1,7 @@
 'use client'
-import type { RadioFieldLabelClientComponent } from 'payload'
+import type { RadioFieldLabelClientComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomRadioFieldLabelClient: RadioFieldLabelClientComponent = ({ field, path }) => {

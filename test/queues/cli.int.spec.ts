@@ -5,8 +5,8 @@ import {
   getPayload,
   migrateCLI,
   type SanitizedConfig,
-} from 'payload'
-import { wait } from 'payload/shared'
+} from '@altenar/payload'
+import { wait } from '@altenar/payload/shared'
 import { fileURLToPath } from 'url'
 
 import { initPayloadInt } from '../helpers/initPayloadInt.js'

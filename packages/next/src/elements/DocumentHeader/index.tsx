@@ -1,12 +1,12 @@
-import type { I18n } from '@payloadcms/translations'
+import type { I18n } from '@altenar-payloadcms/translations'
 import type {
   PayloadRequest,
   SanitizedCollectionConfig,
   SanitizedGlobalConfig,
   SanitizedPermissions,
-} from 'payload'
+} from '@altenar/payload'
 
-import { Gutter, RenderTitle } from '@payloadcms/ui'
+import { Gutter, RenderTitle } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 import { DocumentTabs } from './Tabs/index.js'

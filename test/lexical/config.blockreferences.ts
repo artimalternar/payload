@@ -1,6 +1,6 @@
 /* eslint-disable no-restricted-exports */
 
-import type { BlockSlug } from 'payload'
+import type { BlockSlug } from '@altenar/payload'
 
 import { buildConfigWithDefaults } from '../buildConfigWithDefaults.js'
 import { autoDedupeBlocksPlugin } from '../helpers/autoDedupeBlocksPlugin/index.js'

@@ -1,6 +1,6 @@
-import type { Collection } from 'payload'
+import type { Collection } from '@altenar/payload'
 
-import { isolateObjectProperty, unlockOperation } from 'payload'
+import { isolateObjectProperty, unlockOperation } from '@altenar/payload'
 
 import type { Context } from '../types.js'
 

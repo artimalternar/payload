@@ -1,18 +1,18 @@
 'use client'
-import type { DefaultNodeTypes, SerializedBlockNode } from '@payloadcms/richtext-lexical'
-import type { SerializedEditorState } from '@payloadcms/richtext-lexical/lexical'
+import type { DefaultNodeTypes, SerializedBlockNode } from '@altenar-payloadcms/richtext-lexical'
+import type { SerializedEditorState } from '@altenar-payloadcms/richtext-lexical/lexical'
 
-import { getRestPopulateFn } from '@payloadcms/richtext-lexical/client'
+import { getRestPopulateFn } from '@altenar-payloadcms/richtext-lexical/client'
 import {
   convertLexicalToHTML,
   type HTMLConvertersFunction,
-} from '@payloadcms/richtext-lexical/html'
+} from '@altenar-payloadcms/richtext-lexical/html'
 import {
   convertLexicalToHTMLAsync,
   type HTMLConvertersFunctionAsync,
-} from '@payloadcms/richtext-lexical/html-async'
-import { type JSXConvertersFunction, RichText } from '@payloadcms/richtext-lexical/react'
-import { useConfig, useDocumentInfo, usePayloadAPI } from '@payloadcms/ui'
+} from '@altenar-payloadcms/richtext-lexical/html-async'
+import { type JSXConvertersFunction, RichText } from '@altenar-payloadcms/richtext-lexical/react'
+import { useConfig, useDocumentInfo, usePayloadAPI } from '@altenar-payloadcms/ui'
 import React, { useEffect, useMemo, useState } from 'react'
 
 const jsxConverters: JSXConvertersFunction<DefaultNodeTypes | SerializedBlockNode<any>> = ({

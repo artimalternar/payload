@@ -1,7 +1,7 @@
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
 import path from 'path'
-import { getFileByPath } from 'payload'
+import { getFileByPath } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import { devUser } from '../credentials.js'

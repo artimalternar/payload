@@ -4,10 +4,10 @@ import type {
   TypeWithID,
   UploadField,
   UploadFieldDiffServerComponent,
-} from 'payload'
+} from '@altenar/payload'
 
-import { getTranslation, type I18nClient } from '@payloadcms/translations'
-import { FieldDiffContainer, File, getHTMLDiffComponents } from '@payloadcms/ui/rsc'
+import { getTranslation, type I18nClient } from '@altenar-payloadcms/translations'
+import { FieldDiffContainer, File, getHTMLDiffComponents } from '@altenar-payloadcms/ui/rsc'
 
 import './index.scss'
 

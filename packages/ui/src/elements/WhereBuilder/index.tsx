@@ -1,8 +1,8 @@
 'use client'
-import type { Operator } from 'payload'
+import type { Operator } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
-import { transformWhereQuery, validateWhereQuery } from 'payload/shared'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { transformWhereQuery, validateWhereQuery } from '@altenar/payload/shared'
 import React, { useMemo } from 'react'
 
 import type { AddCondition, RemoveCondition, UpdateCondition, WhereBuilderProps } from './types.js'

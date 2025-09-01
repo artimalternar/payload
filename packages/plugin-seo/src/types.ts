@@ -1,4 +1,4 @@
-import type { DocumentInfoContext } from '@payloadcms/ui'
+import type { DocumentInfoContext } from '@altenar-payloadcms/ui'
 import type {
   CollectionConfig,
   CollectionSlug,
@@ -7,7 +7,7 @@ import type {
   GlobalSlug,
   PayloadRequest,
   UploadCollectionSlug,
-} from 'payload'
+} from '@altenar/payload'
 
 export type FieldsOverride = (args: { defaultFields: Field[] }) => Field[]
 

@@ -1,7 +1,7 @@
-import type { DrizzleAdapter } from '@payloadcms/drizzle/types'
-import type { Init } from 'payload'
+import type { DrizzleAdapter } from '@altenar-payloadcms/drizzle/types'
+import type { Init } from '@altenar/payload'
 
-import { buildDrizzleRelations, buildRawSchema, executeSchemaHooks } from '@payloadcms/drizzle'
+import { buildDrizzleRelations, buildRawSchema, executeSchemaHooks } from '@altenar-payloadcms/drizzle'
 
 import type { SQLiteAdapter } from './types.js'
 

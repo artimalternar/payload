@@ -1,4 +1,4 @@
-import type { PaginatedDocs } from 'payload'
+import type { PaginatedDocs } from '@altenar/payload'
 
 export type PopulateDocs = (
   ids: (number | string)[],

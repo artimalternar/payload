@@ -1,11 +1,11 @@
 'use client'
-import type { OptionObject, SanitizedCollectionConfig } from 'payload'
+import type { OptionObject, SanitizedCollectionConfig } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 // TODO: abstract the `next/navigation` dependency out from this component
 import { usePathname, useRouter, useSearchParams } from 'next/navigation.js'
-import { sortableFieldTypes } from 'payload'
-import { fieldAffectsData } from 'payload/shared'
+import { sortableFieldTypes } from '@altenar/payload'
+import { fieldAffectsData } from '@altenar/payload/shared'
 import * as qs from 'qs-esm'
 import React, { useEffect, useState } from 'react'
 

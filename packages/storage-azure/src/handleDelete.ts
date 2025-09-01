@@ -1,6 +1,6 @@
 import type { ContainerClient } from '@azure/storage-blob'
-import type { HandleDelete } from '@payloadcms/plugin-cloud-storage/types'
-import type { CollectionConfig } from 'payload'
+import type { HandleDelete } from '@altenar-payloadcms/plugin-cloud-storage/types'
+import type { CollectionConfig } from '@altenar/payload'
 
 import path from 'path'
 

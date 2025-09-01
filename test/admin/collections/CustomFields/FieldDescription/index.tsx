@@ -1,7 +1,7 @@
 'use client'
-import type { FieldDescriptionClientComponent } from 'payload'
+import type { FieldDescriptionClientComponent } from '@altenar/payload'
 
-import { useFormFields } from '@payloadcms/ui'
+import { useFormFields } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const FieldDescriptionComponent: FieldDescriptionClientComponent = ({ path }) => {

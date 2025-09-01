@@ -5,7 +5,7 @@ This adapter allows you to send emails using the [Resend](https://resend.com) RE
 ## Installation
 
 ```sh
-pnpm add @payloadcms/email-resend
+pnpm add @altenar-payloadcms/email-resend
 ```
 
 ## Usage
@@ -18,11 +18,11 @@ pnpm add @payloadcms/email-resend
 
 ```ts
 // payload.config.js
-import { resendAdapter } from '@payloadcms/email-resend'
+import { resendAdapter } from '@altenar-payloadcms/email-resend'
 
 export default buildConfig({
   email: resendAdapter({
-    defaultFromAddress: 'dev@payloadcms.com',
+    defaultFromAddress: 'payloadcms-dev@altenar.com',
     defaultFromName: 'Payload CMS',
     apiKey: process.env.RESEND_API_KEY || '',
   }),

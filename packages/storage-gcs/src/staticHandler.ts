@@ -1,8 +1,8 @@
-import type { StaticHandler } from '@payloadcms/plugin-cloud-storage/types'
-import type { CollectionConfig } from 'payload'
+import type { StaticHandler } from '@altenar-payloadcms/plugin-cloud-storage/types'
+import type { CollectionConfig } from '@altenar/payload'
 
 import { ApiError, type Storage } from '@google-cloud/storage'
-import { getFilePrefix } from '@payloadcms/plugin-cloud-storage/utilities'
+import { getFilePrefix } from '@altenar-payloadcms/plugin-cloud-storage/utilities'
 import path from 'path'
 
 interface Args {

@@ -1,6 +1,6 @@
-import type { TextFieldLabelServerComponent } from 'payload'
+import type { TextFieldLabelServerComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomTextFieldLabelServer: TextFieldLabelServerComponent = ({

@@ -9,7 +9,7 @@ import {
   useForm,
   useFormModified,
   useTranslation,
-} from '@payloadcms/ui'
+} from '@altenar-payloadcms/ui'
 import React from 'react'
 
 import type {

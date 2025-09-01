@@ -1,11 +1,11 @@
 'use client'
-import type { FormProps, UserWithToken } from '@payloadcms/ui'
+import type { FormProps, UserWithToken } from '@altenar-payloadcms/ui'
 import type {
   DocumentPreferences,
   FormState,
   LoginWithUsernameOptions,
   SanitizedDocumentPermissions,
-} from 'payload'
+} from '@altenar/payload'
 
 import {
   ConfirmPasswordField,
@@ -18,8 +18,8 @@ import {
   useConfig,
   useServerFunctions,
   useTranslation,
-} from '@payloadcms/ui'
-import { abortAndIgnore, handleAbortRef } from '@payloadcms/ui/shared'
+} from '@altenar-payloadcms/ui'
+import { abortAndIgnore, handleAbortRef } from '@altenar-payloadcms/ui/shared'
 import React, { useEffect } from 'react'
 
 export const CreateFirstUserClient: React.FC<{

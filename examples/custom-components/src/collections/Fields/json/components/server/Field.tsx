@@ -1,7 +1,7 @@
-import type { JSONFieldServerComponent } from 'payload'
+import type { JSONFieldServerComponent } from '@altenar/payload'
 import type React from 'react'
 
-import { JSONField } from '@payloadcms/ui'
+import { JSONField } from '@altenar-payloadcms/ui'
 
 export const CustomJSONFieldServer: JSONFieldServerComponent = ({
   clientField,

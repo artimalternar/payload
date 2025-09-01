@@ -1,13 +1,13 @@
-import { DefaultTemplate } from '@payloadcms/next/templates'
+import { DefaultTemplate } from '@altenar-payloadcms/next/templates'
 import LinkImport from 'next/link.js'
 import { redirect } from 'next/navigation.js'
 import React from 'react'
 
 const Link = 'default' in LinkImport ? LinkImport.default : LinkImport
 
-import type { AdminViewServerProps } from 'payload'
+import type { AdminViewServerProps } from '@altenar/payload'
 
-import { Button, SetStepNav } from '@payloadcms/ui'
+import { Button, SetStepNav } from '@altenar-payloadcms/ui'
 
 import { customViewPath } from '../../../shared.js'
 import './index.scss'

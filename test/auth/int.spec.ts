@@ -6,12 +6,12 @@ import type {
   Payload,
   SanitizedConfig,
   User,
-} from 'payload'
+} from '@altenar/payload'
 
 import crypto from 'crypto'
 import { jwtDecode } from 'jwt-decode'
 import path from 'path'
-import { email as emailValidation } from 'payload/shared'
+import { email as emailValidation } from '@altenar/payload/shared'
 import { fileURLToPath } from 'url'
 import { v4 as uuid } from 'uuid'
 
@@ -1130,7 +1130,7 @@ describe('Auth', () => {
       const forgot = await payload.forgotPassword({
         collection: 'users',
         data: {
-          email: 'dev@payloadcms.com',
+          email: 'payloadcms-dev@altenar.com',
         },
       })
 
@@ -1143,7 +1143,7 @@ describe('Auth', () => {
         overrideAccess: true,
       })
 
-      expect(reset.user.email).toStrictEqual('dev@payloadcms.com')
+      expect(reset.user.email).toStrictEqual('payloadcms-dev@altenar.com')
     })
 
     it('should not allow reset password if forgotPassword expiration token is expired', async () => {
@@ -1160,7 +1160,7 @@ describe('Auth', () => {
         forgot = await payload.forgotPassword({
           collection: 'users',
           data: {
-            email: 'dev@payloadcms.com',
+            email: 'payloadcms-dev@altenar.com',
           },
         })
       } finally {

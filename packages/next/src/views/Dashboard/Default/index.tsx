@@ -1,11 +1,11 @@
-import type { groupNavItems } from '@payloadcms/ui/shared'
-import type { ClientUser, Locale, ServerProps } from 'payload'
+import type { groupNavItems } from '@altenar-payloadcms/ui/shared'
+import type { ClientUser, Locale, ServerProps } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
-import { Button, Card, Gutter, Locked } from '@payloadcms/ui'
-import { RenderServerComponent } from '@payloadcms/ui/elements/RenderServerComponent'
-import { EntityType } from '@payloadcms/ui/shared'
-import { formatAdminURL } from 'payload/shared'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { Button, Card, Gutter, Locked } from '@altenar-payloadcms/ui'
+import { RenderServerComponent } from '@altenar-payloadcms/ui/elements/RenderServerComponent'
+import { EntityType } from '@altenar-payloadcms/ui/shared'
+import { formatAdminURL } from '@altenar/payload/shared'
 import React, { Fragment } from 'react'
 
 import './index.scss'

@@ -1,4 +1,4 @@
-import type { I18n } from '@payloadcms/translations'
+import type { I18n } from '@altenar-payloadcms/translations'
 
 import {
   type ClientConfig,
@@ -8,8 +8,8 @@ import {
   type Field,
   type FieldSchemaMap,
   type Payload,
-} from 'payload'
-import { fieldAffectsData, getFieldPaths, tabHasName } from 'payload/shared'
+} from '@altenar/payload'
+import { fieldAffectsData, getFieldPaths, tabHasName } from '@altenar/payload/shared'
 
 type Args = {
   clientSchemaMap: ClientFieldSchemaMap

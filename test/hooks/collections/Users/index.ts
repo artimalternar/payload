@@ -1,6 +1,6 @@
-import type { BeforeLoginHook, CollectionConfig, Payload } from 'payload'
+import type { BeforeLoginHook, CollectionConfig, Payload } from '@altenar/payload'
 
-import { AuthenticationError } from 'payload'
+import { AuthenticationError } from '@altenar/payload'
 
 import { devUser, regularUser } from '../../../credentials.js'
 import { afterLoginHook } from './afterLoginHook.js'

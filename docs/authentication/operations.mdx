@@ -82,7 +82,7 @@ Example response:
 ```ts
 {
   user: { // The JWT "payload" ;) from the logged in user
-    email: 'dev@payloadcms.com',
+    email: 'payloadcms-dev@altenar.com',
     createdAt: "2020-12-27T21:16:45.645Z",
     updatedAt: "2021-01-02T18:37:41.588Z",
     id: "5ae8f9bde69e394e717c8832"
@@ -118,7 +118,7 @@ const res = await fetch('http://localhost:3000/api/[collection-slug]/login', {
     'Content-Type': 'application/json',
   },
   body: JSON.stringify({
-    email: 'dev@payloadcms.com',
+    email: 'payloadcms-dev@altenar.com',
     password: 'this-is-not-our-password...or-is-it?',
   }),
 })
@@ -129,7 +129,7 @@ const json = await res.json()
 /*
 {
   user: {
-    email: 'dev@payloadcms.com',
+    email: 'payloadcms-dev@altenar.com',
     createdAt: "2020-12-27T21:16:45.645Z",
     updatedAt: "2021-01-02T18:37:41.588Z",
     id: "5ae8f9bde69e394e717c8832"
@@ -144,7 +144,7 @@ const json = await res.json()
 
 ```graphql
 mutation {
-  login[collection-singular-label](email: "dev@payloadcms.com", password: "yikes") {
+  login[collection-singular-label](email: "payloadcms-dev@altenar.com", password: "yikes") {
     user {
       email
     }
@@ -160,7 +160,7 @@ mutation {
 const result = await payload.login({
   collection: 'collection-slug',
   data: {
-    email: 'dev@payloadcms.com',
+    email: 'payloadcms-dev@altenar.com',
     password: 'get-out',
   },
 })
@@ -237,7 +237,7 @@ const json = await res.json()
 /*
 {
   user: {
-    email: 'dev@payloadcms.com',
+    email: 'payloadcms-dev@altenar.com',
     createdAt: "2020-12-27T21:16:45.645Z",
     updatedAt: "2021-01-02T18:37:41.588Z",
     id: "5ae8f9bde69e394e717c8832"
@@ -359,7 +359,7 @@ const res = await fetch(
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      email: 'dev@payloadcms.com',
+      email: 'payloadcms-dev@altenar.com',
     }),
   },
 )
@@ -369,7 +369,7 @@ const res = await fetch(
 
 ```
 mutation {
-  forgotPassword[collection-singular-label](email: "dev@payloadcms.com")
+  forgotPassword[collection-singular-label](email: "payloadcms-dev@altenar.com")
 }
 ```
 
@@ -379,7 +379,7 @@ mutation {
 const token = await payload.forgotPassword({
   collection: 'collection-slug',
   data: {
-    email: 'dev@payloadcms.com',
+    email: 'payloadcms-dev@altenar.com',
   },
   disableEmail: false, // you can disable the auto-generation of email via Local API
 })
@@ -430,7 +430,7 @@ const json = await res.json();
 /*
 {
   user: {
-    email: 'dev@payloadcms.com',
+    email: 'payloadcms-dev@altenar.com',
     createdAt: "2020-12-27T21:16:45.645Z",
     updatedAt: "2021-01-02T18:37:41.588Z",
     id: "5ae8f9bde69e394e717c8832"

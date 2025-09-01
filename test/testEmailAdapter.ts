@@ -1,11 +1,11 @@
-import type { EmailAdapter, SendEmailOptions } from 'payload'
+import type { EmailAdapter, SendEmailOptions } from '@altenar/payload'
 
 /**
  * Logs all emails to stdout
  */
 export const testEmailAdapter: EmailAdapter<void> = ({ payload }) => ({
   name: 'test-email-adapter',
-  defaultFromAddress: 'dev@payloadcms.com',
+  defaultFromAddress: 'payloadcms-dev@altenar.com',
   defaultFromName: 'Payload Test',
   sendEmail: async (message) => {
     const stringifiedTo = getStringifiedToAddress(message)

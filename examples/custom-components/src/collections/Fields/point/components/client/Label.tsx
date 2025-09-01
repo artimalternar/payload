@@ -1,7 +1,7 @@
 'use client'
-import type { PointFieldLabelClientComponent } from 'payload'
+import type { PointFieldLabelClientComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomPointFieldLabelClient: PointFieldLabelClientComponent = ({ field, path }) => {

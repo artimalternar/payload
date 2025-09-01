@@ -1,4 +1,4 @@
-import { APIError } from 'payload'
+import { APIError } from '@altenar/payload'
 
 export const subscriptionCreatedOrUpdated = async (args) => {
   const {

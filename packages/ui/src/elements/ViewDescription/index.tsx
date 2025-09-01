@@ -1,7 +1,7 @@
 'use client'
-import type { DescriptionFunction, StaticDescription, ViewDescriptionClientProps } from 'payload'
+import type { DescriptionFunction, StaticDescription, ViewDescriptionClientProps } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import React from 'react'
 
 import { useTranslation } from '../../providers/Translation/index.js'

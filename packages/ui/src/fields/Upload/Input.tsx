@@ -10,7 +10,7 @@ import type {
   UploadFieldClient,
   UploadField as UploadFieldType,
   Where,
-} from 'payload'
+} from '@altenar/payload'
 import type { MarkOptional } from 'ts-essentials'
 
 import { useModal } from '@faceless-ui/modal'

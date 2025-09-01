@@ -8,14 +8,14 @@ Official MongoDB adapter for [Payload](https://payloadcms.com).
 ## Installation
 
 ```bash
-npm install @payloadcms/db-mongodb
+npm install @altenar-payloadcms/db-mongodb
 ```
 
 ## Usage
 
 ```ts
-import { buildConfig } from 'payload'
-import { mongooseAdapter } from '@payloadcms/db-mongodb'
+import { buildConfig } from '@altenar/payload'
+import { mongooseAdapter } from '@altenar-payloadcms/db-mongodb'
 
 export default buildConfig({
   db: mongooseAdapter({

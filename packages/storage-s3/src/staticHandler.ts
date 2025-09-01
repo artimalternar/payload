@@ -1,11 +1,11 @@
-import type { StaticHandler } from '@payloadcms/plugin-cloud-storage/types'
-import type { CollectionConfig, PayloadRequest } from 'payload'
+import type { StaticHandler } from '@altenar-payloadcms/plugin-cloud-storage/types'
+import type { CollectionConfig, PayloadRequest } from '@altenar/payload'
 import type { Readable } from 'stream'
 
 import * as AWS from '@aws-sdk/client-s3'
 import { GetObjectCommand } from '@aws-sdk/client-s3'
 import { getSignedUrl } from '@aws-sdk/s3-request-presigner'
-import { getFilePrefix } from '@payloadcms/plugin-cloud-storage/utilities'
+import { getFilePrefix } from '@altenar-payloadcms/plugin-cloud-storage/utilities'
 import path from 'path'
 
 export type SignedDownloadsConfig =
@@ -89,7 +89,6 @@ export const getHandler = ({
         if (useSignedURL) {
           const command = new GetObjectCommand({ Bucket: bucket, Key: key })
           const signedUrl = await getSignedUrl(
-            // @ts-expect-error mismatch versions
             getStorageClient(),
             command,
             typeof signedDownloads === 'object' ? signedDownloads : { expiresIn: 7200 },

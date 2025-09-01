@@ -1,4 +1,4 @@
-import type { BaseFilter, Where } from 'payload'
+import type { BaseFilter, Where } from '@altenar/payload'
 
 type Args = {
   baseFilter?: BaseFilter

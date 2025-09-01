@@ -1,8 +1,8 @@
-import type { DrizzleAdapter } from '@payloadcms/drizzle/types'
-import type { Connect, Migration } from 'payload'
+import type { DrizzleAdapter } from '@altenar-payloadcms/drizzle/types'
+import type { Connect, Migration } from '@altenar/payload'
 
 import { createClient } from '@libsql/client'
-import { pushDevSchema } from '@payloadcms/drizzle'
+import { pushDevSchema } from '@altenar-payloadcms/drizzle'
 import { drizzle } from 'drizzle-orm/libsql'
 
 import type { SQLiteAdapter } from './types.js'

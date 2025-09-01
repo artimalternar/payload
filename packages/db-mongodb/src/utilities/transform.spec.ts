@@ -1,4 +1,4 @@
-import { flattenAllFields, type Field, type SanitizedConfig } from 'payload'
+import { flattenAllFields, type Field, type SanitizedConfig } from '@altenar/payload'
 
 import { Types } from 'mongoose'
 

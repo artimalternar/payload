@@ -1,4 +1,4 @@
-import type { Config, PayloadHandler } from 'payload'
+import type { Config, PayloadHandler } from '@altenar/payload'
 
 export const initClientUploads = <ExtraProps extends Record<string, unknown>, T>({
   clientHandler,

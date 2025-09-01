@@ -8,14 +8,14 @@ Slate Rich Text Editor for [Payload](https://payloadcms.com).
 ## Installation
 
 ```bash
-npm install @payloadcms/richtext-slate
+npm install @altenar-payloadcms/richtext-slate
 ```
 
 ## Usage
 
 ```ts
-import { buildConfig } from 'payload'
-import { slateEditor } from '@payloadcms/richtext-slate'
+import { buildConfig } from '@altenar/payload'
+import { slateEditor } from '@altenar-payloadcms/richtext-slate'
 
 export default buildConfig({
   editor: slateEditor({}),

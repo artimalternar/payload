@@ -1,9 +1,9 @@
-import type { FieldState, FormState, Payload, User } from 'payload'
+import type { FieldState, FormState, Payload, User } from '@altenar/payload'
 import type React from 'react'
 
-import { buildFormState } from '@payloadcms/ui/utilities/buildFormState'
+import { buildFormState } from '@altenar-payloadcms/ui/utilities/buildFormState'
 import path from 'path'
-import { createLocalReq } from 'payload'
+import { createLocalReq } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import type { NextRESTClient } from '../helpers/NextRESTClient.js'

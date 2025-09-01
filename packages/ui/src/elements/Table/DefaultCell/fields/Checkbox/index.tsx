@@ -1,5 +1,5 @@
 'use client'
-import type { CheckboxFieldClient, DefaultCellComponentProps } from 'payload'
+import type { CheckboxFieldClient, DefaultCellComponentProps } from '@altenar/payload'
 
 import React from 'react'
 

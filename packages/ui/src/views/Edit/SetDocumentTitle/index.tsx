@@ -1,5 +1,5 @@
 'use client'
-import type { ClientCollectionConfig, ClientConfig, ClientGlobalConfig } from 'payload'
+import type { ClientCollectionConfig, ClientConfig, ClientGlobalConfig } from '@altenar/payload'
 
 import { useEffect, useRef } from 'react'
 

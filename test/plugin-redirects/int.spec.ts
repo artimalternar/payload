@@ -1,4 +1,4 @@
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
 import path from 'path'
 import { fileURLToPath } from 'url'
@@ -14,7 +14,7 @@ let page: Page
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
 
-describe('@payloadcms/plugin-redirects', () => {
+describe('@altenar-payloadcms/plugin-redirects', () => {
   beforeAll(async () => {
     ;({ payload } = await initPayloadInt(dirname))
 

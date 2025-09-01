@@ -8,7 +8,7 @@ export const ul: RichTextCustomElement = {
     clientProps: {
       format: name,
     },
-    path: '@payloadcms/richtext-slate/client#ULElementButton',
+    path: '@altenar-payloadcms/richtext-slate/client#ULElementButton',
   },
-  Element: '@payloadcms/richtext-slate/client#UnorderedListElement',
+  Element: '@altenar-payloadcms/richtext-slate/client#UnorderedListElement',
 }

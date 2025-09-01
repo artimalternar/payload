@@ -8,7 +8,7 @@ export const blockquote: RichTextCustomElement = {
     clientProps: {
       format: name,
     },
-    path: '@payloadcms/richtext-slate/client#BlockquoteElementButton',
+    path: '@altenar-payloadcms/richtext-slate/client#BlockquoteElementButton',
   },
-  Element: '@payloadcms/richtext-slate/client#BlockquoteElement',
+  Element: '@altenar-payloadcms/richtext-slate/client#BlockquoteElement',
 }

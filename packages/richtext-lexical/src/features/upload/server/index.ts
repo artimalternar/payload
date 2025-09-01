@@ -7,9 +7,9 @@ import type {
   FileSizeImproved,
   Payload,
   TypeWithID,
-} from 'payload'
+} from '@altenar/payload'
 
-import { sanitizeFields } from 'payload'
+import { sanitizeFields } from '@altenar/payload'
 
 import type { UploadFeaturePropsClient } from '../client/index.js'
 
@@ -80,7 +80,7 @@ export const UploadFeature = createServerFeature<
     }
 
     return {
-      ClientFeature: '@payloadcms/richtext-lexical/client#UploadFeatureClient',
+      ClientFeature: '@altenar-payloadcms/richtext-lexical/client#UploadFeatureClient',
       clientFeatureProps: clientProps,
       generateSchemaMap: ({ props }) => {
         if (!props?.collections) {

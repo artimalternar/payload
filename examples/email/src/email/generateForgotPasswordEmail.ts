@@ -1,4 +1,4 @@
-import type { PayloadRequest } from 'payload'
+import type { PayloadRequest } from '@altenar/payload'
 
 import { generateEmailHTML } from './generateEmailHTML'
 

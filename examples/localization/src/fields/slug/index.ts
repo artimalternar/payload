@@ -1,4 +1,4 @@
-import type { CheckboxField, TextField } from 'payload'
+import type { CheckboxField, TextField } from '@altenar/payload'
 
 import { formatSlugHook } from './formatSlug'
 

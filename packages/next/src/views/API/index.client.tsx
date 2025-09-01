@@ -13,7 +13,7 @@ import {
   useDocumentInfo,
   useLocale,
   useTranslation,
-} from '@payloadcms/ui'
+} from '@altenar-payloadcms/ui'
 import { useSearchParams } from 'next/navigation.js'
 
 import './index.scss'

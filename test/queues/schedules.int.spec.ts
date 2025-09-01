@@ -1,6 +1,6 @@
 import path from 'path'
-import { _internal_jobSystemGlobals, _internal_resetJobSystemGlobals, type Payload } from 'payload'
-import { wait } from 'payload/shared'
+import { _internal_jobSystemGlobals, _internal_resetJobSystemGlobals, type Payload } from '@altenar/payload'
+import { wait } from '@altenar/payload/shared'
 import { fileURLToPath } from 'url'
 
 import type { NextRESTClient } from '../helpers/NextRESTClient.js'

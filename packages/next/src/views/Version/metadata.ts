@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
-import type { MetaConfig } from 'payload'
+import type { MetaConfig } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
-import { formatDate } from '@payloadcms/ui/shared'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { formatDate } from '@altenar-payloadcms/ui/shared'
 
 import type { GenerateEditViewMetadata } from '../Document/getMetaBySegment.js'
 

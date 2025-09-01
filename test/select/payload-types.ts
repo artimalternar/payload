@@ -13,53 +13,53 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji";
 
 export interface Config {
   auth: {
@@ -68,51 +68,59 @@ export interface Config {
   blocks: {};
   collections: {
     posts: Post;
-    'localized-posts': LocalizedPost;
-    'versioned-posts': VersionedPost;
-    'deep-posts': DeepPost;
+    "localized-posts": LocalizedPost;
+    "versioned-posts": VersionedPost;
+    "deep-posts": DeepPost;
     pages: Page;
     points: Point;
-    'force-select': ForceSelect;
+    "force-select": ForceSelect;
     upload: Upload;
     rels: Rel;
-    'custom-ids': CustomId;
+    "custom-ids": CustomId;
     users: User;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
     posts: PostsSelect<false> | PostsSelect<true>;
-    'localized-posts': LocalizedPostsSelect<false> | LocalizedPostsSelect<true>;
-    'versioned-posts': VersionedPostsSelect<false> | VersionedPostsSelect<true>;
-    'deep-posts': DeepPostsSelect<false> | DeepPostsSelect<true>;
+    "localized-posts": LocalizedPostsSelect<false> | LocalizedPostsSelect<true>;
+    "versioned-posts": VersionedPostsSelect<false> | VersionedPostsSelect<true>;
+    "deep-posts": DeepPostsSelect<false> | DeepPostsSelect<true>;
     pages: PagesSelect<false> | PagesSelect<true>;
     points: PointsSelect<false> | PointsSelect<true>;
-    'force-select': ForceSelectSelect<false> | ForceSelectSelect<true>;
+    "force-select": ForceSelectSelect<false> | ForceSelectSelect<true>;
     upload: UploadSelect<false> | UploadSelect<true>;
     rels: RelsSelect<false> | RelsSelect<true>;
-    'custom-ids': CustomIdsSelect<false> | CustomIdsSelect<true>;
+    "custom-ids": CustomIdsSelect<false> | CustomIdsSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: number;
   };
   globals: {
-    'global-post': GlobalPost;
-    'force-select-global': ForceSelectGlobal;
+    "global-post": GlobalPost;
+    "force-select-global": ForceSelectGlobal;
   };
   globalsSelect: {
-    'global-post': GlobalPostSelect<false> | GlobalPostSelect<true>;
-    'force-select-global': ForceSelectGlobalSelect<false> | ForceSelectGlobalSelect<true>;
+    "global-post": GlobalPostSelect<false> | GlobalPostSelect<true>;
+    "force-select-global":
+      | ForceSelectGlobalSelect<false>
+      | ForceSelectGlobalSelect<true>;
   };
-  locale: 'en' | 'de';
+  locale: "en" | "de";
   user: User & {
-    collection: 'users';
+    collection: "users";
   };
   jobs: {
     tasks: unknown;
@@ -145,8 +153,8 @@ export interface Post {
   id: number;
   text?: string | null;
   number?: number | null;
-  select?: ('a' | 'b') | null;
-  selectMany?: ('a' | 'b')[] | null;
+  select?: ("a" | "b") | null;
+  selectMany?: ("a" | "b")[] | null;
   group?: {
     text?: string | null;
     number?: number | null;
@@ -165,14 +173,14 @@ export interface Post {
             introText?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'intro';
+            blockType: "intro";
           }
         | {
             text?: string | null;
             ctaText?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'cta';
+            blockType: "cta";
           }
       )[]
     | null;
@@ -186,12 +194,12 @@ export interface Post {
   hasMany?: (number | Rel)[] | null;
   hasManyUpload?: (number | Upload)[] | null;
   hasOnePoly?: {
-    relationTo: 'rels';
+    relationTo: "rels";
     value: number | Rel;
   } | null;
   hasManyPoly?:
     | {
-        relationTo: 'rels';
+        relationTo: "rels";
         value: number | Rel;
       }[]
     | null;
@@ -233,8 +241,8 @@ export interface LocalizedPost {
   id: number;
   text?: string | null;
   number?: number | null;
-  select?: ('a' | 'b') | null;
-  selectMany?: ('a' | 'b')[] | null;
+  select?: ("a" | "b") | null;
+  selectMany?: ("a" | "b")[] | null;
   group?: {
     text?: string | null;
     number?: number | null;
@@ -264,14 +272,14 @@ export interface LocalizedPost {
             introText?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'intro';
+            blockType: "intro";
           }
         | {
             text?: string | null;
             ctaText?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'cta';
+            blockType: "cta";
           }
       )[]
     | null;
@@ -282,14 +290,14 @@ export interface LocalizedPost {
             firstText?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'first';
+            blockType: "first";
           }
         | {
             text?: string | null;
             secondText?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'second';
+            blockType: "second";
           }
       )[]
     | null;
@@ -315,12 +323,12 @@ export interface VersionedPost {
         text?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'test';
+        blockType: "test";
       }[]
     | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -344,7 +352,7 @@ export interface DeepPost {
           number?: number | null;
           id?: string | null;
           blockName?: string | null;
-          blockType: 'block';
+          blockType: "block";
         }[]
       | null;
   };
@@ -376,14 +384,14 @@ export interface Page {
         title: string;
         link: {
           docPoly?: {
-            relationTo: 'pages';
+            relationTo: "pages";
             value: number | Page;
           } | null;
           doc?: (number | null) | Page;
           docMany?: (number | Page)[] | null;
           docHasManyPoly?:
             | {
-                relationTo: 'pages';
+                relationTo: "pages";
                 value: number | Page;
               }[]
             | null;
@@ -397,8 +405,15 @@ export interface Page {
               version: number;
               [k: string]: unknown;
             }[];
-            direction: ('ltr' | 'rtl') | null;
-            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            direction: ("ltr" | "rtl") | null;
+            format:
+              | "left"
+              | "start"
+              | "center"
+              | "right"
+              | "end"
+              | "justify"
+              | "";
             indent: number;
             version: number;
           };
@@ -411,7 +426,7 @@ export interface Page {
           | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'introduction';
+        blockType: "introduction";
       }[]
     | null;
   slug: string;
@@ -429,7 +444,7 @@ export interface Page {
         other?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'some';
+        blockType: "some";
       }[]
     | null;
   updatedAt: string;
@@ -511,52 +526,52 @@ export interface PayloadLockedDocument {
   id: number;
   document?:
     | ({
-        relationTo: 'posts';
+        relationTo: "posts";
         value: number | Post;
       } | null)
     | ({
-        relationTo: 'localized-posts';
+        relationTo: "localized-posts";
         value: number | LocalizedPost;
       } | null)
     | ({
-        relationTo: 'versioned-posts';
+        relationTo: "versioned-posts";
         value: number | VersionedPost;
       } | null)
     | ({
-        relationTo: 'deep-posts';
+        relationTo: "deep-posts";
         value: number | DeepPost;
       } | null)
     | ({
-        relationTo: 'pages';
+        relationTo: "pages";
         value: number | Page;
       } | null)
     | ({
-        relationTo: 'points';
+        relationTo: "points";
         value: number | Point;
       } | null)
     | ({
-        relationTo: 'force-select';
+        relationTo: "force-select";
         value: number | ForceSelect;
       } | null)
     | ({
-        relationTo: 'upload';
+        relationTo: "upload";
         value: number | Upload;
       } | null)
     | ({
-        relationTo: 'rels';
+        relationTo: "rels";
         value: number | Rel;
       } | null)
     | ({
-        relationTo: 'custom-ids';
+        relationTo: "custom-ids";
         value: number | CustomId;
       } | null)
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: number | User;
       } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: number | User;
   };
   updatedAt: string;
@@ -569,7 +584,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: number;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: number | User;
   };
   key?: string | null;
@@ -1041,8 +1056,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

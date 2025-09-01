@@ -1,4 +1,4 @@
-import type { Init } from 'payload'
+import type { Init } from '@altenar/payload'
 
 import type { BasePostgresAdapter } from './types.js'
 

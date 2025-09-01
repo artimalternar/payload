@@ -1,4 +1,4 @@
-import type { FindGlobal } from 'payload'
+import type { FindGlobal } from '@altenar/payload'
 
 import toSnakeCase from 'to-snake-case'
 

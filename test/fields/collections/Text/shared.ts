@@ -1,4 +1,4 @@
-import type { RequiredDataFromCollection } from 'payload'
+import type { RequiredDataFromCollection } from '@altenar/payload'
 
 import type { TextField } from '../../payload-types.js'
 

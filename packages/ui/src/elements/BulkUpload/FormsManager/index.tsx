@@ -6,7 +6,7 @@ import type {
   FormState,
   SanitizedDocumentPermissions,
   UploadEdits,
-} from 'payload'
+} from '@altenar/payload'
 
 import { useModal } from '@faceless-ui/modal'
 import * as qs from 'qs-esm'

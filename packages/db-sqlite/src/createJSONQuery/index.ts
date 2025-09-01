@@ -1,4 +1,4 @@
-import type { CreateJSONQueryArgs } from '@payloadcms/drizzle/types'
+import type { CreateJSONQueryArgs } from '@altenar-payloadcms/drizzle/types'
 
 type FromArrayArgs = {
   isRoot?: true

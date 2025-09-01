@@ -1,7 +1,7 @@
 'use client'
-import type { ClientField, SanitizedDocumentPermissions } from 'payload'
+import type { ClientField, SanitizedDocumentPermissions } from '@altenar/payload'
 
-import { fieldIsSidebar } from 'payload/shared'
+import { fieldIsSidebar } from '@altenar/payload/shared'
 import React, { useMemo } from 'react'
 
 import { RenderFields } from '../../forms/RenderFields/index.js'

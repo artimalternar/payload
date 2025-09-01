@@ -1,10 +1,10 @@
 'use client'
-import type { ClientCollectionConfig, ViewTypes, Where } from 'payload'
+import type { ClientCollectionConfig, ViewTypes, Where } from '@altenar/payload'
 
 import { useModal } from '@faceless-ui/modal'
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import { useRouter, useSearchParams } from 'next/navigation.js'
-import { mergeListSearchAndWhere } from 'payload/shared'
+import { mergeListSearchAndWhere } from '@altenar/payload/shared'
 import * as qs from 'qs-esm'
 import React from 'react'
 import { toast } from 'sonner'

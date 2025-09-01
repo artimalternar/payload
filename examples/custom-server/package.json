@@ -10,10 +10,10 @@
     "start": "cross-env NODE_ENV=production node dist/server.js"
   },
   "dependencies": {
-    "@payloadcms/db-mongodb": "latest",
-    "@payloadcms/next": "latest",
-    "@payloadcms/payload-cloud": "latest",
-    "@payloadcms/richtext-lexical": "latest",
+    "@altenar-payloadcms/db-mongodb": "latest",
+    "@altenar-payloadcms/next": "latest",
+    "@altenar-payloadcms/payload-cloud": "latest",
+    "@altenar-payloadcms/richtext-lexical": "latest",
     "cross-env": "^7.0.3",
     "express": "^4.21.1",
     "graphql": "^16.8.1",

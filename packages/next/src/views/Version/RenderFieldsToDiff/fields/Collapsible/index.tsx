@@ -1,8 +1,8 @@
 'use client'
-import type { CollapsibleFieldDiffClientComponent } from 'payload'
+import type { CollapsibleFieldDiffClientComponent } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
-import { useTranslation } from '@payloadcms/ui'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { useTranslation } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 import { useSelectedLocales } from '../../../Default/SelectedLocalesContext.js'

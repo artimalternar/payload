@@ -1,12 +1,12 @@
-import type { CollationOptions, TransactionOptions } from 'mongodb'
-import type { MongoMemoryReplSet } from 'mongodb-memory-server'
+import type { CollationOptions, TransactionOptions } from "mongodb";
+import type { MongoMemoryReplSet } from "mongodb-memory-server";
 import type {
   ClientSession,
   Connection,
   ConnectOptions,
   QueryOptions,
   SchemaOptions,
-} from 'mongoose'
+} from "mongoose";
 import type {
   BaseDatabaseAdapter,
   CollectionSlug,
@@ -19,49 +19,57 @@ import type {
   UpdateGlobalVersionArgs,
   UpdateOneArgs,
   UpdateVersionArgs,
-} from 'payload'
+} from "@altenar/payload";
 
-import fs from 'fs'
-import mongoose from 'mongoose'
-import path from 'path'
-import { createDatabaseAdapter, defaultBeginTransaction } from 'payload'
+import fs from "fs";
+import mongoose from "mongoose";
+import path from "path";
+import {
+  createDatabaseAdapter,
+  defaultBeginTransaction,
+} from "@altenar/payload";
 
-import type { CollectionModel, GlobalModel, MigrateDownArgs, MigrateUpArgs } from './types.js'
+import type {
+  CollectionModel,
+  GlobalModel,
+  MigrateDownArgs,
+  MigrateUpArgs,
+} from "./types.js";
 
-import { connect } from './connect.js'
-import { count } from './count.js'
-import { countGlobalVersions } from './countGlobalVersions.js'
-import { countVersions } from './countVersions.js'
-import { create } from './create.js'
-import { createGlobal } from './createGlobal.js'
-import { createGlobalVersion } from './createGlobalVersion.js'
-import { createMigration } from './createMigration.js'
-import { createVersion } from './createVersion.js'
-import { deleteMany } from './deleteMany.js'
-import { deleteOne } from './deleteOne.js'
-import { deleteVersions } from './deleteVersions.js'
-import { destroy } from './destroy.js'
-import { find } from './find.js'
-import { findDistinct } from './findDistinct.js'
-import { findGlobal } from './findGlobal.js'
-import { findGlobalVersions } from './findGlobalVersions.js'
-import { findOne } from './findOne.js'
-import { findVersions } from './findVersions.js'
-import { init } from './init.js'
-import { migrateFresh } from './migrateFresh.js'
-import { queryDrafts } from './queryDrafts.js'
-import { beginTransaction } from './transactions/beginTransaction.js'
-import { commitTransaction } from './transactions/commitTransaction.js'
-import { rollbackTransaction } from './transactions/rollbackTransaction.js'
-import { updateGlobal } from './updateGlobal.js'
-import { updateGlobalVersion } from './updateGlobalVersion.js'
-import { updateJobs } from './updateJobs.js'
-import { updateMany } from './updateMany.js'
-import { updateOne } from './updateOne.js'
-import { updateVersion } from './updateVersion.js'
-import { upsert } from './upsert.js'
+import { connect } from "./connect.js";
+import { count } from "./count.js";
+import { countGlobalVersions } from "./countGlobalVersions.js";
+import { countVersions } from "./countVersions.js";
+import { create } from "./create.js";
+import { createGlobal } from "./createGlobal.js";
+import { createGlobalVersion } from "./createGlobalVersion.js";
+import { createMigration } from "./createMigration.js";
+import { createVersion } from "./createVersion.js";
+import { deleteMany } from "./deleteMany.js";
+import { deleteOne } from "./deleteOne.js";
+import { deleteVersions } from "./deleteVersions.js";
+import { destroy } from "./destroy.js";
+import { find } from "./find.js";
+import { findDistinct } from "./findDistinct.js";
+import { findGlobal } from "./findGlobal.js";
+import { findGlobalVersions } from "./findGlobalVersions.js";
+import { findOne } from "./findOne.js";
+import { findVersions } from "./findVersions.js";
+import { init } from "./init.js";
+import { migrateFresh } from "./migrateFresh.js";
+import { queryDrafts } from "./queryDrafts.js";
+import { beginTransaction } from "./transactions/beginTransaction.js";
+import { commitTransaction } from "./transactions/commitTransaction.js";
+import { rollbackTransaction } from "./transactions/rollbackTransaction.js";
+import { updateGlobal } from "./updateGlobal.js";
+import { updateGlobalVersion } from "./updateGlobalVersion.js";
+import { updateJobs } from "./updateJobs.js";
+import { updateMany } from "./updateMany.js";
+import { updateOne } from "./updateOne.js";
+import { updateVersion } from "./updateVersion.js";
+import { upsert } from "./upsert.js";
 
-export type { MigrateDownArgs, MigrateUpArgs } from './types.js'
+export type { MigrateDownArgs, MigrateUpArgs } from "./types.js";
 
 export interface Args {
   /**
@@ -70,7 +78,7 @@ export interface Args {
    * but it doesn't exist in Payload, you can enable this flag
    * @default false
    */
-  allowAdditionalKeys?: boolean
+  allowAdditionalKeys?: boolean;
   /**
    * Enable this flag if you want to thread your own ID to create operation data, for example:
    * ```ts
@@ -81,9 +89,9 @@ export interface Args {
    * assertEq(doc.id, id)
    * ```
    */
-  allowIDOnCreate?: boolean
+  allowIDOnCreate?: boolean;
   /** Set to false to disable auto-pluralization of collection names, Defaults to true */
-  autoPluralization?: boolean
+  autoPluralization?: boolean;
 
   /**
    * If enabled, collation allows for language-specific rules for string comparison.
@@ -108,127 +116,125 @@ export interface Args {
    *
    * Defaults to disabled.
    */
-  collation?: Omit<CollationOptions, 'locale'>
+  collation?: Omit<CollationOptions, "locale">;
 
-  collectionsSchemaOptions?: Partial<Record<CollectionSlug, SchemaOptions>>
+  collectionsSchemaOptions?: Partial<Record<CollectionSlug, SchemaOptions>>;
   /** Extra configuration options */
   connectOptions?: {
     /**
      * Set false to disable $facet aggregation in non-supporting databases, Defaults to true
      * @deprecated Payload doesn't use `$facet` anymore anywhere.
      */
-    useFacet?: boolean
-  } & ConnectOptions
+    useFacet?: boolean;
+  } & ConnectOptions;
   /**
    * We add a secondary sort based on `createdAt` to ensure that results are always returned in the same order when sorting by a non-unique field.
    * This is because MongoDB does not guarantee the order of results, however in very large datasets this could affect performance.
    *
    * Set to `true` to disable this behaviour.
    */
-  disableFallbackSort?: boolean
+  disableFallbackSort?: boolean;
   /** Set to true to disable hinting to MongoDB to use 'id' as index. This is currently done when counting documents for pagination. Disabling this optimization might fix some problems with AWS DocumentDB. Defaults to false */
-  disableIndexHints?: boolean
+  disableIndexHints?: boolean;
   /**
    * Set to `true` to ensure that indexes are ready before completing connection.
    * NOTE: not recommended for production. This can slow down the initialization of Payload.
    */
-  ensureIndexes?: boolean
-  migrationDir?: string
+  ensureIndexes?: boolean;
+  migrationDir?: string;
   /**
    * typed as any to avoid dependency
    */
-  mongoMemoryServer?: MongoMemoryReplSet
-  prodMigrations?: Migration[]
+  mongoMemoryServer?: MongoMemoryReplSet;
+  prodMigrations?: Migration[];
 
-  transactionOptions?: false | TransactionOptions
+  transactionOptions?: false | TransactionOptions;
 
   /** The URL to connect to MongoDB or false to start payload and prevent connecting */
-  url: false | string
+  url: false | string;
 
   /**
    * Set to `true` to use an alternative `dropDatabase` implementation that calls `collection.deleteMany({})` on every collection instead of sending a raw `dropDatabase` command.
    * Payload only uses `dropDatabase` for testing purposes.
    * @default false
    */
-  useAlternativeDropDatabase?: boolean
+  useAlternativeDropDatabase?: boolean;
   /**
    * Set to `true` to use `BigInt` for custom ID fields of type `'number'`.
    * Useful for databases that don't support `double` or `int32` IDs.
    * @default false
    */
-  useBigIntForNumberIDs?: boolean
+  useBigIntForNumberIDs?: boolean;
   /**
    * Set to `false` to disable join aggregations (which use correlated subqueries) and instead populate join fields via multiple `find` queries.
    * @default true
    */
-  useJoinAggregations?: boolean
+  useJoinAggregations?: boolean;
   /**
    * Set to `false` to disable the use of `pipeline` in the `$lookup` aggregation in sorting.
    * @default true
    */
-  usePipelineInSortLookup?: boolean
+  usePipelineInSortLookup?: boolean;
 }
 
 export type MongooseAdapter = {
   collections: {
-    [slug: string]: CollectionModel
-  }
-  connection: Connection
-  ensureIndexes: boolean
-  globals: GlobalModel
-  mongoMemoryServer: MongoMemoryReplSet
-  prodMigrations?: {
-    down: (args: MigrateDownArgs) => Promise<void>
-    name: string
-    up: (args: MigrateUpArgs) => Promise<void>
-  }[]
-  sessions: Record<number | string, ClientSession>
-  useAlternativeDropDatabase: boolean
-  useBigIntForNumberIDs: boolean
-  useJoinAggregations: boolean
-  usePipelineInSortLookup: boolean
+    [slug: string]: CollectionModel;
+  };
+  connection: Connection;
+  ensureIndexes: boolean;
+  globals: GlobalModel;
+  mongoMemoryServer: MongoMemoryReplSet;
+  prodMigrations?: Migration[];
+  sessions: Record<number | string, ClientSession>;
+  useAlternativeDropDatabase: boolean;
+  useBigIntForNumberIDs: boolean;
+  useJoinAggregations: boolean;
+  usePipelineInSortLookup: boolean;
   versions: {
-    [slug: string]: CollectionModel
-  }
+    [slug: string]: CollectionModel;
+  };
 } & Args &
-  BaseDatabaseAdapter
+  BaseDatabaseAdapter;
 
-declare module 'payload' {
+declare module "@altenar/payload" {
   export interface DatabaseAdapter
-    extends Omit<BaseDatabaseAdapter, 'sessions'>,
-      Omit<Args, 'migrationDir'> {
+    extends Omit<BaseDatabaseAdapter, "sessions">,
+      Omit<Args, "migrationDir" | "prodMigrations"> {
     collections: {
-      [slug: string]: CollectionModel
-    }
-    connection: Connection
-    ensureIndexes: boolean
-    globals: GlobalModel
-    mongoMemoryServer: MongoMemoryReplSet
+      [slug: string]: CollectionModel;
+    };
+    connection: Connection;
+    ensureIndexes: boolean;
+    globals: GlobalModel;
+    mongoMemoryServer: MongoMemoryReplSet;
     prodMigrations?: {
-      down: (args: MigrateDownArgs) => Promise<void>
-      name: string
-      up: (args: MigrateUpArgs) => Promise<void>
-    }[]
-    sessions: Record<number | string, ClientSession>
-    transactionOptions: TransactionOptions
+      down: (args: MigrateDownArgs) => Promise<void>;
+      name: string;
+      up: (args: MigrateUpArgs) => Promise<void>;
+    }[];
+    sessions: Record<number | string, ClientSession>;
+    transactionOptions: TransactionOptions;
     updateGlobal: <T extends Record<string, unknown>>(
-      args: { options?: QueryOptions } & UpdateGlobalArgs<T>,
-    ) => Promise<T>
+      args: { options?: QueryOptions } & UpdateGlobalArgs<T>
+    ) => Promise<T>;
     updateGlobalVersion: <T extends TypeWithID = TypeWithID>(
-      args: { options?: QueryOptions } & UpdateGlobalVersionArgs<T>,
-    ) => Promise<TypeWithVersion<T>>
+      args: { options?: QueryOptions } & UpdateGlobalVersionArgs<T>
+    ) => Promise<TypeWithVersion<T>>;
 
-    updateOne: (args: { options?: QueryOptions } & UpdateOneArgs) => Promise<Document>
+    updateOne: (
+      args: { options?: QueryOptions } & UpdateOneArgs
+    ) => Promise<Document>;
     updateVersion: <T extends TypeWithID = TypeWithID>(
-      args: { options?: QueryOptions } & UpdateVersionArgs<T>,
-    ) => Promise<TypeWithVersion<T>>
-    useAlternativeDropDatabase: boolean
-    useBigIntForNumberIDs: boolean
-    useJoinAggregations: boolean
-    usePipelineInSortLookup: boolean
+      args: { options?: QueryOptions } & UpdateVersionArgs<T>
+    ) => Promise<TypeWithVersion<T>>;
+    useAlternativeDropDatabase: boolean;
+    useBigIntForNumberIDs: boolean;
+    useJoinAggregations: boolean;
+    usePipelineInSortLookup: boolean;
     versions: {
-      [slug: string]: CollectionModel
-    }
+      [slug: string]: CollectionModel;
+    };
   }
 }
 
@@ -252,11 +258,11 @@ export function mongooseAdapter({
   usePipelineInSortLookup = true,
 }: Args): DatabaseAdapterObj {
   function adapter({ payload }: { payload: Payload }) {
-    const migrationDir = findMigrationDir(migrationDirArg)
-    mongoose.set('strictQuery', false)
+    const migrationDir = findMigrationDir(migrationDirArg);
+    mongoose.set("strictQuery", false);
 
     return createDatabaseAdapter<MongooseAdapter>({
-      name: 'mongoose',
+      name: "mongoose",
 
       // Mongoose-specific
       autoPluralization,
@@ -271,7 +277,8 @@ export function mongooseAdapter({
       // @ts-expect-error Should not be required
       mongoMemoryServer,
       sessions: {},
-      transactionOptions: transactionOptions === false ? undefined : transactionOptions,
+      transactionOptions:
+        transactionOptions === false ? undefined : transactionOptions,
       updateJobs,
       updateMany,
       url,
@@ -279,7 +286,10 @@ export function mongooseAdapter({
       // DatabaseAdapter
       allowAdditionalKeys,
       allowIDOnCreate,
-      beginTransaction: transactionOptions === false ? defaultBeginTransaction() : beginTransaction,
+      beginTransaction:
+        transactionOptions === false
+          ? defaultBeginTransaction()
+          : beginTransaction,
       collectionsSchemaOptions,
       commitTransaction,
       connect,
@@ -291,7 +301,7 @@ export function mongooseAdapter({
       createGlobalVersion,
       createMigration,
       createVersion,
-      defaultIDType: 'text',
+      defaultIDType: "text",
       deleteMany,
       deleteOne,
       deleteVersions,
@@ -306,7 +316,7 @@ export function mongooseAdapter({
       init,
       migrateFresh,
       migrationDir,
-      packageName: '@payloadcms/db-mongodb',
+      packageName: "@altenar-payloadcms/db-mongodb",
       payload,
       prodMigrations,
       queryDrafts,
@@ -320,18 +330,18 @@ export function mongooseAdapter({
       useBigIntForNumberIDs,
       useJoinAggregations,
       usePipelineInSortLookup,
-    })
+    });
   }
 
   return {
-    name: 'mongoose',
+    name: "mongoose",
     allowIDOnCreate,
-    defaultIDType: 'text',
+    defaultIDType: "text",
     init: adapter,
-  }
+  };
 }
 
-export { compatibilityOptions } from './utilities/compatibilityOptions.js'
+export { compatibilityOptions } from "./utilities/compatibilityOptions.js";
 
 /**
  * Attempt to find migrations directory.
@@ -348,28 +358,28 @@ export { compatibilityOptions } from './utilities/compatibilityOptions.js'
  * @returns
  */
 function findMigrationDir(migrationDir?: string): string {
-  const cwd = process.cwd()
-  const srcDir = path.resolve(cwd, 'src/migrations')
-  const distDir = path.resolve(cwd, 'dist/migrations')
-  const relativeMigrations = path.resolve(cwd, 'migrations')
+  const cwd = process.cwd();
+  const srcDir = path.resolve(cwd, "src/migrations");
+  const distDir = path.resolve(cwd, "dist/migrations");
+  const relativeMigrations = path.resolve(cwd, "migrations");
 
   // Use arg if provided
   if (migrationDir) {
-    return migrationDir
+    return migrationDir;
   }
 
   // Check other common locations
   if (fs.existsSync(srcDir)) {
-    return srcDir
+    return srcDir;
   }
 
   if (fs.existsSync(distDir)) {
-    return distDir
+    return distDir;
   }
 
   if (fs.existsSync(relativeMigrations)) {
-    return relativeMigrations
+    return relativeMigrations;
   }
 
-  return srcDir
+  return srcDir;
 }

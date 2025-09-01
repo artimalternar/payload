@@ -1,4 +1,4 @@
-import { getTranslation, type I18n } from '@payloadcms/translations'
+import { getTranslation, type I18n } from '@altenar-payloadcms/translations'
 
 import type { LabelFunction, StaticLabel } from '../config/types.js'
 

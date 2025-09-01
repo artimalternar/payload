@@ -1,7 +1,7 @@
-import type { AcceptedLanguages, GenericTranslationsObject } from '@payloadcms/translations'
+import type { AcceptedLanguages, GenericTranslationsObject } from '@altenar-payloadcms/translations'
 
-import { translations } from '@payloadcms/translations/all'
-import { enTranslations } from '@payloadcms/translations/languages/en'
+import { translations } from '@altenar-payloadcms/translations/all'
+import { enTranslations } from '@altenar-payloadcms/translations/languages/en'
 import path from 'path'
 import { fileURLToPath } from 'url'
 

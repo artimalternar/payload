@@ -1,9 +1,9 @@
 'use client'
 
-import type { JsonObject } from 'payload'
+import type { JsonObject } from '@altenar/payload'
 
 import { useModal } from '@faceless-ui/modal'
-import { validateMimeType } from 'payload/shared'
+import { validateMimeType } from '@altenar/payload/shared'
 import React from 'react'
 import { toast } from 'sonner'
 

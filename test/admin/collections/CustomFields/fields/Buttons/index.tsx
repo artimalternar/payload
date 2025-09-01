@@ -1,4 +1,4 @@
-import { Button } from '@payloadcms/ui'
+import { Button } from '@altenar-payloadcms/ui'
 
 const sizes = ['small', 'medium', 'large'] as const
 const buttonStyles = [

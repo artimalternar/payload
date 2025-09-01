@@ -1,4 +1,4 @@
-import { withPayload } from '@payloadcms/next/withPayload'
+import { withPayload } from '@altenar-payloadcms/next/withPayload'
 import { fileURLToPath } from 'url'
 import path from 'path'
 

@@ -187,9 +187,9 @@ describe('createProject', () => {
           name: 'test-project',
           version: '1.0.0',
           dependencies: {
-            '@payloadcms/db-mongodb': 'workspace:*',
+            '@altenar-payloadcms/db-mongodb': 'workspace:*',
             payload: 'workspace:*',
-            '@payloadcms/ui': 'workspace:*',
+            '@altenar-payloadcms/ui': 'workspace:*',
           },
         }
 
@@ -197,9 +197,9 @@ describe('createProject', () => {
           name: 'test-project',
           version: '1.0.0',
           dependencies: {
-            '@payloadcms/db-mongodb': `${latestVersion}`,
+            '@altenar-payloadcms/db-mongodb': `${latestVersion}`,
             payload: `${latestVersion}`,
-            '@payloadcms/ui': `${latestVersion}`,
+            '@altenar-payloadcms/ui': `${latestVersion}`,
           },
         }
 

@@ -4,9 +4,9 @@ import type {
   JoinFieldClient,
   RelationshipFieldClient,
   UploadFieldClient,
-} from 'payload'
+} from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import React, { useEffect, useMemo, useState } from 'react'
 
 import { useIntersect } from '../../../../../hooks/useIntersect.js'

@@ -1,5 +1,5 @@
 'use client'
-import type { Row } from 'payload'
+import type { Row } from '@altenar/payload'
 
 export const extractRowsAndCollapsedIDs = ({
   collapsed,

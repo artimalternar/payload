@@ -1,7 +1,7 @@
-import type { Auth } from 'payload'
+import type { Auth } from '@altenar/payload'
 
 import { cookies as getCookies } from 'next/headers.js'
-import { generatePayloadCookie } from 'payload'
+import { generatePayloadCookie } from '@altenar/payload'
 
 type SetPayloadAuthCookieArgs = {
   authConfig: Auth

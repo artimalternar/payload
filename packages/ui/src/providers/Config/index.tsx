@@ -7,7 +7,7 @@ import type {
   CollectionSlug,
   GlobalSlug,
   UnsanitizedClientConfig,
-} from 'payload'
+} from '@altenar/payload'
 
 import React, { createContext, use, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 

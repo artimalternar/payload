@@ -9,20 +9,20 @@ import type {
   LivePreviewConfig,
   PayloadComponent,
   RenderDocumentVersionsProperties,
-} from 'payload'
+} from '@altenar/payload'
 
 import {
   DocumentInfoProvider,
   EditDepthProvider,
   HydrateAuthProvider,
   LivePreviewProvider,
-} from '@payloadcms/ui'
-import { RenderServerComponent } from '@payloadcms/ui/elements/RenderServerComponent'
-import { isEditing as getIsEditing } from '@payloadcms/ui/shared'
-import { buildFormState } from '@payloadcms/ui/utilities/buildFormState'
+} from '@altenar-payloadcms/ui'
+import { RenderServerComponent } from '@altenar-payloadcms/ui/elements/RenderServerComponent'
+import { isEditing as getIsEditing } from '@altenar-payloadcms/ui/shared'
+import { buildFormState } from '@altenar-payloadcms/ui/utilities/buildFormState'
 import { notFound, redirect } from 'next/navigation.js'
-import { logError } from 'payload'
-import { formatAdminURL } from 'payload/shared'
+import { logError } from '@altenar/payload'
+import { formatAdminURL } from '@altenar/payload/shared'
 import React from 'react'
 
 import type { GenerateEditViewMetadata } from './getMetaBySegment.js'

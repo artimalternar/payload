@@ -2,7 +2,7 @@
 
 import { useModal } from '@faceless-ui/modal'
 import { useWindowInfo } from '@faceless-ui/window-info'
-import { isImage } from 'payload/shared'
+import { isImage } from '@altenar/payload/shared'
 import React from 'react'
 
 import { ChevronIcon } from '../../../icons/Chevron/index.js'

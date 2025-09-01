@@ -1,6 +1,6 @@
-import type { FindVersions, SanitizedCollectionConfig } from 'payload'
+import type { FindVersions, SanitizedCollectionConfig } from '@altenar/payload'
 
-import { buildVersionCollectionFields } from 'payload'
+import { buildVersionCollectionFields } from '@altenar/payload'
 import toSnakeCase from 'to-snake-case'
 
 import type { DrizzleAdapter } from './types.js'

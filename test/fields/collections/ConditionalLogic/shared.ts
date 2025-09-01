@@ -1,4 +1,4 @@
-import type { RequiredDataFromCollection } from 'payload'
+import type { RequiredDataFromCollection } from '@altenar/payload'
 
 import type { ConditionalLogic } from '../../payload-types.js'
 

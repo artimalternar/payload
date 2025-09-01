@@ -1,10 +1,10 @@
 import type { ContainerClient, StorageSharedKeyCredential } from '@azure/storage-blob'
-import type { ClientUploadsAccess } from '@payloadcms/plugin-cloud-storage/types'
-import type { PayloadHandler } from 'payload'
+import type { ClientUploadsAccess } from '@altenar-payloadcms/plugin-cloud-storage/types'
+import type { PayloadHandler } from '@altenar/payload'
 
 import { BlobSASPermissions, generateBlobSASQueryParameters } from '@azure/storage-blob'
 import path from 'path'
-import { APIError, Forbidden } from 'payload'
+import { APIError, Forbidden } from '@altenar/payload'
 
 import type { AzureStorageOptions } from './index.js'
 

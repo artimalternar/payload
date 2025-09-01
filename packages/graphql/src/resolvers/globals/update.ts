@@ -4,10 +4,10 @@ import type {
   PayloadRequest,
   SanitizedGlobalConfig,
   SelectType,
-} from 'payload'
+} from '@altenar/payload'
 import type { DeepPartial } from 'ts-essentials'
 
-import { isolateObjectProperty, updateOperationGlobal } from 'payload'
+import { isolateObjectProperty, updateOperationGlobal } from '@altenar/payload'
 
 import type { Context } from '../types.js'
 

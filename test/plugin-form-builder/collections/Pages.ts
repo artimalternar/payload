@@ -1,5 +1,5 @@
 // const payload = require('payload');
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const Pages: CollectionConfig = {
   slug: 'pages',

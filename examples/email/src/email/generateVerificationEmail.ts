@@ -1,6 +1,6 @@
 import { generateEmailHTML } from './generateEmailHTML'
 
-import { sanitizeUserDataForEmail } from 'payload/shared'
+import { sanitizeUserDataForEmail } from '@altenar/payload/shared'
 
 type User = {
   email: string

@@ -1,4 +1,4 @@
-import type { CollectionSlug, Payload } from 'payload'
+import type { CollectionSlug, Payload } from '@altenar/payload'
 
 import path from 'path'
 import { fileURLToPath } from 'url'

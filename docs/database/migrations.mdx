@@ -65,7 +65,7 @@ Additionally, you can bypass Payload's layer entirely and perform operations dir
 ### MongoDB:
 
 ```ts
-import { type MigrateUpArgs } from '@payloadcms/db-mongodb'
+import { type MigrateUpArgs } from '@altenar-payloadcms/db-mongodb'
 
 export async function up({
   session,
@@ -280,7 +280,7 @@ In order to run migrations at runtime, on initialization, you can pass your migr
 // Import your migrations from the `index.ts` file
 // that Payload generates for you
 import { migrations } from './migrations'
-import { buildConfig } from 'payload'
+import { buildConfig } from '@altenar/payload'
 
 export default buildConfig({
   // your config here

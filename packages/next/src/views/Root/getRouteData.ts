@@ -7,10 +7,10 @@ import type {
   SanitizedConfig,
   ServerPropsFromView,
   ViewTypes,
-} from 'payload'
+} from '@altenar/payload'
 import type React from 'react'
 
-import { formatAdminURL } from 'payload/shared'
+import { formatAdminURL } from '@altenar/payload/shared'
 
 import type { initPage } from '../../utilities/initPage/index.js'
 

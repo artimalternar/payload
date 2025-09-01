@@ -1,13 +1,13 @@
 'use client'
-import type { DateFieldDiffClientComponent } from 'payload'
+import type { DateFieldDiffClientComponent } from '@altenar/payload'
 
 import {
   FieldDiffContainer,
   getHTMLDiffComponents,
   useConfig,
   useTranslation,
-} from '@payloadcms/ui'
-import { formatDate } from '@payloadcms/ui/shared'
+} from '@altenar-payloadcms/ui'
+import { formatDate } from '@altenar-payloadcms/ui/shared'
 
 import './index.scss'
 

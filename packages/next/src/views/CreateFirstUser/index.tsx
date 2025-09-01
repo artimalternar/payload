@@ -1,6 +1,6 @@
-import type { AdminViewServerProps } from 'payload'
+import type { AdminViewServerProps } from '@altenar/payload'
 
-import { buildFormState } from '@payloadcms/ui/utilities/buildFormState'
+import { buildFormState } from '@altenar-payloadcms/ui/utilities/buildFormState'
 import React from 'react'
 
 import { getDocPreferences } from '../Document/getDocPreferences.js'

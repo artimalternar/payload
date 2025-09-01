@@ -1,6 +1,6 @@
-import type { CountGlobalVersions, SanitizedGlobalConfig } from 'payload'
+import type { CountGlobalVersions, SanitizedGlobalConfig } from '@altenar/payload'
 
-import { buildVersionGlobalFields } from 'payload'
+import { buildVersionGlobalFields } from '@altenar/payload'
 import toSnakeCase from 'to-snake-case'
 
 import type { DrizzleAdapter } from './types.js'

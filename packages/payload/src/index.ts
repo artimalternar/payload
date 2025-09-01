@@ -119,7 +119,7 @@ import {
   type Options as UpdateGlobalOptions,
 } from './globals/operations/local/update.js'
 export type * from './admin/types.js'
-import type { SupportedLanguages } from '@payloadcms/translations'
+import type { SupportedLanguages } from '@altenar-payloadcms/translations'
 
 import { Cron } from 'croner'
 
@@ -1721,4 +1721,4 @@ export { getLatestGlobalVersion } from './versions/getLatestGlobalVersion.js'
 export { saveVersion } from './versions/saveVersion.js'
 export type { SchedulePublishTaskInput } from './versions/schedule/types.js'
 export type { SchedulePublish, TypeWithVersion } from './versions/types.js'
-export { deepMergeSimple } from '@payloadcms/translations/utilities'
+export { deepMergeSimple } from '@altenar-payloadcms/translations/utilities'

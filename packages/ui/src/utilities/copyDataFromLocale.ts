@@ -8,8 +8,8 @@ import {
   type PayloadRequest,
   type ServerFunction,
   traverseFields,
-} from 'payload'
-import { fieldAffectsData, fieldShouldBeLocalized, tabHasName } from 'payload/shared'
+} from '@altenar/payload'
+import { fieldAffectsData, fieldShouldBeLocalized, tabHasName } from '@altenar/payload/shared'
 
 const ObjectId = 'default' in ObjectIdImport ? ObjectIdImport.default : ObjectIdImport
 

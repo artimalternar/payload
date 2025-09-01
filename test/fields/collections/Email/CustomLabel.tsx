@@ -1,6 +1,6 @@
 'use client'
 
-import type { EmailFieldClientComponent } from 'payload'
+import type { EmailFieldClientComponent } from '@altenar/payload'
 
 import React from 'react'
 

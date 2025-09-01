@@ -1,9 +1,9 @@
 'use client'
 
-import type { FormProps } from '@payloadcms/ui'
-import type { ClientCollectionConfig } from 'payload'
+import type { FormProps } from '@altenar-payloadcms/ui'
+import type { ClientCollectionConfig } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import {
   Drawer,
   EditDepthProvider,
@@ -16,8 +16,8 @@ import {
   useModal,
   useServerFunctions,
   useTranslation,
-} from '@payloadcms/ui'
-import { deepCopyObject } from 'payload/shared'
+} from '@altenar-payloadcms/ui'
+import { deepCopyObject } from '@altenar/payload/shared'
 import React, { useCallback, useEffect, useState } from 'react'
 import { Transforms } from 'slate'
 import { ReactEditor, useSlateStatic } from 'slate-react'

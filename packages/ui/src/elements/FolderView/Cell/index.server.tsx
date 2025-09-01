@@ -1,4 +1,4 @@
-import type { DefaultServerCellComponentProps } from 'payload'
+import type { DefaultServerCellComponentProps } from '@altenar/payload'
 
 import React from 'react'
 

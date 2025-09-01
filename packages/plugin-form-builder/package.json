@@ -1,6 +1,6 @@
 {
-  "name": "@payloadcms/plugin-form-builder",
-  "version": "3.53.0",
+  "name": "@altenar-payloadcms/plugin-form-builder",
+  "version": "3.54.15",
   "description": "Form builder plugin for Payload CMS",
   "keywords": [
     "payload",
@@ -15,15 +15,15 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/payloadcms/payload.git",
+    "url": "https://github.com/artimalternar/payload",
     "directory": "packages/plugin-form-builder"
   },
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "maintainers": [
     {
       "name": "Payload",
-      "email": "info@payloadcms.com",
+      "email": "payloadcms@altenar.com",
       "url": "https://payloadcms.com"
     }
   ],
@@ -62,20 +62,20 @@
     "test": "echo \"No tests available.\""
   },
   "dependencies": {
-    "@payloadcms/ui": "workspace:*",
+    "@altenar-payloadcms/ui": "workspace:*",
     "escape-html": "^1.0.3"
   },
   "devDependencies": {
-    "@payloadcms/eslint-config": "workspace:*",
+    "@altenar-payloadcms/eslint-config": "workspace:*",
+    "@altenar/payload": "workspace:*",
     "@types/escape-html": "^1.0.4",
     "@types/react": "19.1.8",
     "@types/react-dom": "19.1.6",
     "copyfiles": "^2.4.1",
-    "cross-env": "^7.0.3",
-    "payload": "workspace:*"
+    "cross-env": "^7.0.3"
   },
   "peerDependencies": {
-    "payload": "workspace:*",
+    "@altenar/payload": "workspace:*",
     "react": "^19.0.0 || ^19.0.0-rc-65a56d0e-20241020",
     "react-dom": "^19.0.0 || ^19.0.0-rc-65a56d0e-20241020"
   },
@@ -98,7 +98,7 @@
       }
     },
     "main": "./dist/index.js",
-    "registry": "https://registry.npmjs.org/",
+    "registry": "https://https://artifactory.tech.altenar.net/artifactory/api/npm/npm-virtual-Frontend/",
     "types": "./dist/index.d.ts"
   },
   "homepage:": "https://payloadcms.com"

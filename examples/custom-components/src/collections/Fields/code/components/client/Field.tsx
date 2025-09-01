@@ -1,7 +1,7 @@
 'use client'
-import type { CodeFieldClientComponent } from 'payload'
+import type { CodeFieldClientComponent } from '@altenar/payload'
 
-import { CodeField } from '@payloadcms/ui'
+import { CodeField } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomCodeFieldClient: CodeFieldClientComponent = (props) => {

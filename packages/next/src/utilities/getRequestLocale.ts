@@ -1,7 +1,7 @@
-import type { Locale, PayloadRequest } from 'payload'
+import type { Locale, PayloadRequest } from '@altenar/payload'
 
-import { upsertPreferences } from '@payloadcms/ui/rsc'
-import { findLocaleFromCode } from '@payloadcms/ui/shared'
+import { upsertPreferences } from '@altenar-payloadcms/ui/rsc'
+import { findLocaleFromCode } from '@altenar-payloadcms/ui/shared'
 
 import { getPreferences } from './getPreferences.js'
 

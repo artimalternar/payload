@@ -1,6 +1,6 @@
-import type { ArrayFieldClient, BlocksFieldClient, ClientConfig, ClientField } from 'payload'
+import type { ArrayFieldClient, BlocksFieldClient, ClientConfig, ClientField } from '@altenar/payload'
 
-import { fieldShouldBeLocalized, groupHasName } from 'payload/shared'
+import { fieldShouldBeLocalized, groupHasName } from '@altenar/payload/shared'
 
 import { fieldHasChanges } from './fieldHasChanges.js'
 import { getFieldsForRowComparison } from './getFieldsForRowComparison.js'

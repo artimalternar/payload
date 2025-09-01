@@ -1,4 +1,4 @@
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 import { uploads2Slug, uploadsMultiPoly, uploadsSlug } from '../../slugs.js'
 

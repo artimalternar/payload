@@ -1,6 +1,6 @@
-import { DefaultListView, HydrateAuthProvider, ListQueryProvider } from '@payloadcms/ui'
-import { RenderServerComponent } from '@payloadcms/ui/elements/RenderServerComponent'
-import { renderFilters, renderTable, upsertPreferences } from '@payloadcms/ui/rsc'
+import { DefaultListView, HydrateAuthProvider, ListQueryProvider } from '@altenar-payloadcms/ui'
+import { RenderServerComponent } from '@altenar-payloadcms/ui/elements/RenderServerComponent'
+import { renderFilters, renderTable, upsertPreferences } from '@altenar-payloadcms/ui/rsc'
 import { notFound } from 'next/navigation.js'
 import {
   type AdminViewServerProps,
@@ -13,7 +13,7 @@ import {
   type PaginatedDocs,
   type QueryPreset,
   type SanitizedCollectionPermission,
-} from 'payload'
+} from '@altenar/payload'
 import {
   combineWhereConstraints,
   formatAdminURL,
@@ -21,7 +21,7 @@ import {
   mergeListSearchAndWhere,
   transformColumnsToPreferences,
   transformColumnsToSearchParams,
-} from 'payload/shared'
+} from '@altenar/payload/shared'
 import React, { Fragment } from 'react'
 
 import { getDocumentPermissions } from '../Document/getDocumentPermissions.js'

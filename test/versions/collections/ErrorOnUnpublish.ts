@@ -1,6 +1,6 @@
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
-import { APIError } from 'payload'
+import { APIError } from '@altenar/payload'
 
 import { errorOnUnpublishSlug } from '../slugs.js'
 

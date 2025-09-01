@@ -8,7 +8,7 @@ keywords: Postgres, documentation, typescript, Content Management System, cms, h
 
 To use Payload with Postgres, install the package `@payloadcms/db-postgres`. It leverages Drizzle ORM and `node-postgres` to interact with a Postgres database that you provide.
 
-Alternatively, the `@payloadcms/db-vercel-postgres` package is also available and is optimized for use with Vercel.
+Alternatively, the `@altenar-payloadcms/db-vercel-postgres` package is also available and is optimized for use with Vercel.
 
 It automatically manages changes to your database for you in development mode, and exposes a full suite of migration controls for you to leverage in order to keep other database environments in sync with your schema. DDL transformations are automatically generated.
 
@@ -33,10 +33,10 @@ export default buildConfig({
 })
 ```
 
-`@payloadcms/db-vercel-postgres`:
+`@altenar-payloadcms/db-vercel-postgres`:
 
 ```ts
-import { vercelPostgresAdapter } from '@payloadcms/db-vercel-postgres'
+import { vercelPostgresAdapter } from '@altenar-payloadcms/db-vercel-postgres'
 
 export default buildConfig({
   // Automatically uses process.env.POSTGRES_URL if no options are provided.
@@ -232,7 +232,7 @@ The following example adds the `extra_integer_column` column and a composite ind
 ```ts
 import { postgresAdapter } from '@payloadcms/db-postgres'
 import { index, integer } from '@payloadcms/db-postgres/drizzle/pg-core'
-import { buildConfig } from 'payload'
+import { buildConfig } from '@altenar/payload'
 
 export default buildConfig({
   collections: [

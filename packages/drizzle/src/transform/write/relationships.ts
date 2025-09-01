@@ -1,6 +1,6 @@
-import type { RelationshipField, UploadField } from 'payload'
+import type { RelationshipField, UploadField } from '@altenar/payload'
 
-import { valueIsValueWithRelation } from 'payload/shared'
+import { valueIsValueWithRelation } from '@altenar/payload/shared'
 
 type Args = {
   baseRow: Record<string, unknown>

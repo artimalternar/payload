@@ -1,7 +1,7 @@
 import type { PaginateOptions, QueryOptions } from 'mongoose'
-import type { FindGlobalVersions } from 'payload'
+import type { FindGlobalVersions } from '@altenar/payload'
 
-import { APIError, buildVersionGlobalFields, flattenWhereToOperators } from 'payload'
+import { APIError, buildVersionGlobalFields, flattenWhereToOperators } from '@altenar/payload'
 
 import type { MongooseAdapter } from './index.js'
 

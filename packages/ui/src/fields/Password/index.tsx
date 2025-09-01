@@ -1,7 +1,7 @@
 'use client'
-import type { PasswordFieldValidation, PayloadRequest } from 'payload'
+import type { PasswordFieldValidation, PayloadRequest } from '@altenar/payload'
 
-import { password } from 'payload/shared'
+import { password } from '@altenar/payload/shared'
 import React, { useCallback, useMemo } from 'react'
 
 import type { PasswordFieldProps } from './types.js'

@@ -4,11 +4,11 @@ import type {
   GetFolderResultsComponentAndDataArgs,
   ServerFunction,
   Where,
-} from 'payload'
-import type { FolderBreadcrumb, FolderOrDocument } from 'payload/shared'
+} from '@altenar/payload'
+import type { FolderBreadcrumb, FolderOrDocument } from '@altenar/payload/shared'
 
-import { APIError, formatErrors, getFolderData } from 'payload'
-import { buildFolderWhereConstraints, combineWhereConstraints } from 'payload/shared'
+import { APIError, formatErrors, getFolderData } from '@altenar/payload'
+import { buildFolderWhereConstraints, combineWhereConstraints } from '@altenar/payload/shared'
 
 import {
   FolderFileTable,

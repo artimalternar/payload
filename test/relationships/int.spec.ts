@@ -1,4 +1,4 @@
-import type { Payload, PayloadRequest } from 'payload'
+import type { Payload, PayloadRequest } from '@altenar/payload'
 
 import { randomBytes, randomUUID } from 'crypto'
 import path from 'path'

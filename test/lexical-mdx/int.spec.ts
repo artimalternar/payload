@@ -4,8 +4,8 @@ import type {
   LexicalRichTextAdapter,
   SanitizedServerEditorConfig,
   SerializedBlockNode,
-} from '@payloadcms/richtext-lexical'
-import type { RichTextField, SanitizedConfig } from 'payload'
+} from '@altenar-payloadcms/richtext-lexical'
+import type { RichTextField, SanitizedConfig } from '@altenar/payload'
 import type { MarkOptional } from 'ts-essentials'
 
 import path from 'path'

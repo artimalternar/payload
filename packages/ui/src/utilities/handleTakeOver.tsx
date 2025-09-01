@@ -1,4 +1,4 @@
-import type { ClientUser } from 'payload'
+import type { ClientUser } from '@altenar/payload'
 
 export const handleTakeOver = (
   id: number | string,

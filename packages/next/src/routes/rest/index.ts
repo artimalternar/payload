@@ -1,4 +1,4 @@
-import { handleEndpoints, type SanitizedConfig } from 'payload'
+import { handleEndpoints, type SanitizedConfig } from '@altenar/payload'
 
 import { generateOGImage } from './og/index.js'
 

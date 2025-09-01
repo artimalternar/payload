@@ -1,5 +1,5 @@
 'use server'
-import { login } from '@payloadcms/next/auth'
+import { login } from '@altenar-payloadcms/next/auth'
 
 import config from '../config.js'
 

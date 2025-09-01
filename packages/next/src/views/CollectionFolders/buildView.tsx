@@ -5,12 +5,12 @@ import type {
   FolderListViewServerPropsOnly,
   FolderSortKeys,
   ListQuery,
-} from 'payload'
+} from '@altenar/payload'
 
-import { DefaultCollectionFolderView, HydrateAuthProvider } from '@payloadcms/ui'
-import { RenderServerComponent } from '@payloadcms/ui/elements/RenderServerComponent'
-import { getFolderResultsComponentAndData, upsertPreferences } from '@payloadcms/ui/rsc'
-import { formatAdminURL } from '@payloadcms/ui/shared'
+import { DefaultCollectionFolderView, HydrateAuthProvider } from '@altenar-payloadcms/ui'
+import { RenderServerComponent } from '@altenar-payloadcms/ui/elements/RenderServerComponent'
+import { getFolderResultsComponentAndData, upsertPreferences } from '@altenar-payloadcms/ui/rsc'
+import { formatAdminURL } from '@altenar-payloadcms/ui/shared'
 import { redirect } from 'next/navigation.js'
 import React from 'react'
 

@@ -1,4 +1,4 @@
-import type { DocumentSubViewTypes, ViewTypes } from 'payload'
+import type { DocumentSubViewTypes, ViewTypes } from '@altenar/payload'
 
 export function getDocumentViewInfo(segments: string[]): {
   documentSubViewType?: DocumentSubViewTypes

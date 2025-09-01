@@ -5,11 +5,11 @@ import type {
   PluginOptions as CloudStoragePluginOptions,
   CollectionOptions,
   GeneratedAdapter,
-} from '@payloadcms/plugin-cloud-storage/types'
-import type { Config, Plugin, UploadCollectionSlug } from 'payload'
+} from '@altenar-payloadcms/plugin-cloud-storage/types'
+import type { Config, Plugin, UploadCollectionSlug } from '@altenar/payload'
 
-import { cloudStoragePlugin } from '@payloadcms/plugin-cloud-storage'
-import { initClientUploads } from '@payloadcms/plugin-cloud-storage/utilities'
+import { cloudStoragePlugin } from '@altenar-payloadcms/plugin-cloud-storage'
+import { initClientUploads } from '@altenar-payloadcms/plugin-cloud-storage/utilities'
 
 import { getGenerateSignedURLHandler } from './generateSignedURL.js'
 import { getGenerateURL } from './generateURL.js'
@@ -73,7 +73,7 @@ export const azureStorage: AzureStoragePlugin =
     const isPluginDisabled = azureStorageOptions.enabled === false
 
     initClientUploads({
-      clientHandler: '@payloadcms/storage-azure/client#AzureClientUploadHandler',
+      clientHandler: '@altenar-payloadcms/storage-azure/client#AzureClientUploadHandler',
       collections: azureStorageOptions.collections,
       config: incomingConfig,
       enabled: !isPluginDisabled && Boolean(azureStorageOptions.clientUploads),

@@ -1,8 +1,8 @@
 'use client'
-import type { CollectionSlug, ListQuery } from 'payload'
+import type { CollectionSlug, ListQuery } from '@altenar/payload'
 
 import { useModal } from '@faceless-ui/modal'
-import { hoistQueryParamsToAnd } from 'payload/shared'
+import { hoistQueryParamsToAnd } from '@altenar/payload/shared'
 import React, { useCallback, useEffect, useState } from 'react'
 
 import type { ListDrawerContextProps, ListDrawerContextType } from '../ListDrawer/Provider.js'

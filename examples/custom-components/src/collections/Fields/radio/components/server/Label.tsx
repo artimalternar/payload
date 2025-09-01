@@ -1,6 +1,6 @@
-import type { RadioFieldLabelServerComponent } from 'payload'
+import type { RadioFieldLabelServerComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomRadioFieldLabelServer: RadioFieldLabelServerComponent = ({

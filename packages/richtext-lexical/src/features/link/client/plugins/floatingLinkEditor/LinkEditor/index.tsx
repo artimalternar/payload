@@ -1,10 +1,10 @@
 'use client'
 import type { ElementNode, LexicalNode } from 'lexical'
-import type { Data, FormState } from 'payload'
+import type { Data, FormState } from '@altenar/payload'
 
 import { useLexicalComposerContext } from '@lexical/react/LexicalComposerContext.js'
 import { $findMatchingParent, mergeRegister } from '@lexical/utils'
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import {
   CloseMenuIcon,
   EditIcon,
@@ -14,8 +14,8 @@ import {
   useEditDepth,
   useLocale,
   useTranslation,
-} from '@payloadcms/ui'
-import { requests } from '@payloadcms/ui/shared'
+} from '@altenar-payloadcms/ui'
+import { requests } from '@altenar-payloadcms/ui/shared'
 import {
   $getSelection,
   $isLineBreakNode,

@@ -1,6 +1,6 @@
-import type { Block } from 'payload'
+import type { Block } from '@altenar/payload'
 
-import { lexicalEditor } from '@payloadcms/richtext-lexical'
+import { lexicalEditor } from '@altenar-payloadcms/richtext-lexical'
 
 export const TextBlock: Block = {
   fields: [

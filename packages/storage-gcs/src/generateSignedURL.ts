@@ -1,9 +1,9 @@
 import type { Storage } from '@google-cloud/storage'
-import type { ClientUploadsAccess } from '@payloadcms/plugin-cloud-storage/types'
-import type { PayloadHandler } from 'payload'
+import type { ClientUploadsAccess } from '@altenar-payloadcms/plugin-cloud-storage/types'
+import type { PayloadHandler } from '@altenar/payload'
 
 import path from 'path'
-import { APIError, Forbidden } from 'payload'
+import { APIError, Forbidden } from '@altenar/payload'
 
 import type { GcsStorageOptions } from './index.js'
 

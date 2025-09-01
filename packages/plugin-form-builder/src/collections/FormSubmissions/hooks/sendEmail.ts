@@ -1,4 +1,4 @@
-import type { CollectionBeforeChangeHook } from 'payload'
+import type { CollectionBeforeChangeHook } from '@altenar/payload'
 
 import type { Email, FormattedEmail, FormBuilderPluginConfig } from '../../../types.js'
 

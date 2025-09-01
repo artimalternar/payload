@@ -1,8 +1,8 @@
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
 import { randomUUID } from 'crypto'
 import path from 'path'
-import { deepCopyObject } from 'payload'
+import { deepCopyObject } from '@altenar/payload'
 import { assert } from 'ts-essentials'
 import { fileURLToPath } from 'url'
 

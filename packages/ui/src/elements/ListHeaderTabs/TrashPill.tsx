@@ -1,8 +1,8 @@
 'use client'
 
-import type { ClientCollectionConfig, ViewTypes } from 'payload'
+import type { ClientCollectionConfig, ViewTypes } from '@altenar/payload'
 
-import { formatAdminURL } from 'payload/shared'
+import { formatAdminURL } from '@altenar/payload/shared'
 
 import { useConfig } from '../../providers/Config/index.js'
 import { useTranslation } from '../../providers/Translation/index.js'

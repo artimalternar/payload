@@ -13,10 +13,10 @@ import type {
   Payload,
   SanitizedCollectionConfig,
   ViewTypes,
-} from 'payload'
+} from '@altenar/payload'
 
-import { getTranslation, type I18nClient } from '@payloadcms/translations'
-import { fieldAffectsData, fieldIsHiddenOrDisabled, flattenTopLevelFields } from 'payload/shared'
+import { getTranslation, type I18nClient } from '@altenar-payloadcms/translations'
+import { fieldAffectsData, fieldIsHiddenOrDisabled, flattenTopLevelFields } from '@altenar/payload/shared'
 import React from 'react'
 
 import type { BuildColumnStateArgs } from '../providers/TableColumns/buildColumnState/index.js'

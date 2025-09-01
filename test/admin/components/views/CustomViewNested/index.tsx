@@ -1,6 +1,6 @@
-import type { AdminViewServerProps } from 'payload'
+import type { AdminViewServerProps } from '@altenar/payload'
 
-import { Button } from '@payloadcms/ui'
+import { Button } from '@altenar-payloadcms/ui'
 import LinkImport from 'next/link.js'
 import React from 'react'
 

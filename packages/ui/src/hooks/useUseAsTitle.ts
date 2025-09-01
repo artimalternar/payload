@@ -1,7 +1,7 @@
 'use client'
-import type { ClientCollectionConfig, ClientField } from 'payload'
+import type { ClientCollectionConfig, ClientField } from '@altenar/payload'
 
-import { flattenTopLevelFields } from 'payload/shared'
+import { flattenTopLevelFields } from '@altenar/payload/shared'
 
 import { useTranslation } from '../providers/Translation/index.js'
 

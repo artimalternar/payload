@@ -10,20 +10,20 @@ Payload offers additional storage adapters to handle file uploads. These adapter
 
 | Service              | Package                                                                                                           |
 | -------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| Vercel Blob          | [`@payloadcms/storage-vercel-blob`](https://github.com/payloadcms/payload/tree/main/packages/storage-vercel-blob) |
-| AWS S3               | [`@payloadcms/storage-s3`](https://github.com/payloadcms/payload/tree/main/packages/storage-s3)                   |
-| Azure                | [`@payloadcms/storage-azure`](https://github.com/payloadcms/payload/tree/main/packages/storage-azure)             |
-| Google Cloud Storage | [`@payloadcms/storage-gcs`](https://github.com/payloadcms/payload/tree/main/packages/storage-gcs)                 |
-| Uploadthing          | [`@payloadcms/storage-uploadthing`](https://github.com/payloadcms/payload/tree/main/packages/storage-uploadthing) |
+| Vercel Blob          | [`@altenar-payloadcms/storage-vercel-blob`](https://github.com/payloadcms/payload/tree/main/packages/storage-vercel-blob) |
+| AWS S3               | [`@altenar-payloadcms/storage-s3`](https://github.com/payloadcms/payload/tree/main/packages/storage-s3)                   |
+| Azure                | [`@altenar-payloadcms/storage-azure`](https://github.com/payloadcms/payload/tree/main/packages/storage-azure)             |
+| Google Cloud Storage | [`@altenar-payloadcms/storage-gcs`](https://github.com/payloadcms/payload/tree/main/packages/storage-gcs)                 |
+| Uploadthing          | [`@altenar-payloadcms/storage-uploadthing`](https://github.com/payloadcms/payload/tree/main/packages/storage-uploadthing) |
 
 ## Vercel Blob Storage
 
-[`@payloadcms/storage-vercel-blob`](https://www.npmjs.com/package/@payloadcms/storage-vercel-blob)
+[`@altenar-payloadcms/storage-vercel-blob`](https://www.npmjs.com/package/@altenar-payloadcms/storage-vercel-blob)
 
 ### Installation#vercel-blob-installation
 
 ```sh
-pnpm add @payloadcms/storage-vercel-blob
+pnpm add @altenar-payloadcms/storage-vercel-blob
 ```
 
 ### Usage#vercel-blob-usage
@@ -34,7 +34,7 @@ pnpm add @payloadcms/storage-vercel-blob
 - When deploying to Vercel, server uploads are limited with 4.5MB. Set `clientUploads` to `true` to do uploads directly on the client.
 
 ```ts
-import { vercelBlobStorage } from '@payloadcms/storage-vercel-blob'
+import { vercelBlobStorage } from '@altenar-payloadcms/storage-vercel-blob'
 import { Media } from './collections/Media'
 import { MediaWithPrefix } from './collections/MediaWithPrefix'
 
@@ -70,12 +70,12 @@ export default buildConfig({
 
 ## S3 Storage
 
-[`@payloadcms/storage-s3`](https://www.npmjs.com/package/@payloadcms/storage-s3)
+[`@altenar-payloadcms/storage-s3`](https://www.npmjs.com/package/@altenar-payloadcms/storage-s3)
 
 ### Installation#s3-installation
 
 ```sh
-pnpm add @payloadcms/storage-s3
+pnpm add @altenar-payloadcms/storage-s3
 ```
 
 ### Usage#s3-usage
@@ -87,7 +87,7 @@ pnpm add @payloadcms/storage-s3
 - Configure `signedDownloads` (either globally of per-collection in `collections`) to use [presigned URLs](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html) for files downloading. This can improve performance for large files (like videos) while still respecting your access control. Additionally, with `signedDownloads.shouldUseSignedURL` you can specify a condition whether Payload should use a presigned URL, if you want to use this feature only for specific files.
 
 ```ts
-import { s3Storage } from '@payloadcms/storage-s3'
+import { s3Storage } from '@altenar-payloadcms/storage-s3'
 import { Media } from './collections/Media'
 import { MediaWithPrefix } from './collections/MediaWithPrefix'
 
@@ -129,12 +129,12 @@ See the the [AWS SDK Package](https://github.com/aws/aws-sdk-js-v3) and [`S3Clie
 
 ## Azure Blob Storage
 
-[`@payloadcms/storage-azure`](https://www.npmjs.com/package/@payloadcms/storage-azure)
+[`@altenar-payloadcms/storage-azure`](https://www.npmjs.com/package/@altenar-payloadcms/storage-azure)
 
 ### Installation#azure-installation
 
 ```sh
-pnpm add @payloadcms/storage-azure
+pnpm add @altenar-payloadcms/storage-azure
 ```
 
 ### Usage#azure-usage
@@ -144,7 +144,7 @@ pnpm add @payloadcms/storage-azure
 - When deploying to Vercel, server uploads are limited with 4.5MB. Set `clientUploads` to `true` to do uploads directly on the client. You must allow CORS PUT method to your website.
 
 ```ts
-import { azureStorage } from '@payloadcms/storage-azure'
+import { azureStorage } from '@altenar-payloadcms/storage-azure'
 import { Media } from './collections/Media'
 import { MediaWithPrefix } from './collections/MediaWithPrefix'
 
@@ -182,12 +182,12 @@ export default buildConfig({
 
 ## Google Cloud Storage
 
-[`@payloadcms/storage-gcs`](https://www.npmjs.com/package/@payloadcms/storage-gcs)
+[`@altenar-payloadcms/storage-gcs`](https://www.npmjs.com/package/@altenar-payloadcms/storage-gcs)
 
 ### Installation#gcs-installation
 
 ```sh
-pnpm add @payloadcms/storage-gcs
+pnpm add @altenar-payloadcms/storage-gcs
 ```
 
 ### Usage#gcs-usage
@@ -197,7 +197,7 @@ pnpm add @payloadcms/storage-gcs
 - When deploying to Vercel, server uploads are limited with 4.5MB. Set `clientUploads` to `true` to do uploads directly on the client. You must allow CORS PUT method for the bucket to your website.
 
 ```ts
-import { gcsStorage } from '@payloadcms/storage-gcs'
+import { gcsStorage } from '@altenar-payloadcms/storage-gcs'
 import { Media } from './collections/Media'
 import { MediaWithPrefix } from './collections/MediaWithPrefix'
 
@@ -234,12 +234,12 @@ export default buildConfig({
 
 ## Uploadthing Storage
 
-[`@payloadcms/storage-uploadthing`](https://www.npmjs.com/package/@payloadcms/storage-uploadthing)
+[`@altenar-payloadcms/storage-uploadthing`](https://www.npmjs.com/package/@altenar-payloadcms/storage-uploadthing)
 
 ### Installation#uploadthing-installation
 
 ```sh
-pnpm add @payloadcms/storage-uploadthing
+pnpm add @altenar-payloadcms/storage-uploadthing
 ```
 
 ### Usage#uploadthing-usage
@@ -279,11 +279,11 @@ export default buildConfig({
 
 ## Custom Storage Adapters
 
-If you need to create a custom storage adapter, you can use the [`@payloadcms/plugin-cloud-storage`](https://www.npmjs.com/package/@payloadcms/plugin-cloud-storage) package. This package is used internally by the storage adapters mentioned above.
+If you need to create a custom storage adapter, you can use the [`@altenar-payloadcms/plugin-cloud-storage`](https://www.npmjs.com/package/@altenar-payloadcms/plugin-cloud-storage) package. This package is used internally by the storage adapters mentioned above.
 
 ### Installation#custom-installation
 
-`pnpm add @payloadcms/plugin-cloud-storage`
+`pnpm add @altenar-payloadcms/plugin-cloud-storage`
 
 ### Usage#custom-usage
 
@@ -309,8 +309,8 @@ export interface GeneratedAdapter {
 ```
 
 ```ts
-import { buildConfig } from 'payload'
-import { cloudStoragePlugin } from '@payloadcms/plugin-cloud-storage'
+import { buildConfig } from '@altenar/payload'
+import { cloudStoragePlugin } from '@altenar-payloadcms/plugin-cloud-storage'
 
 export default buildConfig({
   plugins: [

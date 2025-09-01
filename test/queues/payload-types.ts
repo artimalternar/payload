@@ -13,53 +13,53 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji";
 
 export interface Config {
   auth: {
@@ -70,20 +70,26 @@ export interface Config {
     posts: Post;
     simple: Simple;
     users: User;
-    'payload-jobs': PayloadJob;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "payload-jobs": PayloadJob;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
     posts: PostsSelect<false> | PostsSelect<true>;
     simple: SimpleSelect<false> | SimpleSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
-    'payload-jobs': PayloadJobsSelect<false> | PayloadJobsSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "payload-jobs": PayloadJobsSelect<false> | PayloadJobsSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
@@ -92,7 +98,7 @@ export interface Config {
   globalsSelect: {};
   locale: null;
   user: User & {
-    collection: 'users';
+    collection: "users";
   };
   jobs: {
     tasks: {
@@ -169,8 +175,8 @@ export interface Post {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -268,18 +274,18 @@ export interface PayloadJob {
         executedAt: string;
         completedAt: string;
         taskSlug:
-          | 'inline'
-          | 'UpdatePost'
-          | 'UpdatePostStep2'
-          | 'CreateSimple'
-          | 'CreateSimpleRetriesUndefined'
-          | 'CreateSimpleRetries0'
-          | 'CreateSimpleWithDuplicateMessage'
-          | 'ExternalTask'
-          | 'ThrowError'
-          | 'ReturnError'
-          | 'ReturnCustomError'
-          | 'DoNothingTask';
+          | "inline"
+          | "UpdatePost"
+          | "UpdatePostStep2"
+          | "CreateSimple"
+          | "CreateSimpleRetriesUndefined"
+          | "CreateSimpleRetries0"
+          | "CreateSimpleWithDuplicateMessage"
+          | "ExternalTask"
+          | "ThrowError"
+          | "ReturnError"
+          | "ReturnCustomError"
+          | "DoNothingTask";
         taskID: string;
         input?:
           | {
@@ -299,7 +305,7 @@ export interface PayloadJob {
           | number
           | boolean
           | null;
-        state: 'failed' | 'succeeded';
+        state: "failed" | "succeeded";
         error?:
           | {
               [k: string]: unknown;
@@ -314,42 +320,42 @@ export interface PayloadJob {
     | null;
   workflowSlug?:
     | (
-        | 'updatePost'
-        | 'updatePostJSONWorkflow'
-        | 'retriesTest'
-        | 'retriesRollbackTest'
-        | 'retriesWorkflowLevelTest'
-        | 'workflowNoRetriesSet'
-        | 'workflowRetries0'
-        | 'workflowAndTasksRetriesUndefined'
-        | 'workflowRetries2TasksRetriesUndefined'
-        | 'workflowRetries2TasksRetries0'
-        | 'inlineTaskTest'
-        | 'failsImmediately'
-        | 'fastParallelTask'
-        | 'inlineTaskTestDelayed'
-        | 'externalWorkflow'
-        | 'retriesBackoffTest'
-        | 'subTask'
-        | 'subTaskFails'
-        | 'longRunning'
-        | 'parallelTask'
+        | "updatePost"
+        | "updatePostJSONWorkflow"
+        | "retriesTest"
+        | "retriesRollbackTest"
+        | "retriesWorkflowLevelTest"
+        | "workflowNoRetriesSet"
+        | "workflowRetries0"
+        | "workflowAndTasksRetriesUndefined"
+        | "workflowRetries2TasksRetriesUndefined"
+        | "workflowRetries2TasksRetries0"
+        | "inlineTaskTest"
+        | "failsImmediately"
+        | "fastParallelTask"
+        | "inlineTaskTestDelayed"
+        | "externalWorkflow"
+        | "retriesBackoffTest"
+        | "subTask"
+        | "subTaskFails"
+        | "longRunning"
+        | "parallelTask"
       )
     | null;
   taskSlug?:
     | (
-        | 'inline'
-        | 'UpdatePost'
-        | 'UpdatePostStep2'
-        | 'CreateSimple'
-        | 'CreateSimpleRetriesUndefined'
-        | 'CreateSimpleRetries0'
-        | 'CreateSimpleWithDuplicateMessage'
-        | 'ExternalTask'
-        | 'ThrowError'
-        | 'ReturnError'
-        | 'ReturnCustomError'
-        | 'DoNothingTask'
+        | "inline"
+        | "UpdatePost"
+        | "UpdatePostStep2"
+        | "CreateSimple"
+        | "CreateSimpleRetriesUndefined"
+        | "CreateSimpleRetries0"
+        | "CreateSimpleWithDuplicateMessage"
+        | "ExternalTask"
+        | "ThrowError"
+        | "ReturnError"
+        | "ReturnCustomError"
+        | "DoNothingTask"
       )
     | null;
   queue?: string | null;
@@ -366,24 +372,24 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'posts';
+        relationTo: "posts";
         value: string | Post;
       } | null)
     | ({
-        relationTo: 'simple';
+        relationTo: "simple";
         value: string | Simple;
       } | null)
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null)
     | ({
-        relationTo: 'payload-jobs';
+        relationTo: "payload-jobs";
         value: string | PayloadJob;
       } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   updatedAt: string;
@@ -396,7 +402,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: string;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   key?: string | null;
@@ -840,8 +846,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

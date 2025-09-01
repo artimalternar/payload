@@ -1,6 +1,6 @@
-import type { DocumentViewServerProps } from 'payload'
+import type { DocumentViewServerProps } from '@altenar/payload'
 
-import { SetStepNav } from '@payloadcms/ui'
+import { SetStepNav } from '@altenar-payloadcms/ui'
 import { notFound, redirect } from 'next/navigation.js'
 import React, { Fragment } from 'react'
 

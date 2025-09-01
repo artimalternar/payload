@@ -1,8 +1,8 @@
 'use client'
-import type { JSONFieldClientComponent, Where } from 'payload'
+import type { JSONFieldClientComponent, Where } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
-import { toWords } from 'payload/shared'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { toWords } from '@altenar/payload/shared'
 import React from 'react'
 
 import { FieldLabel } from '../../../../fields/FieldLabel/index.js'

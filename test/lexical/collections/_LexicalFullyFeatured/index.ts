@@ -1,4 +1,4 @@
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 import {
   BlocksFeature,
@@ -8,7 +8,7 @@ import {
   lexicalEditor,
   TextStateFeature,
   TreeViewFeature,
-} from '@payloadcms/richtext-lexical'
+} from '@altenar-payloadcms/richtext-lexical'
 
 import { lexicalFullyFeaturedSlug } from '../../slugs.js'
 

@@ -1,7 +1,7 @@
 'use client'
-import type { ArrayFieldLabelClientComponent } from 'payload'
+import type { ArrayFieldLabelClientComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomArrayFieldLabelClient: ArrayFieldLabelClientComponent = ({ field, path }) => {

@@ -1,9 +1,9 @@
 'use server'
 
-import type { SanitizedConfig } from 'payload'
+import type { SanitizedConfig } from '@altenar/payload'
 
 import { cookies as getCookies, headers as nextHeaders } from 'next/headers.js'
-import { createLocalReq, getPayload, logoutOperation } from 'payload'
+import { createLocalReq, getPayload, logoutOperation } from '@altenar/payload'
 
 import { getExistingAuthToken } from '../utilities/getExistingAuthToken.js'
 

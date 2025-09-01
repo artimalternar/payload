@@ -1,7 +1,7 @@
-import type { CreateVersionArgs, TypeWithID, TypeWithVersion } from 'payload'
+import type { CreateVersionArgs, TypeWithID, TypeWithVersion } from '@altenar/payload'
 
 import { sql } from 'drizzle-orm'
-import { buildVersionCollectionFields } from 'payload'
+import { buildVersionCollectionFields } from '@altenar/payload'
 import toSnakeCase from 'to-snake-case'
 
 import type { DrizzleAdapter } from './types.js'

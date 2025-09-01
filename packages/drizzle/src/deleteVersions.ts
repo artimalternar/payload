@@ -1,7 +1,7 @@
-import type { DeleteVersions, FlattenedField, SanitizedCollectionConfig } from 'payload'
+import type { DeleteVersions, FlattenedField, SanitizedCollectionConfig } from '@altenar/payload'
 
 import { inArray } from 'drizzle-orm'
-import { APIError, buildVersionCollectionFields, buildVersionGlobalFields } from 'payload'
+import { APIError, buildVersionCollectionFields, buildVersionGlobalFields } from '@altenar/payload'
 import toSnakeCase from 'to-snake-case'
 
 import type { DrizzleAdapter } from './types.js'

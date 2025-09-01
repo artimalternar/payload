@@ -1,8 +1,8 @@
-import { vercelBlobStorage } from '@payloadcms/storage-vercel-blob'
-import { mongooseAdapter } from '@payloadcms/db-mongodb'
-import { lexicalEditor } from '@payloadcms/richtext-lexical'
+import { vercelBlobStorage } from '@altenar-payloadcms/storage-vercel-blob'
+import { mongooseAdapter } from '@altenar-payloadcms/db-mongodb'
+import { lexicalEditor } from '@altenar-payloadcms/richtext-lexical'
 import path from 'path'
-import { buildConfig } from 'payload'
+import { buildConfig } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import { Users } from './collections/Users'

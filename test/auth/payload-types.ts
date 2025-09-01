@@ -13,88 +13,102 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji";
 
 export interface Config {
   auth: {
     users: UserAuthOperations;
-    'partial-disable-local-strategies': PartialDisableLocalStrategyAuthOperations;
-    'disable-local-strategy-password': DisableLocalStrategyPasswordAuthOperations;
-    'api-keys': ApiKeyAuthOperations;
-    'public-users': PublicUserAuthOperations;
-    'api-keys-with-field-read-access': ApiKeysWithFieldReadAccessAuthOperations;
+    "partial-disable-local-strategies": PartialDisableLocalStrategyAuthOperations;
+    "disable-local-strategy-password": DisableLocalStrategyPasswordAuthOperations;
+    "api-keys": ApiKeyAuthOperations;
+    "public-users": PublicUserAuthOperations;
+    "api-keys-with-field-read-access": ApiKeysWithFieldReadAccessAuthOperations;
   };
   blocks: {};
   collections: {
     users: User;
-    'partial-disable-local-strategies': PartialDisableLocalStrategy;
-    'disable-local-strategy-password': DisableLocalStrategyPassword;
-    'api-keys': ApiKey;
-    'public-users': PublicUser;
+    "partial-disable-local-strategies": PartialDisableLocalStrategy;
+    "disable-local-strategy-password": DisableLocalStrategyPassword;
+    "api-keys": ApiKey;
+    "public-users": PublicUser;
     relationsCollection: RelationsCollection;
-    'api-keys-with-field-read-access': ApiKeysWithFieldReadAccess;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "api-keys-with-field-read-access": ApiKeysWithFieldReadAccess;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
     users: UsersSelect<false> | UsersSelect<true>;
-    'partial-disable-local-strategies': PartialDisableLocalStrategiesSelect<false> | PartialDisableLocalStrategiesSelect<true>;
-    'disable-local-strategy-password': DisableLocalStrategyPasswordSelect<false> | DisableLocalStrategyPasswordSelect<true>;
-    'api-keys': ApiKeysSelect<false> | ApiKeysSelect<true>;
-    'public-users': PublicUsersSelect<false> | PublicUsersSelect<true>;
-    relationsCollection: RelationsCollectionSelect<false> | RelationsCollectionSelect<true>;
-    'api-keys-with-field-read-access': ApiKeysWithFieldReadAccessSelect<false> | ApiKeysWithFieldReadAccessSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "partial-disable-local-strategies":
+      | PartialDisableLocalStrategiesSelect<false>
+      | PartialDisableLocalStrategiesSelect<true>;
+    "disable-local-strategy-password":
+      | DisableLocalStrategyPasswordSelect<false>
+      | DisableLocalStrategyPasswordSelect<true>;
+    "api-keys": ApiKeysSelect<false> | ApiKeysSelect<true>;
+    "public-users": PublicUsersSelect<false> | PublicUsersSelect<true>;
+    relationsCollection:
+      | RelationsCollectionSelect<false>
+      | RelationsCollectionSelect<true>;
+    "api-keys-with-field-read-access":
+      | ApiKeysWithFieldReadAccessSelect<false>
+      | ApiKeysWithFieldReadAccessSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
@@ -104,22 +118,22 @@ export interface Config {
   locale: null;
   user:
     | (User & {
-        collection: 'users';
+        collection: "users";
       })
     | (PartialDisableLocalStrategy & {
-        collection: 'partial-disable-local-strategies';
+        collection: "partial-disable-local-strategies";
       })
     | (DisableLocalStrategyPassword & {
-        collection: 'disable-local-strategy-password';
+        collection: "disable-local-strategy-password";
       })
     | (ApiKey & {
-        collection: 'api-keys';
+        collection: "api-keys";
       })
     | (PublicUser & {
-        collection: 'public-users';
+        collection: "public-users";
       })
     | (ApiKeysWithFieldReadAccess & {
-        collection: 'api-keys-with-field-read-access';
+        collection: "api-keys-with-field-read-access";
       });
   jobs: {
     tasks: unknown;
@@ -241,7 +255,7 @@ export interface ApiKeysWithFieldReadAccessAuthOperations {
 export interface User {
   id: string;
   adminOnlyField?: string | null;
-  roles: ('admin' | 'editor' | 'moderator' | 'user' | 'viewer')[];
+  roles: ("admin" | "editor" | "moderator" | "user" | "viewer")[];
   namedSaveToJWT?: string | null;
   group?: {
     liftedSaveToJWT?: string | null;
@@ -384,57 +398,57 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null)
     | ({
-        relationTo: 'partial-disable-local-strategies';
+        relationTo: "partial-disable-local-strategies";
         value: string | PartialDisableLocalStrategy;
       } | null)
     | ({
-        relationTo: 'disable-local-strategy-password';
+        relationTo: "disable-local-strategy-password";
         value: string | DisableLocalStrategyPassword;
       } | null)
     | ({
-        relationTo: 'api-keys';
+        relationTo: "api-keys";
         value: string | ApiKey;
       } | null)
     | ({
-        relationTo: 'public-users';
+        relationTo: "public-users";
         value: string | PublicUser;
       } | null)
     | ({
-        relationTo: 'relationsCollection';
+        relationTo: "relationsCollection";
         value: string | RelationsCollection;
       } | null)
     | ({
-        relationTo: 'api-keys-with-field-read-access';
+        relationTo: "api-keys-with-field-read-access";
         value: string | ApiKeysWithFieldReadAccess;
       } | null);
   globalSlug?: string | null;
   user:
     | {
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       }
     | {
-        relationTo: 'partial-disable-local-strategies';
+        relationTo: "partial-disable-local-strategies";
         value: string | PartialDisableLocalStrategy;
       }
     | {
-        relationTo: 'disable-local-strategy-password';
+        relationTo: "disable-local-strategy-password";
         value: string | DisableLocalStrategyPassword;
       }
     | {
-        relationTo: 'api-keys';
+        relationTo: "api-keys";
         value: string | ApiKey;
       }
     | {
-        relationTo: 'public-users';
+        relationTo: "public-users";
         value: string | PublicUser;
       }
     | {
-        relationTo: 'api-keys-with-field-read-access';
+        relationTo: "api-keys-with-field-read-access";
         value: string | ApiKeysWithFieldReadAccess;
       };
   updatedAt: string;
@@ -448,27 +462,27 @@ export interface PayloadPreference {
   id: string;
   user:
     | {
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       }
     | {
-        relationTo: 'partial-disable-local-strategies';
+        relationTo: "partial-disable-local-strategies";
         value: string | PartialDisableLocalStrategy;
       }
     | {
-        relationTo: 'disable-local-strategy-password';
+        relationTo: "disable-local-strategy-password";
         value: string | DisableLocalStrategyPassword;
       }
     | {
-        relationTo: 'api-keys';
+        relationTo: "api-keys";
         value: string | ApiKey;
       }
     | {
-        relationTo: 'public-users';
+        relationTo: "public-users";
         value: string | PublicUser;
       }
     | {
-        relationTo: 'api-keys-with-field-read-access';
+        relationTo: "api-keys-with-field-read-access";
         value: string | ApiKeysWithFieldReadAccess;
       };
   key?: string | null;
@@ -675,8 +689,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

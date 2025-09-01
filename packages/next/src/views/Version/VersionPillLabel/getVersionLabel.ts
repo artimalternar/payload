@@ -1,5 +1,5 @@
-import type { TFunction } from '@payloadcms/translations'
-import type { Pill } from '@payloadcms/ui'
+import type { TFunction } from '@altenar-payloadcms/translations'
+import type { Pill } from '@altenar-payloadcms/ui'
 
 type Args = {
   currentlyPublishedVersion?: {

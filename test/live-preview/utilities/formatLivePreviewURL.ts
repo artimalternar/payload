@@ -1,4 +1,4 @@
-import type { LivePreviewConfig } from 'payload'
+import type { LivePreviewConfig } from '@altenar/payload'
 
 export const formatLivePreviewURL: LivePreviewConfig['url'] = async ({
   data,

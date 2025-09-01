@@ -1,16 +1,20 @@
-import { status as httpStatus } from 'http-status'
-import { match } from 'path-to-regexp'
+import { status as httpStatus } from "http-status";
+import { match } from "path-to-regexp";
 
-import type { Collection } from '../collections/config/types.js'
-import type { Endpoint, PayloadHandler, SanitizedConfig } from '../config/types.js'
-import type { APIError } from '../errors/APIError.js'
-import type { GlobalConfig } from '../globals/config/types.js'
-import type { PayloadRequest } from '../types/index.js'
+import type { Collection } from "../collections/config/types.js";
+import type {
+  Endpoint,
+  PayloadHandler,
+  SanitizedConfig,
+} from "../config/types.js";
+import type { APIError } from "../errors/APIError.js";
+import type { GlobalConfig } from "../globals/config/types.js";
+import type { PayloadRequest } from "../types/index.js";
 
-import { createPayloadRequest } from './createPayloadRequest.js'
-import { headersWithCors } from './headersWithCors.js'
-import { mergeHeaders } from './mergeHeaders.js'
-import { routeError } from './routeError.js'
+import { createPayloadRequest } from "./createPayloadRequest.js";
+import { headersWithCors } from "./headersWithCors.js";
+import { mergeHeaders } from "./mergeHeaders.js";
+import { routeError } from "./routeError.js";
 
 const notFoundResponse = (req: PayloadRequest, pathname?: string) => {
   return Response.json(
@@ -23,9 +27,9 @@ const notFoundResponse = (req: PayloadRequest, pathname?: string) => {
         req,
       }),
       status: httpStatus.NOT_FOUND,
-    },
-  )
-}
+    }
+  );
+};
 
 /**
  * Attaches the Payload REST API to any backend framework that uses Fetch Request/Response
@@ -33,9 +37,9 @@ const notFoundResponse = (req: PayloadRequest, pathname?: string) => {
  *
  * ### Example: Using Hono
  * ```ts
- * import { handleEndpoints } from 'payload';
+ * import { handleEndpoints } from '@altenar/payload';
  * import { serve } from '@hono/node-server';
- * import { loadEnv } from 'payload/node';
+ * import { loadEnv } from '@altenar/payload/node';
  *
  * const port = 3001;
  * loadEnv();
@@ -60,33 +64,33 @@ const notFoundResponse = (req: PayloadRequest, pathname?: string) => {
  * ```
  */
 export const handleEndpoints = async ({
-  basePath = '',
+  basePath = "",
   config: incomingConfig,
   path,
   request,
 }: {
-  basePath?: string
-  config: Promise<SanitizedConfig> | SanitizedConfig
+  basePath?: string;
+  config: Promise<SanitizedConfig> | SanitizedConfig;
   /** Override path from the request */
-  path?: string
-  request: Request
+  path?: string;
+  request: Request;
 }): Promise<Response> => {
-  let handler!: PayloadHandler
-  let req: PayloadRequest
-  let collection!: Collection
+  let handler!: PayloadHandler;
+  let req: PayloadRequest;
+  let collection!: Collection;
 
   // This can be used against GET request search params size limit.
   // Instead you can do POST request with a text body as search params.
   // We use this interally for relationships querying on the frontend
   // packages/ui/src/fields/Relationship/index.tsx
   if (
-    request.method.toLowerCase() === 'post' &&
-    (request.headers.get('X-Payload-HTTP-Method-Override') === 'GET' ||
-      request.headers.get('X-HTTP-Method-Override') === 'GET')
+    request.method.toLowerCase() === "post" &&
+    (request.headers.get("X-Payload-HTTP-Method-Override") === "GET" ||
+      request.headers.get("X-HTTP-Method-Override") === "GET")
   ) {
-    const search = await request.text()
+    const search = await request.text();
 
-    const url = `${request.url}?${new URLSearchParams(search).toString()}`
+    const url = `${request.url}?${new URLSearchParams(search).toString()}`;
     const response = await handleEndpoints({
       basePath,
       config: incomingConfig,
@@ -96,18 +100,22 @@ export const handleEndpoints = async ({
         cache: request.cache,
         credentials: request.credentials,
         headers: request.headers,
-        method: 'GET',
+        method: "GET",
         signal: request.signal,
       }),
-    })
+    });
 
-    return response
+    return response;
   }
 
   try {
-    req = await createPayloadRequest({ canSetHeaders: true, config: incomingConfig, request })
+    req = await createPayloadRequest({
+      canSetHeaders: true,
+      config: incomingConfig,
+      request,
+    });
 
-    if (req.method?.toLowerCase() === 'options') {
+    if (req.method?.toLowerCase() === "options") {
       return Response.json(
         {},
         {
@@ -116,62 +124,67 @@ export const handleEndpoints = async ({
             req,
           }),
           status: 200,
-        },
-      )
+        }
+      );
     }
 
-    const { payload } = req
-    const { config } = payload
+    const { payload } = req;
+    const { config } = payload;
 
-    const pathname = `${basePath}${path ?? new URL(req.url!).pathname}`
+    const pathname = `${basePath}${path ?? new URL(req.url!).pathname}`;
 
     if (!pathname.startsWith(config.routes.api)) {
-      return notFoundResponse(req, pathname)
+      return notFoundResponse(req, pathname);
     }
 
     // /api/posts/route -> /posts/route
-    let adjustedPathname = pathname.replace(config.routes.api, '')
+    let adjustedPathname = pathname.replace(config.routes.api, "");
 
-    let isGlobals = false
+    let isGlobals = false;
 
     // /globals/header/route -> /header/route
-    if (adjustedPathname.startsWith('/globals')) {
-      isGlobals = true
-      adjustedPathname = adjustedPathname.replace('/globals', '')
+    if (adjustedPathname.startsWith("/globals")) {
+      isGlobals = true;
+      adjustedPathname = adjustedPathname.replace("/globals", "");
     }
 
-    const segments = adjustedPathname.split('/')
+    const segments = adjustedPathname.split("/");
     // remove empty string first element
-    segments.shift()
+    segments.shift();
 
-    const firstParam = segments[0]
+    const firstParam = segments[0];
 
-    let globalConfig!: GlobalConfig
+    let globalConfig!: GlobalConfig;
 
     // first param can be a global slug or collection slug, find the relevant config
     if (firstParam) {
       if (isGlobals) {
-        globalConfig = payload.globals.config.find((each) => each.slug === firstParam)!
+        globalConfig = payload.globals.config.find(
+          (each) => each.slug === firstParam
+        )!;
       } else if (payload.collections[firstParam]) {
-        collection = payload.collections[firstParam]
+        collection = payload.collections[firstParam];
       }
     }
 
-    let endpoints: Endpoint[] | false = config.endpoints
+    let endpoints: Endpoint[] | false = config.endpoints;
 
     if (collection) {
-      endpoints = collection.config.endpoints
+      endpoints = collection.config.endpoints;
       // /posts/route -> /route
-      adjustedPathname = adjustedPathname.replace(`/${collection.config.slug}`, '')
+      adjustedPathname = adjustedPathname.replace(
+        `/${collection.config.slug}`,
+        ""
+      );
     } else if (globalConfig) {
       // /header/route -> /route
-      adjustedPathname = adjustedPathname.replace(`/${globalConfig.slug}`, '')
-      endpoints = globalConfig.endpoints!
+      adjustedPathname = adjustedPathname.replace(`/${globalConfig.slug}`, "");
+      endpoints = globalConfig.endpoints!;
     }
 
     // sanitize when endpoint.path is '/'
-    if (adjustedPathname === '') {
-      adjustedPathname = '/'
+    if (adjustedPathname === "") {
+      adjustedPathname = "/";
     }
 
     if (endpoints === false) {
@@ -185,61 +198,64 @@ export const handleEndpoints = async ({
             req,
           }),
           status: httpStatus.NOT_IMPLEMENTED,
-        },
-      )
+        }
+      );
     }
 
     // Find the relevant endpoint configuration
     const endpoint = endpoints?.find((endpoint) => {
       if (endpoint.method !== req.method?.toLowerCase()) {
-        return false
+        return false;
       }
 
-      const pathMatchFn = match(endpoint.path, { decode: decodeURIComponent })
+      const pathMatchFn = match(endpoint.path, { decode: decodeURIComponent });
 
-      const matchResult = pathMatchFn(adjustedPathname)
+      const matchResult = pathMatchFn(adjustedPathname);
 
       if (!matchResult) {
-        return false
+        return false;
       }
 
-      req.routeParams = matchResult.params as Record<string, unknown>
+      req.routeParams = matchResult.params as Record<string, unknown>;
 
       // Inject to routeParams the slug as well so it can be used later
       if (collection) {
-        req.routeParams.collection = collection.config.slug
+        req.routeParams.collection = collection.config.slug;
       } else if (globalConfig) {
-        req.routeParams.global = globalConfig.slug
+        req.routeParams.global = globalConfig.slug;
       }
 
-      return true
-    })
+      return true;
+    });
 
     if (endpoint) {
-      handler = endpoint.handler
+      handler = endpoint.handler;
     }
 
     if (!handler) {
-      return notFoundResponse(req, pathname)
+      return notFoundResponse(req, pathname);
     }
 
-    const response = await handler(req)
+    const response = await handler(req);
 
     return new Response(response.body, {
       headers: headersWithCors({
-        headers: mergeHeaders(req.responseHeaders ?? new Headers(), response.headers),
+        headers: mergeHeaders(
+          req.responseHeaders ?? new Headers(),
+          response.headers
+        ),
         req,
       }),
       status: response.status,
       statusText: response.statusText,
-    })
+    });
   } catch (_err) {
-    const err = _err as APIError
+    const err = _err as APIError;
     return routeError({
       collection,
       config: incomingConfig,
       err,
       req: req!,
-    })
+    });
   }
-}
+};

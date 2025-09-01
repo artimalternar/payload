@@ -8,7 +8,7 @@ The [Payload Form Builder Example](https://github.com/payloadcms/payload/tree/ma
 
 1. Run the following command to create a project from the example:
 
-- `npx create-payload-app --example form-builder`
+- `npx @altenar/create-payload-app --example form-builder`
 
 2. `cp .env.example .env` to copy the example environment variables
 

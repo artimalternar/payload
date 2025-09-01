@@ -1,4 +1,4 @@
-import type { I18nClient } from '@payloadcms/translations'
+import type { I18nClient } from '@altenar-payloadcms/translations'
 import type {
   ClientCollectionConfig,
   ClientConfig,
@@ -7,7 +7,7 @@ import type {
   LabelFunction,
   StaticDescription,
   StaticLabel,
-} from 'payload'
+} from '@altenar/payload'
 
 export type Option = {
   allowEdit: boolean

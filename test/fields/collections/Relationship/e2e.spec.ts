@@ -7,7 +7,7 @@ import { navigateToDoc } from 'helpers/e2e/navigateToDoc.js'
 import { openDocControls } from 'helpers/e2e/openDocControls.js'
 import { openDocDrawer } from 'helpers/e2e/toggleDocDrawer.js'
 import path from 'path'
-import { wait } from 'payload/shared'
+import { wait } from '@altenar/payload/shared'
 import { fileURLToPath } from 'url'
 
 import type { PayloadTestSDK } from '../../../helpers/sdk/index.js'
@@ -177,13 +177,13 @@ describe('relationship', () => {
 
     const locator1 = page
       .locator('#field-relationWithAllowEditToFalse')
-      .getByLabel('Edit dev@payloadcms.com')
+      .getByLabel('Edit payloadcms-dev@altenar.com')
 
     await expect(locator1).toHaveCount(0)
 
     const locator2 = page
       .locator('#field-relationWithAllowCreateToFalse')
-      .getByLabel('Edit dev@payloadcms.com')
+      .getByLabel('Edit payloadcms-dev@altenar.com')
 
     await expect(locator2).toHaveCount(1)
 
@@ -281,10 +281,10 @@ describe('relationship', () => {
 
     await expect(
       page.locator('#field-relationWithDynamicDefault .relationship--single-value__text'),
-    ).toContainText('dev@payloadcms.com')
+    ).toContainText('payloadcms-dev@altenar.com')
     await expect(
       page.locator('#field-relationHasManyWithDynamicDefault .relationship--single-value__text'),
-    ).toContainText('dev@payloadcms.com')
+    ).toContainText('payloadcms-dev@altenar.com')
   })
 
   test('should filter relationship options', async () => {

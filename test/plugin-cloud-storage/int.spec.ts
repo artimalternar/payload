@@ -1,4 +1,4 @@
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
 import * as AWS from '@aws-sdk/client-s3'
 import path from 'path'
@@ -16,7 +16,7 @@ const dirname = path.dirname(filename)
 
 let payload: Payload
 
-describe('@payloadcms/plugin-cloud-storage', () => {
+describe('@altenar-payloadcms/plugin-cloud-storage', () => {
   let TEST_BUCKET: string
 
   beforeAll(async () => {

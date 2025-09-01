@@ -1,4 +1,4 @@
-import type { ClientCollectionConfig } from 'payload'
+import type { ClientCollectionConfig } from '@altenar/payload'
 
 import React from 'react'
 

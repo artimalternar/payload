@@ -1,6 +1,6 @@
-import type { Collection, PaginatedDocs, PayloadRequest, Where } from 'payload'
+import type { Collection, PaginatedDocs, PayloadRequest, Where } from '@altenar/payload'
 
-import { findVersionsOperation, isolateObjectProperty } from 'payload'
+import { findVersionsOperation, isolateObjectProperty } from '@altenar/payload'
 
 import type { Context } from '../types.js'
 

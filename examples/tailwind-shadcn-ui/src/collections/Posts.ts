@@ -1,19 +1,19 @@
-import AlertBox from '@/components/AlertBox'
-import type { CollectionConfig } from 'payload/types'
+import AlertBox from "@/components/AlertBox";
+import type { CollectionConfig } from "@altenar/payload/types";
 
 export const Posts: CollectionConfig = {
-  slug: 'posts',
+  slug: "posts",
   admin: {
-    useAsTitle: 'title',
+    useAsTitle: "title",
   },
   fields: [
     {
-      name: 'title',
-      type: 'text',
+      name: "title",
+      type: "text",
     },
     {
-      name: 'alertBox',
-      type: 'ui',
+      name: "alertBox",
+      type: "ui",
       admin: {
         components: {
           Field: AlertBox,
@@ -21,4 +21,4 @@ export const Posts: CollectionConfig = {
       },
     },
   ],
-}
+};

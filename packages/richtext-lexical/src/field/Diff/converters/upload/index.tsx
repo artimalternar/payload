@@ -1,12 +1,12 @@
-import type { FileData, PayloadRequest, TypeWithID } from 'payload'
+import type { FileData, PayloadRequest, TypeWithID } from '@altenar/payload'
 
-import { type I18nClient } from '@payloadcms/translations'
-import { File } from '@payloadcms/ui/rsc'
+import { type I18nClient } from '@altenar-payloadcms/translations'
+import { File } from '@altenar-payloadcms/ui/rsc'
 import { createHash } from 'crypto'
 
 import './index.scss'
 
-import { formatFilesize } from 'payload/shared'
+import { formatFilesize } from '@altenar/payload/shared'
 import React from 'react'
 
 import type { HTMLConvertersAsync } from '../../../../features/converters/lexicalToHtml/async/types.js'

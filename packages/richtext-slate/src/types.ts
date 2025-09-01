@@ -4,7 +4,7 @@ import type {
   PayloadComponent,
   RichTextFieldClientProps,
   SanitizedConfig,
-} from 'payload'
+} from '@altenar/payload'
 import type { Editor } from 'slate'
 
 export type TextNode = { [x: string]: unknown; text: string }

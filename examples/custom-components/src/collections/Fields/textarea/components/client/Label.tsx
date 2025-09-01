@@ -1,7 +1,7 @@
 'use client'
-import type { TextareaFieldLabelClientComponent } from 'payload'
+import type { TextareaFieldLabelClientComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomTextareaFieldLabelClient: TextareaFieldLabelClientComponent = ({

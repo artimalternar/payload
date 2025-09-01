@@ -1,4 +1,4 @@
-import type { NavPreferences, PayloadRequest } from 'payload'
+import type { NavPreferences, PayloadRequest } from '@altenar/payload'
 
 import { cache } from 'react'
 

@@ -1,8 +1,8 @@
 /* eslint-disable perfectionist/sort-objects */
-import type { PayloadRequest, Sort, TypedUser, Where } from 'payload'
+import type { PayloadRequest, Sort, TypedUser, Where } from '@altenar/payload'
 
 import { stringify } from 'csv-stringify/sync'
-import { APIError } from 'payload'
+import { APIError } from '@altenar/payload'
 import { Readable } from 'stream'
 
 import { buildDisabledFieldRegex } from '../utilities/buildDisabledFieldRegex.js'

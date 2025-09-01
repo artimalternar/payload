@@ -11,7 +11,7 @@ Collection Access Control is [Access Control](../access-control/overview) used t
 To add Access Control to a Collection, use the `access` property in your [Collection Config](../configuration/collections):
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const CollectionWithAccessControl: CollectionConfig = {
   // ...
@@ -29,7 +29,7 @@ Access Control is specific to the operation of the request.
 To add Access Control to a Collection, use the `access` property in your [Collection Config](../configuration/collections):
 
 ```ts
-import type { CollectionConfig } from 'payload';
+import type { CollectionConfig } from '@altenar/payload';
 
 export const CollectionWithAccessControl: CollectionConfig = {
   // ...
@@ -80,7 +80,7 @@ Returns a boolean which allows/denies access to the `create` request.
 To add create Access Control to a Collection, use the `create` property in the [Collection Config](../configuration/collections):
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const CollectionWithCreateAccess: CollectionConfig = {
   // ...
@@ -108,7 +108,7 @@ Returns a boolean which allows/denies access to the `read` request.
 To add read Access Control to a Collection, use the `read` property in the [Collection Config](../configuration/collections):
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const CollectionWithReadAccess: CollectionConfig = {
   // ...
@@ -131,7 +131,7 @@ export const CollectionWithReadAccess: CollectionConfig = {
 As your application becomes more complex, you may want to define your function in a separate file and import them into your Collection Config:
 
 ```ts
-import type { Access } from 'payload'
+import type { Access } from '@altenar/payload'
 
 export const canReadPage: Access = ({ req: { user } }) => {
   // Allow authenticated users
@@ -163,7 +163,7 @@ Returns a boolean which allows/denies access to the `update` request.
 To add update Access Control to a Collection, use the `update` property in the [Collection Config](../configuration/collections):
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const CollectionWithUpdateAccess: CollectionConfig = {
   // ...
@@ -186,7 +186,7 @@ export const CollectionWithUpdateAccess: CollectionConfig = {
 As your application becomes more complex, you may want to define your function in a separate file and import them into your Collection Config:
 
 ```ts
-import type { Access } from 'payload'
+import type { Access } from '@altenar/payload'
 
 export const canUpdateUser: Access = ({ req: { user }, id }) => {
   // Allow users with a role of 'admin'
@@ -214,7 +214,7 @@ Similarly to the Update function, returns a boolean or a [query constraint](/doc
 To add delete Access Control to a Collection, use the `delete` property in the [Collection Config](../configuration/collections):
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const CollectionWithDeleteAccess: CollectionConfig = {
   // ...
@@ -231,7 +231,7 @@ export const CollectionWithDeleteAccess: CollectionConfig = {
 As your application becomes more complex, you may want to define your function in a separate file and import them into your Collection Config:
 
 ```ts
-import type { Access } from 'payload'
+import type { Access } from '@altenar/payload'
 
 export const canDeleteCustomer: Access = async ({ req, id }) => {
   if (!id) {
@@ -267,7 +267,7 @@ If the Collection is used to access the [Admin Panel](../admin/overview#the-admi
 To add Admin Access Control to a Collection, use the `admin` property in the [Collection Config](../configuration/collections):
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const CollectionWithAdminAccess: CollectionConfig = {
   // ...
@@ -294,7 +294,7 @@ Determines which users can [unlock](/docs/authentication/operations#unlock) othe
 To add Unlock Access Control to a Collection, use the `unlock` property in the [Collection Config](../configuration/collections):
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const CollectionWithUnlockAccess: CollectionConfig = {
   // ...
@@ -321,7 +321,7 @@ If the Collection has [Versions](../versions/overview) enabled, the `readVersion
 To add Read Versions Access Control to a Collection, use the `readVersions` property in the [Collection Config](../configuration/collections):
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const CollectionWithVersionsAccess: CollectionConfig = {
   // ...

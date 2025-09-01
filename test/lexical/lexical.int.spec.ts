@@ -4,12 +4,12 @@ import type {
   SerializedLinkNode,
   SerializedRelationshipNode,
   SerializedUploadNode,
-} from '@payloadcms/richtext-lexical'
+} from '@altenar-payloadcms/richtext-lexical'
 import type {
   SerializedEditorState,
   SerializedParagraphNode,
-} from '@payloadcms/richtext-lexical/lexical'
-import type { PaginatedDocs, Payload } from 'payload'
+} from '@altenar-payloadcms/richtext-lexical/lexical'
+import type { PaginatedDocs, Payload } from '@altenar/payload'
 
 import path from 'path'
 import { fileURLToPath } from 'url'

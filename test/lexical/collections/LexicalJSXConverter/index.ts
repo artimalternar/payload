@@ -1,6 +1,6 @@
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
-import { DebugJsxConverterFeature, lexicalEditor } from '@payloadcms/richtext-lexical'
+import { DebugJsxConverterFeature, lexicalEditor } from '@altenar-payloadcms/richtext-lexical'
 
 import { lexicalJSXConverterSlug } from '../../slugs.js'
 

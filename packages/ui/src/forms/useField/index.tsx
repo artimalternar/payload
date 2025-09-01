@@ -1,5 +1,5 @@
 'use client'
-import type { PayloadRequest } from 'payload'
+import type { PayloadRequest } from '@altenar/payload'
 
 import { useCallback, useMemo, useRef } from 'react'
 

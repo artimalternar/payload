@@ -1,11 +1,11 @@
 'use client'
 
-import type { CollectionSlug, Document } from 'payload'
-import type { FolderBreadcrumb, FolderOrDocument } from 'payload/shared'
+import type { CollectionSlug, Document } from '@altenar/payload'
+import type { FolderBreadcrumb, FolderOrDocument } from '@altenar/payload/shared'
 
 import { useModal } from '@faceless-ui/modal'
-import { getTranslation } from '@payloadcms/translations'
-import { extractID } from 'payload/shared'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { extractID } from '@altenar/payload/shared'
 import React from 'react'
 
 import { useAuth } from '../../../../providers/Auth/index.js'

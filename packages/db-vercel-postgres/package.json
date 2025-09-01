@@ -1,19 +1,19 @@
 {
-  "name": "@payloadcms/db-vercel-postgres",
-  "version": "3.53.0",
+  "name": "@altenar-payloadcms/db-vercel-postgres",
+  "version": "3.54.15",
   "description": "Vercel Postgres adapter for Payload",
   "homepage": "https://payloadcms.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/payloadcms/payload.git",
+    "url": "https://github.com/artimalternar/payload",
     "directory": "packages/db-vercel-postgres"
   },
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "maintainers": [
     {
       "name": "Payload",
-      "email": "info@payloadcms.com",
+      "email": "payloadcms@altenar.com",
       "url": "https://payloadcms.com"
     }
   ],
@@ -75,7 +75,7 @@
     "renamePredefinedMigrations": "node --no-deprecation --import @swc-node/register/esm-register ./scripts/renamePredefinedMigrations.ts"
   },
   "dependencies": {
-    "@payloadcms/drizzle": "workspace:*",
+    "@altenar-payloadcms/drizzle": "workspace:*",
     "@vercel/postgres": "^0.9.0",
     "console-table-printer": "2.12.1",
     "drizzle-kit": "0.31.4",
@@ -86,15 +86,15 @@
     "uuid": "10.0.0"
   },
   "devDependencies": {
+    "@altenar-payloadcms/eslint-config": "workspace:*",
+    "@altenar/payload": "workspace:*",
     "@hyrious/esbuild-plugin-commonjs": "0.2.6",
-    "@payloadcms/eslint-config": "workspace:*",
     "@types/pg": "8.10.2",
     "@types/to-snake-case": "1.0.0",
-    "esbuild": "0.25.5",
-    "payload": "workspace:*"
+    "esbuild": "0.25.5"
   },
   "peerDependencies": {
-    "payload": "workspace:*"
+    "@altenar/payload": "workspace:*"
   },
   "publishConfig": {
     "exports": {

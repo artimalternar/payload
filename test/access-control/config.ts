@@ -2,7 +2,7 @@ import { fileURLToPath } from 'node:url'
 import path from 'path'
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
-import type { FieldAccess } from 'payload'
+import type { FieldAccess } from '@altenar/payload'
 
 import type { Config, User } from './payload-types.js'
 
@@ -711,7 +711,7 @@ export default buildConfigWithDefaults(
       await payload.updateGlobal({
         slug: userRestrictedGlobalSlug,
         data: {
-          name: 'dev@payloadcms.com',
+          name: 'payloadcms-dev@altenar.com',
         },
       })
 

@@ -1,7 +1,7 @@
-import type { AdminViewServerProps } from 'payload'
+import type { AdminViewServerProps } from '@altenar/payload'
 
-import { Button, Gutter } from '@payloadcms/ui'
-import { formatAdminURL } from 'payload/shared'
+import { Button, Gutter } from '@altenar-payloadcms/ui'
+import { formatAdminURL } from '@altenar/payload/shared'
 import React from 'react'
 
 import { FormHeader } from '../../elements/FormHeader/index.js'

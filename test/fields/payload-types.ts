@@ -13,54 +13,54 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji'
-  | 'America/Monterrey';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji"
+  | "America/Monterrey";
 
 export interface Config {
   auth: {
@@ -73,89 +73,107 @@ export interface Config {
   };
   collections: {
     users: User;
-    'select-versions-fields': SelectVersionsField;
-    'array-fields': ArrayField;
-    'block-fields': BlockField;
-    'checkbox-fields': CheckboxField;
-    'code-fields': CodeField;
-    'collapsible-fields': CollapsibleField;
-    'conditional-logic': ConditionalLogic;
-    'custom-id': CustomId;
-    'custom-tab-id': CustomTabId;
-    'custom-row-id': CustomRowId;
-    'date-fields': DateField;
-    'email-fields': EmailField;
-    'radio-fields': RadioField;
-    'group-fields': GroupField;
-    'row-fields': RowField;
-    'indexed-fields': IndexedField;
-    'json-fields': JsonField;
-    'number-fields': NumberField;
-    'point-fields': PointField;
-    'relationship-fields': RelationshipField;
-    'select-fields': SelectField;
-    'tabs-fields-2': TabsFields2;
-    'tabs-fields': TabsField;
-    'text-fields': TextField;
+    "select-versions-fields": SelectVersionsField;
+    "array-fields": ArrayField;
+    "block-fields": BlockField;
+    "checkbox-fields": CheckboxField;
+    "code-fields": CodeField;
+    "collapsible-fields": CollapsibleField;
+    "conditional-logic": ConditionalLogic;
+    "custom-id": CustomId;
+    "custom-tab-id": CustomTabId;
+    "custom-row-id": CustomRowId;
+    "date-fields": DateField;
+    "email-fields": EmailField;
+    "radio-fields": RadioField;
+    "group-fields": GroupField;
+    "row-fields": RowField;
+    "indexed-fields": IndexedField;
+    "json-fields": JsonField;
+    "number-fields": NumberField;
+    "point-fields": PointField;
+    "relationship-fields": RelationshipField;
+    "select-fields": SelectField;
+    "tabs-fields-2": TabsFields2;
+    "tabs-fields": TabsField;
+    "text-fields": TextField;
     uploads: Upload;
     uploads2: Uploads2;
     uploads3: Uploads3;
-    'uploads-multi': UploadsMulti;
-    'uploads-poly': UploadsPoly;
-    'uploads-multi-poly': UploadsMultiPoly;
-    'uploads-restricted': UploadsRestricted;
-    'ui-fields': UiField;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "uploads-multi": UploadsMulti;
+    "uploads-poly": UploadsPoly;
+    "uploads-multi-poly": UploadsMultiPoly;
+    "uploads-restricted": UploadsRestricted;
+    "ui-fields": UiField;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
     users: UsersSelect<false> | UsersSelect<true>;
-    'select-versions-fields': SelectVersionsFieldsSelect<false> | SelectVersionsFieldsSelect<true>;
-    'array-fields': ArrayFieldsSelect<false> | ArrayFieldsSelect<true>;
-    'block-fields': BlockFieldsSelect<false> | BlockFieldsSelect<true>;
-    'checkbox-fields': CheckboxFieldsSelect<false> | CheckboxFieldsSelect<true>;
-    'code-fields': CodeFieldsSelect<false> | CodeFieldsSelect<true>;
-    'collapsible-fields': CollapsibleFieldsSelect<false> | CollapsibleFieldsSelect<true>;
-    'conditional-logic': ConditionalLogicSelect<false> | ConditionalLogicSelect<true>;
-    'custom-id': CustomIdSelect<false> | CustomIdSelect<true>;
-    'custom-tab-id': CustomTabIdSelect<false> | CustomTabIdSelect<true>;
-    'custom-row-id': CustomRowIdSelect<false> | CustomRowIdSelect<true>;
-    'date-fields': DateFieldsSelect<false> | DateFieldsSelect<true>;
-    'email-fields': EmailFieldsSelect<false> | EmailFieldsSelect<true>;
-    'radio-fields': RadioFieldsSelect<false> | RadioFieldsSelect<true>;
-    'group-fields': GroupFieldsSelect<false> | GroupFieldsSelect<true>;
-    'row-fields': RowFieldsSelect<false> | RowFieldsSelect<true>;
-    'indexed-fields': IndexedFieldsSelect<false> | IndexedFieldsSelect<true>;
-    'json-fields': JsonFieldsSelect<false> | JsonFieldsSelect<true>;
-    'number-fields': NumberFieldsSelect<false> | NumberFieldsSelect<true>;
-    'point-fields': PointFieldsSelect<false> | PointFieldsSelect<true>;
-    'relationship-fields': RelationshipFieldsSelect<false> | RelationshipFieldsSelect<true>;
-    'select-fields': SelectFieldsSelect<false> | SelectFieldsSelect<true>;
-    'tabs-fields-2': TabsFields2Select<false> | TabsFields2Select<true>;
-    'tabs-fields': TabsFieldsSelect<false> | TabsFieldsSelect<true>;
-    'text-fields': TextFieldsSelect<false> | TextFieldsSelect<true>;
+    "select-versions-fields":
+      | SelectVersionsFieldsSelect<false>
+      | SelectVersionsFieldsSelect<true>;
+    "array-fields": ArrayFieldsSelect<false> | ArrayFieldsSelect<true>;
+    "block-fields": BlockFieldsSelect<false> | BlockFieldsSelect<true>;
+    "checkbox-fields": CheckboxFieldsSelect<false> | CheckboxFieldsSelect<true>;
+    "code-fields": CodeFieldsSelect<false> | CodeFieldsSelect<true>;
+    "collapsible-fields":
+      | CollapsibleFieldsSelect<false>
+      | CollapsibleFieldsSelect<true>;
+    "conditional-logic":
+      | ConditionalLogicSelect<false>
+      | ConditionalLogicSelect<true>;
+    "custom-id": CustomIdSelect<false> | CustomIdSelect<true>;
+    "custom-tab-id": CustomTabIdSelect<false> | CustomTabIdSelect<true>;
+    "custom-row-id": CustomRowIdSelect<false> | CustomRowIdSelect<true>;
+    "date-fields": DateFieldsSelect<false> | DateFieldsSelect<true>;
+    "email-fields": EmailFieldsSelect<false> | EmailFieldsSelect<true>;
+    "radio-fields": RadioFieldsSelect<false> | RadioFieldsSelect<true>;
+    "group-fields": GroupFieldsSelect<false> | GroupFieldsSelect<true>;
+    "row-fields": RowFieldsSelect<false> | RowFieldsSelect<true>;
+    "indexed-fields": IndexedFieldsSelect<false> | IndexedFieldsSelect<true>;
+    "json-fields": JsonFieldsSelect<false> | JsonFieldsSelect<true>;
+    "number-fields": NumberFieldsSelect<false> | NumberFieldsSelect<true>;
+    "point-fields": PointFieldsSelect<false> | PointFieldsSelect<true>;
+    "relationship-fields":
+      | RelationshipFieldsSelect<false>
+      | RelationshipFieldsSelect<true>;
+    "select-fields": SelectFieldsSelect<false> | SelectFieldsSelect<true>;
+    "tabs-fields-2": TabsFields2Select<false> | TabsFields2Select<true>;
+    "tabs-fields": TabsFieldsSelect<false> | TabsFieldsSelect<true>;
+    "text-fields": TextFieldsSelect<false> | TextFieldsSelect<true>;
     uploads: UploadsSelect<false> | UploadsSelect<true>;
     uploads2: Uploads2Select<false> | Uploads2Select<true>;
     uploads3: Uploads3Select<false> | Uploads3Select<true>;
-    'uploads-multi': UploadsMultiSelect<false> | UploadsMultiSelect<true>;
-    'uploads-poly': UploadsPolySelect<false> | UploadsPolySelect<true>;
-    'uploads-multi-poly': UploadsMultiPolySelect<false> | UploadsMultiPolySelect<true>;
-    'uploads-restricted': UploadsRestrictedSelect<false> | UploadsRestrictedSelect<true>;
-    'ui-fields': UiFieldsSelect<false> | UiFieldsSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "uploads-multi": UploadsMultiSelect<false> | UploadsMultiSelect<true>;
+    "uploads-poly": UploadsPolySelect<false> | UploadsPolySelect<true>;
+    "uploads-multi-poly":
+      | UploadsMultiPolySelect<false>
+      | UploadsMultiPolySelect<true>;
+    "uploads-restricted":
+      | UploadsRestrictedSelect<false>
+      | UploadsRestrictedSelect<true>;
+    "ui-fields": UiFieldsSelect<false> | UiFieldsSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
   };
   globals: {};
   globalsSelect: {};
-  locale: 'en' | 'es';
+  locale: "en" | "es";
   user: User & {
-    collection: 'users';
+    collection: "users";
   };
   jobs: {
     tasks: unknown;
@@ -188,7 +206,7 @@ export interface ConfigBlockTest {
   deduplicatedText?: string | null;
   id?: string | null;
   blockName?: string | null;
-  blockType: 'ConfigBlockTest';
+  blockType: "ConfigBlockTest";
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -198,7 +216,7 @@ export interface LocalizedTextReference {
   text?: string | null;
   id?: string | null;
   blockName?: string | null;
-  blockType: 'localizedTextReference';
+  blockType: "localizedTextReference";
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -208,7 +226,7 @@ export interface LocalizedTextReference2 {
   text?: string | null;
   id?: string | null;
   blockName?: string | null;
-  blockType: 'localizedTextReference2';
+  blockType: "localizedTextReference2";
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -241,24 +259,24 @@ export interface User {
  */
 export interface SelectVersionsField {
   id: string;
-  hasMany?: ('a' | 'b' | 'c' | 'd')[] | null;
+  hasMany?: ("a" | "b" | "c" | "d")[] | null;
   array?:
     | {
-        hasManyArr?: ('a' | 'b' | 'c')[] | null;
+        hasManyArr?: ("a" | "b" | "c")[] | null;
         id?: string | null;
       }[]
     | null;
   blocks?:
     | {
-        hasManyBlocks?: ('a' | 'b' | 'c')[] | null;
+        hasManyBlocks?: ("a" | "b" | "c")[] | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'block';
+        blockType: "block";
       }[]
     | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -370,8 +388,20 @@ export interface ArrayField {
  */
 export interface BlockField {
   id: string;
-  blocks: (ContentBlock | NoBlockname | NumberBlock | SubBlocksBlock | TabsBlock)[];
-  duplicate: (ContentBlock | NoBlockname | NumberBlock | SubBlocksBlock | TabsBlock)[];
+  blocks: (
+    | ContentBlock
+    | NoBlockname
+    | NumberBlock
+    | SubBlocksBlock
+    | TabsBlock
+  )[];
+  duplicate: (
+    | ContentBlock
+    | NoBlockname
+    | NumberBlock
+    | SubBlocksBlock
+    | TabsBlock
+  )[];
   collapsedByDefaultBlocks: (
     | LocalizedContentBlock
     | LocalizedNoBlockname
@@ -398,7 +428,7 @@ export interface BlockField {
         text?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'textInI18nBlock';
+        blockType: "textInI18nBlock";
       }[]
     | null;
   blocksWithLocalizedArray?:
@@ -411,7 +441,7 @@ export interface BlockField {
           | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'localizedArray';
+        blockType: "localizedArray";
       }[]
     | null;
   blocksWithSimilarConfigs?:
@@ -425,7 +455,7 @@ export interface BlockField {
               | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'block-a';
+            blockType: "block-a";
           }
         | {
             items?:
@@ -436,7 +466,7 @@ export interface BlockField {
               | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'block-b';
+            blockType: "block-b";
           }
         | {
             group?: {
@@ -444,7 +474,7 @@ export interface BlockField {
             };
             id?: string | null;
             blockName?: string | null;
-            blockType: 'group-block';
+            blockType: "group-block";
           }
       )[]
     | null;
@@ -459,7 +489,7 @@ export interface BlockField {
             };
             id?: string | null;
             blockName?: string | null;
-            blockType: 'group-block';
+            blockType: "group-block";
           }
         | {
             items?:
@@ -470,7 +500,7 @@ export interface BlockField {
               | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'block-b';
+            blockType: "block-b";
           }
       )[]
     | null;
@@ -479,7 +509,7 @@ export interface BlockField {
         blockTitle?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'blockWithMinRows';
+        blockType: "blockWithMinRows";
       }[]
     | null;
   customBlocks?:
@@ -488,13 +518,13 @@ export interface BlockField {
             block1Title?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'block-1';
+            blockType: "block-1";
           }
         | {
             block2Title?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'block-2';
+            blockType: "block-2";
           }
       )[]
     | null;
@@ -503,7 +533,7 @@ export interface BlockField {
         relationship?: (string | null) | TextField;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'relationships';
+        blockType: "relationships";
       }[]
     | null;
   blockWithLabels?:
@@ -511,7 +541,7 @@ export interface BlockField {
         text?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'text';
+        blockType: "text";
       }[]
     | null;
   deduplicatedBlocks?: ConfigBlockTest[] | null;
@@ -527,25 +557,25 @@ export interface BlockField {
             text?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'blockWithGroupOne';
+            blockType: "blockWithGroupOne";
           }
         | {
             text?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'blockWithGroupTwo';
+            blockType: "blockWithGroupTwo";
           }
         | {
             text?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'blockWithLocalizedGroup';
+            blockType: "blockWithLocalizedGroup";
           }
         | {
             text?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'blockWithoutGroup';
+            blockType: "blockWithoutGroup";
           }
       )[]
     | null;
@@ -554,7 +584,7 @@ export interface BlockField {
         title?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'readOnlyBlock';
+        blockType: "readOnlyBlock";
       }[]
     | null;
   updatedAt: string;
@@ -573,7 +603,7 @@ export interface ContentBlock {
     | null;
   id?: string | null;
   blockName?: string | null;
-  blockType: 'content';
+  blockType: "content";
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -583,7 +613,7 @@ export interface NoBlockname {
   text?: string | null;
   id?: string | null;
   blockName?: string | null;
-  blockType: 'noBlockname';
+  blockType: "noBlockname";
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -593,7 +623,7 @@ export interface NumberBlock {
   number: number;
   id?: string | null;
   blockName?: string | null;
-  blockType: 'number';
+  blockType: "number";
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -606,14 +636,14 @@ export interface SubBlocksBlock {
             text: string;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'textRequired';
+            blockType: "textRequired";
           }
         | NumberBlock
       )[]
     | null;
   id?: string | null;
   blockName?: string | null;
-  blockType: 'subBlocks';
+  blockType: "subBlocks";
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -624,7 +654,7 @@ export interface TabsBlock {
   textInRow?: string | null;
   id?: string | null;
   blockName?: string | null;
-  blockType: 'tabs';
+  blockType: "tabs";
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -639,7 +669,7 @@ export interface LocalizedContentBlock {
     | null;
   id?: string | null;
   blockName?: string | null;
-  blockType: 'localizedContent';
+  blockType: "localizedContent";
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -649,7 +679,7 @@ export interface LocalizedNoBlockname {
   text?: string | null;
   id?: string | null;
   blockName?: string | null;
-  blockType: 'localizedNoBlockname';
+  blockType: "localizedNoBlockname";
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -659,7 +689,7 @@ export interface LocalizedNumberBlock {
   number: number;
   id?: string | null;
   blockName?: string | null;
-  blockType: 'localizedNumber';
+  blockType: "localizedNumber";
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -672,14 +702,14 @@ export interface LocalizedSubBlocksBlock {
             text: string;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'textRequired';
+            blockType: "textRequired";
           }
         | NumberBlock
       )[]
     | null;
   id?: string | null;
   blockName?: string | null;
-  blockType: 'localizedSubBlocks';
+  blockType: "localizedSubBlocks";
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -690,7 +720,7 @@ export interface LocalizedTabsBlock {
   textInRow?: string | null;
   id?: string | null;
   blockName?: string | null;
-  blockType: 'localizedTabs';
+  blockType: "localizedTabs";
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -738,7 +768,7 @@ export interface TextField {
         texts?: string[] | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'blockWithText';
+        blockType: "blockWithText";
       }[]
     | null;
   updatedAt: string;
@@ -825,8 +855,8 @@ export interface ConditionalLogic {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -844,7 +874,7 @@ export interface ConditionalLogic {
    * Ensures we can rely on nested fields within `siblingsData`.
    */
   reliesOnParentGroup?: string | null;
-  groupSelection?: ('group1' | 'group2') | null;
+  groupSelection?: ("group1" | "group2") | null;
   group1?: {
     group1Field?: string | null;
   };
@@ -865,7 +895,7 @@ export interface ConditionalLogic {
         textWithCondition?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'blockWithConditionalField';
+        blockType: "blockWithConditionalField";
       }[]
     | null;
   arrayOne?:
@@ -873,7 +903,7 @@ export interface ConditionalLogic {
         title?: string | null;
         arrayTwo?:
           | {
-              selectOptions?: ('optionOne' | 'optionTwo') | null;
+              selectOptions?: ("optionOne" | "optionTwo") | null;
               arrayThree?:
                 | {
                     numberField?: number | null;
@@ -942,7 +972,7 @@ export interface DateField {
         dayAndTime_tz?: SupportedTimezones;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'dateBlock';
+        blockType: "dateBlock";
       }[]
     | null;
   timezoneArray?:
@@ -992,8 +1022,8 @@ export interface EmailField {
  */
 export interface RadioField {
   id: string;
-  radio?: ('one' | 'two' | 'three') | null;
-  radioWithJsxLabelOption?: ('one' | 'two' | 'three') | null;
+  radio?: ("one" | "two" | "three") | null;
+  radioWithJsxLabelOption?: ("one" | "two" | "three") | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -1081,7 +1111,7 @@ export interface GroupField {
       | null;
   };
   localizedGroupSelect?: {
-    select?: ('one' | 'two')[] | null;
+    select?: ("one" | "two")[] | null;
   };
   localizedGroupRel?: {
     email?: (string | null) | EmailField;
@@ -1091,14 +1121,14 @@ export interface GroupField {
   };
   localizedGroupPolyRel?: {
     email?: {
-      relationTo: 'email-fields';
+      relationTo: "email-fields";
       value: string | EmailField;
     } | null;
   };
   localizedGroupPolyHasManyRel?: {
     email?:
       | {
-          relationTo: 'email-fields';
+          relationTo: "email-fields";
           value: string | EmailField;
         }[]
       | null;
@@ -1134,7 +1164,7 @@ export interface RowField {
         leftText?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'leftTextBlock';
+        blockType: "leftTextBlock";
       }[]
     | null;
   rightColumn?:
@@ -1142,7 +1172,7 @@ export interface RowField {
         rightText?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'rightTextBlock';
+        blockType: "rightTextBlock";
       }[]
     | null;
   updatedAt: string;
@@ -1160,22 +1190,22 @@ export interface IndexedField {
   uniqueHasManyRelationship?: (string | TextField)[] | null;
   uniqueHasManyRelationship_2?: (string | TextField)[] | null;
   uniquePolymorphicRelationship?: {
-    relationTo: 'text-fields';
+    relationTo: "text-fields";
     value: string | TextField;
   } | null;
   uniquePolymorphicRelationship_2?: {
-    relationTo: 'text-fields';
+    relationTo: "text-fields";
     value: string | TextField;
   } | null;
   uniqueHasManyPolymorphicRelationship?:
     | {
-        relationTo: 'text-fields';
+        relationTo: "text-fields";
         value: string | TextField;
       }[]
     | null;
   uniqueHasManyPolymorphicRelationship_2?:
     | {
-        relationTo: 'text-fields';
+        relationTo: "text-fields";
         value: string | TextField;
       }[]
     | null;
@@ -1221,7 +1251,7 @@ export interface JsonField {
       };
       text?: string;
     }[];
-    foo?: 'bar' | 'foobar';
+    foo?: "bar" | "foobar";
     number?: 10 | 5;
     [k: string]: unknown;
   };
@@ -1277,7 +1307,7 @@ export interface NumberField {
         numbers?: number[] | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'blockWithNumber';
+        blockType: "blockWithNumber";
       }[]
     | null;
   updatedAt: string;
@@ -1323,21 +1353,21 @@ export interface RelationshipField {
   text?: string | null;
   relationship:
     | {
-        relationTo: 'text-fields';
+        relationTo: "text-fields";
         value: string | TextField;
       }
     | {
-        relationTo: 'array-fields';
+        relationTo: "array-fields";
         value: string | ArrayField;
       };
   relationHasManyPolymorphic?:
     | (
         | {
-            relationTo: 'text-fields';
+            relationTo: "text-fields";
             value: string | TextField;
           }
         | {
-            relationTo: 'array-fields';
+            relationTo: "array-fields";
             value: string | ArrayField;
           }
       )[]
@@ -1348,7 +1378,7 @@ export interface RelationshipField {
   relationWithAllowEditToFalse?: (string | null) | User;
   relationWithDynamicDefault?: (string | null) | User;
   relationHasManyWithDynamicDefault?: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   } | null;
   relationshipWithMin?: (string | TextField)[] | null;
@@ -1362,7 +1392,7 @@ export interface RelationshipField {
     | null;
   relationshipWithMinRows?:
     | {
-        relationTo: 'text-fields';
+        relationTo: "text-fields";
         value: string | TextField;
       }[]
     | null;
@@ -1372,29 +1402,29 @@ export interface RelationshipField {
   relationshipDrawerReadOnly?: (string | null) | TextField;
   polymorphicRelationshipDrawer?:
     | ({
-        relationTo: 'text-fields';
+        relationTo: "text-fields";
         value: string | TextField;
       } | null)
     | ({
-        relationTo: 'array-fields';
+        relationTo: "array-fields";
         value: string | ArrayField;
       } | null);
   relationshipDrawerHasMany?: (string | TextField)[] | null;
   relationshipDrawerHasManyPolymorphic?:
     | (
         | {
-            relationTo: 'text-fields';
+            relationTo: "text-fields";
             value: string | TextField;
           }
         | {
-            relationTo: 'array-fields';
+            relationTo: "array-fields";
             value: string | ArrayField;
           }
       )[]
     | null;
   relationshipDrawerWithAllowCreateFalse?: (string | null) | TextField;
   relationshipDrawerWithFilterOptions?: {
-    relationTo: 'text-fields';
+    relationTo: "text-fields";
     value: string | TextField;
   } | null;
   updatedAt: string;
@@ -1406,27 +1436,31 @@ export interface RelationshipField {
  */
 export interface SelectField {
   id: string;
-  select?: ('one' | 'two' | 'three') | null;
-  selectReadOnly?: ('one' | 'two' | 'three') | null;
-  selectHasMany?: ('one' | 'two' | 'three' | 'four' | 'five' | 'six')[] | null;
+  select?: ("one" | "two" | "three") | null;
+  selectReadOnly?: ("one" | "two" | "three") | null;
+  selectHasMany?: ("one" | "two" | "three" | "four" | "five" | "six")[] | null;
   array?:
     | {
-        selectHasMany?: ('one' | 'two' | 'three' | 'four' | 'five' | 'six')[] | null;
+        selectHasMany?:
+          | ("one" | "two" | "three" | "four" | "five" | "six")[]
+          | null;
         group?: {
-          selectHasMany?: ('one' | 'two' | 'three' | 'four' | 'five' | 'six')[] | null;
+          selectHasMany?:
+            | ("one" | "two" | "three" | "four" | "five" | "six")[]
+            | null;
         };
         id?: string | null;
       }[]
     | null;
-  selectHasManyLocalized?: ('one' | 'two')[] | null;
-  selectI18n?: ('one' | 'two' | 'three') | null;
-  simple?: ('One' | 'Two' | 'Three') | null;
+  selectHasManyLocalized?: ("one" | "two")[] | null;
+  selectI18n?: ("one" | "two" | "three") | null;
+  simple?: ("One" | "Two" | "Three") | null;
   settings?: {
-    category?: ('a' | 'b')[] | null;
+    category?: ("a" | "b")[] | null;
   };
-  selectWithJsxLabelOption?: ('one' | 'two' | 'three') | null;
+  selectWithJsxLabelOption?: ("one" | "two" | "three") | null;
   disallowOption1?: boolean | null;
-  selectWithFilteredOptions?: ('one' | 'two' | 'three') | null;
+  selectWithFilteredOptions?: ("one" | "two" | "three") | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -1479,7 +1513,13 @@ export interface TabsField {
     text: string;
     id?: string | null;
   }[];
-  blocks: (ContentBlock | NoBlockname | NumberBlock | SubBlocksBlock | TabsBlock)[];
+  blocks: (
+    | ContentBlock
+    | NoBlockname
+    | NumberBlock
+    | SubBlocksBlock
+    | TabsBlock
+  )[];
   group: {
     number: number;
   };
@@ -1629,11 +1669,11 @@ export interface UploadsPoly {
   text?: string | null;
   media?:
     | ({
-        relationTo: 'uploads';
+        relationTo: "uploads";
         value: string | Upload;
       } | null)
     | ({
-        relationTo: 'uploads2';
+        relationTo: "uploads2";
         value: string | Uploads2;
       } | null);
   updatedAt: string;
@@ -1649,11 +1689,11 @@ export interface UploadsMultiPoly {
   media?:
     | (
         | {
-            relationTo: 'uploads';
+            relationTo: "uploads";
             value: string | Upload;
           }
         | {
-            relationTo: 'uploads2';
+            relationTo: "uploads2";
             value: string | Uploads2;
           }
       )[]
@@ -1692,140 +1732,140 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null)
     | ({
-        relationTo: 'select-versions-fields';
+        relationTo: "select-versions-fields";
         value: string | SelectVersionsField;
       } | null)
     | ({
-        relationTo: 'array-fields';
+        relationTo: "array-fields";
         value: string | ArrayField;
       } | null)
     | ({
-        relationTo: 'block-fields';
+        relationTo: "block-fields";
         value: string | BlockField;
       } | null)
     | ({
-        relationTo: 'checkbox-fields';
+        relationTo: "checkbox-fields";
         value: string | CheckboxField;
       } | null)
     | ({
-        relationTo: 'code-fields';
+        relationTo: "code-fields";
         value: string | CodeField;
       } | null)
     | ({
-        relationTo: 'collapsible-fields';
+        relationTo: "collapsible-fields";
         value: string | CollapsibleField;
       } | null)
     | ({
-        relationTo: 'conditional-logic';
+        relationTo: "conditional-logic";
         value: string | ConditionalLogic;
       } | null)
     | ({
-        relationTo: 'custom-id';
+        relationTo: "custom-id";
         value: string | CustomId;
       } | null)
     | ({
-        relationTo: 'custom-tab-id';
+        relationTo: "custom-tab-id";
         value: string | CustomTabId;
       } | null)
     | ({
-        relationTo: 'custom-row-id';
+        relationTo: "custom-row-id";
         value: string | CustomRowId;
       } | null)
     | ({
-        relationTo: 'date-fields';
+        relationTo: "date-fields";
         value: string | DateField;
       } | null)
     | ({
-        relationTo: 'email-fields';
+        relationTo: "email-fields";
         value: string | EmailField;
       } | null)
     | ({
-        relationTo: 'radio-fields';
+        relationTo: "radio-fields";
         value: string | RadioField;
       } | null)
     | ({
-        relationTo: 'group-fields';
+        relationTo: "group-fields";
         value: string | GroupField;
       } | null)
     | ({
-        relationTo: 'row-fields';
+        relationTo: "row-fields";
         value: string | RowField;
       } | null)
     | ({
-        relationTo: 'indexed-fields';
+        relationTo: "indexed-fields";
         value: string | IndexedField;
       } | null)
     | ({
-        relationTo: 'json-fields';
+        relationTo: "json-fields";
         value: string | JsonField;
       } | null)
     | ({
-        relationTo: 'number-fields';
+        relationTo: "number-fields";
         value: string | NumberField;
       } | null)
     | ({
-        relationTo: 'point-fields';
+        relationTo: "point-fields";
         value: string | PointField;
       } | null)
     | ({
-        relationTo: 'relationship-fields';
+        relationTo: "relationship-fields";
         value: string | RelationshipField;
       } | null)
     | ({
-        relationTo: 'select-fields';
+        relationTo: "select-fields";
         value: string | SelectField;
       } | null)
     | ({
-        relationTo: 'tabs-fields-2';
+        relationTo: "tabs-fields-2";
         value: string | TabsFields2;
       } | null)
     | ({
-        relationTo: 'tabs-fields';
+        relationTo: "tabs-fields";
         value: string | TabsField;
       } | null)
     | ({
-        relationTo: 'text-fields';
+        relationTo: "text-fields";
         value: string | TextField;
       } | null)
     | ({
-        relationTo: 'uploads';
+        relationTo: "uploads";
         value: string | Upload;
       } | null)
     | ({
-        relationTo: 'uploads2';
+        relationTo: "uploads2";
         value: string | Uploads2;
       } | null)
     | ({
-        relationTo: 'uploads3';
+        relationTo: "uploads3";
         value: string | Uploads3;
       } | null)
     | ({
-        relationTo: 'uploads-multi';
+        relationTo: "uploads-multi";
         value: string | UploadsMulti;
       } | null)
     | ({
-        relationTo: 'uploads-poly';
+        relationTo: "uploads-poly";
         value: string | UploadsPoly;
       } | null)
     | ({
-        relationTo: 'uploads-multi-poly';
+        relationTo: "uploads-multi-poly";
         value: string | UploadsMultiPoly;
       } | null)
     | ({
-        relationTo: 'uploads-restricted';
+        relationTo: "uploads-restricted";
         value: string | UploadsRestricted;
       } | null)
     | ({
-        relationTo: 'ui-fields';
+        relationTo: "ui-fields";
         value: string | UiField;
       } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   updatedAt: string;
@@ -1838,7 +1878,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: string;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   key?: string | null;
@@ -2101,7 +2141,7 @@ export interface BlockFieldsSelect<T extends boolean = true> {
   blocksWithSimilarConfigs?:
     | T
     | {
-        'block-a'?:
+        "block-a"?:
           | T
           | {
               items?:
@@ -2113,7 +2153,7 @@ export interface BlockFieldsSelect<T extends boolean = true> {
               id?: T;
               blockName?: T;
             };
-        'block-b'?:
+        "block-b"?:
           | T
           | {
               items?:
@@ -2125,7 +2165,7 @@ export interface BlockFieldsSelect<T extends boolean = true> {
               id?: T;
               blockName?: T;
             };
-        'group-block'?:
+        "group-block"?:
           | T
           | {
               group?:
@@ -2140,7 +2180,7 @@ export interface BlockFieldsSelect<T extends boolean = true> {
   blocksWithSimilarGroup?:
     | T
     | {
-        'group-block'?:
+        "group-block"?:
           | T
           | {
               group?:
@@ -2151,7 +2191,7 @@ export interface BlockFieldsSelect<T extends boolean = true> {
               id?: T;
               blockName?: T;
             };
-        'block-b'?:
+        "block-b"?:
           | T
           | {
               items?:
@@ -2178,14 +2218,14 @@ export interface BlockFieldsSelect<T extends boolean = true> {
   customBlocks?:
     | T
     | {
-        'block-1'?:
+        "block-1"?:
           | T
           | {
               block1Title?: T;
               id?: T;
               blockName?: T;
             };
-        'block-2'?:
+        "block-2"?:
           | T
           | {
               block2Title?: T;
@@ -3304,8 +3344,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

@@ -1,6 +1,6 @@
 'use client'
-import { type Column } from 'payload'
-import { transformColumnsToSearchParams } from 'payload/shared'
+import { type Column } from '@altenar/payload'
+import { transformColumnsToSearchParams } from '@altenar/payload/shared'
 import React, { startTransition, useCallback, useRef } from 'react'
 
 import type { ITableColumns, TableColumnsProviderProps } from './types.js'

@@ -1,4 +1,4 @@
-import type { CommitTransaction } from 'payload'
+import type { CommitTransaction } from '@altenar/payload'
 
 export const commitTransaction: CommitTransaction = async function commitTransaction(id) {
   if (id instanceof Promise) {

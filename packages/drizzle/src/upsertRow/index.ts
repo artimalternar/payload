@@ -1,9 +1,9 @@
 import type { LibSQLDatabase } from 'drizzle-orm/libsql'
 import type { SelectedFields } from 'drizzle-orm/sqlite-core'
-import type { TypeWithID } from 'payload'
+import type { TypeWithID } from '@altenar/payload'
 
 import { eq } from 'drizzle-orm'
-import { ValidationError } from 'payload'
+import { ValidationError } from '@altenar/payload'
 
 import type { BlockRowToInsert } from '../transform/write/types.js'
 import type { Args } from './types.js'

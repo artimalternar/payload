@@ -3,7 +3,7 @@ import { STRIKETHROUGH } from './markdownTransformers.js'
 
 export const StrikethroughFeature = createServerFeature({
   feature: {
-    ClientFeature: '@payloadcms/richtext-lexical/client#StrikethroughFeatureClient',
+    ClientFeature: '@altenar-payloadcms/richtext-lexical/client#StrikethroughFeatureClient',
 
     markdownTransformers: [STRIKETHROUGH],
   },

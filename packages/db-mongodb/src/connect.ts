@@ -1,8 +1,8 @@
 import type { ConnectOptions } from 'mongoose'
-import type { Connect } from 'payload'
+import type { Connect } from '@altenar/payload'
 
 import mongoose from 'mongoose'
-import { defaultBeginTransaction } from 'payload'
+import { defaultBeginTransaction } from '@altenar/payload'
 
 import type { MongooseAdapter } from './index.js'
 

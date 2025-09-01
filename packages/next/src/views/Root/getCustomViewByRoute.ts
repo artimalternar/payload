@@ -1,4 +1,4 @@
-import type { AdminViewConfig, SanitizedConfig } from 'payload'
+import type { AdminViewConfig, SanitizedConfig } from '@altenar/payload'
 
 import type { ViewFromConfig } from './getRouteData.js'
 

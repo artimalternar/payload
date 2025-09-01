@@ -1,7 +1,7 @@
 'use client'
 
-import type { Permissions } from 'payload/auth'
-import type { PayloadRequest } from 'payload/types'
+import type { Permissions } from '@altenar/payload/auth'
+import type { PayloadRequest } from '@altenar/payload/types'
 
 import { useEffect } from 'react'
 

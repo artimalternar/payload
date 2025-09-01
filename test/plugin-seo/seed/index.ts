@@ -1,8 +1,8 @@
-import type { Payload, PayloadRequest } from 'payload'
+import type { Payload, PayloadRequest } from '@altenar/payload'
 
 import { fileURLToPath } from 'node:url'
 import path from 'path'
-import { getFileByPath } from 'payload'
+import { getFileByPath } from '@altenar/payload'
 
 import { mediaSlug } from '../shared.js'
 const filename = fileURLToPath(import.meta.url)

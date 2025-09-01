@@ -1,7 +1,7 @@
-import type { HandleDelete } from '@payloadcms/plugin-cloud-storage/types'
+import type { HandleDelete } from '@altenar-payloadcms/plugin-cloud-storage/types'
 import type { UTApi } from 'uploadthing/server'
 
-import { APIError } from 'payload'
+import { APIError } from '@altenar/payload'
 
 import { getKeyFromFilename } from './utilities.js'
 

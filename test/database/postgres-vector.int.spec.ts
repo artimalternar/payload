@@ -2,11 +2,11 @@
 /* eslint-disable jest/expect-expect */
 /* eslint-disable jest/require-top-level-describe */
 import type { PostgresAdapter } from '@payloadcms/db-postgres'
-import type { PostgresDB } from '@payloadcms/drizzle'
+import type { PostgresDB } from '@altenar-payloadcms/drizzle'
 
 import { cosineDistance, desc, gt, jaccardDistance, l2Distance, lt, sql } from 'drizzle-orm'
 import path from 'path'
-import { BasePayload, buildConfig, type DatabaseAdapterObj } from 'payload'
+import { BasePayload, buildConfig, type DatabaseAdapterObj } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 const filename = fileURLToPath(import.meta.url)

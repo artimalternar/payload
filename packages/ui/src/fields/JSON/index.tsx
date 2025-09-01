@@ -1,5 +1,5 @@
 'use client'
-import type { JSONFieldClientComponent } from 'payload'
+import type { JSONFieldClientComponent } from '@altenar/payload'
 
 import { type OnMount } from '@monaco-editor/react'
 import React, { useCallback, useEffect, useMemo, useState } from 'react'

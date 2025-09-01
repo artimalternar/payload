@@ -4,11 +4,11 @@ import type {
   PluginOptions as CloudStoragePluginOptions,
   CollectionOptions,
   GeneratedAdapter,
-} from '@payloadcms/plugin-cloud-storage/types'
-import type { Config, Plugin, UploadCollectionSlug } from 'payload'
+} from '@altenar-payloadcms/plugin-cloud-storage/types'
+import type { Config, Plugin, UploadCollectionSlug } from '@altenar/payload'
 
-import { cloudStoragePlugin } from '@payloadcms/plugin-cloud-storage'
-import { initClientUploads } from '@payloadcms/plugin-cloud-storage/utilities'
+import { cloudStoragePlugin } from '@altenar-payloadcms/plugin-cloud-storage'
+import { initClientUploads } from '@altenar-payloadcms/plugin-cloud-storage/utilities'
 
 import type { VercelBlobClientUploadHandlerExtra } from './client/VercelBlobClientUploadHandler.js'
 
@@ -105,7 +105,7 @@ export const vercelBlobStorage: VercelBlobStoragePlugin =
       VercelBlobClientUploadHandlerExtra,
       VercelBlobStorageOptions['collections'][string]
     >({
-      clientHandler: '@payloadcms/storage-vercel-blob/client#VercelBlobClientUploadHandler',
+      clientHandler: '@altenar-payloadcms/storage-vercel-blob/client#VercelBlobClientUploadHandler',
       collections: options.collections,
       config: incomingConfig,
       enabled: !isPluginDisabled && Boolean(options.clientUploads),

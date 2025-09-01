@@ -15,7 +15,7 @@ Collections are the primary way to structure recurring data in your application,
 To define a Collection Config, use the `collection` property in your [Payload Config](./overview):
 
 ```ts
-import { buildConfig } from 'payload'
+import { buildConfig } from '@altenar/payload'
 
 export default buildConfig({
   // ...
@@ -38,7 +38,7 @@ It's often best practice to write your Collections in separate files and then im
 Here is what a simple Collection Config might look like:
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const Posts: CollectionConfig = {
   slug: 'posts',
@@ -109,7 +109,7 @@ The behavior of Collections within the [Admin Panel](../admin/overview) can be f
 To configure Admin Options for Collections, use the `admin` property in your Collection Config:
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const MyCollection: CollectionConfig = {
   // ...
@@ -158,7 +158,7 @@ Collections can set their own [Custom Components](../custom-components/overview)
 To override Collection Components, use the `admin.components` property in your Collection Config:
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const MyCollection: CollectionConfig = {
   // ...
@@ -187,7 +187,7 @@ The following options are available:
 #### Edit View Options
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const MyCollection: CollectionConfig = {
   // ...
@@ -226,7 +226,7 @@ All Collections receive their own List View which displays a paginated list of d
 To configure pagination options, use the `admin.pagination` property in your Collection Config:
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const Posts: CollectionConfig = {
   // ...
@@ -255,7 +255,7 @@ In the List View, there is a "search" box that allows you to quickly find a docu
 To define which fields should be searched, use the `admin.listSearchableFields` property in your Collection Config:
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const Posts: CollectionConfig = {
   // ...
@@ -292,5 +292,5 @@ You can import types from Payload to help make writing your Collection configs e
 The `CollectionConfig` type represents a raw Collection Config in its full form, where only the bare minimum properties are marked as required. The `SanitizedCollectionConfig` type represents a Collection Config after it has been fully sanitized. Generally, this is only used internally by Payload.
 
 ```ts
-import type { CollectionConfig, SanitizedCollectionConfig } from 'payload'
+import type { CollectionConfig, SanitizedCollectionConfig } from '@altenar/payload'
 ```

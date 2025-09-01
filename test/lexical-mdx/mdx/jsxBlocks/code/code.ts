@@ -1,4 +1,4 @@
-import type { Block } from 'payload'
+import type { Block } from '@altenar/payload'
 
 import { languages } from '../../../collections/Posts/shared.js'
 import { codeConverter } from './converter.js'

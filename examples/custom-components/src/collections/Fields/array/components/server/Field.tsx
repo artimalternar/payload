@@ -1,7 +1,7 @@
-import type { ArrayFieldServerComponent } from 'payload'
+import type { ArrayFieldServerComponent } from '@altenar/payload'
 import type React from 'react'
 
-import { ArrayField } from '@payloadcms/ui'
+import { ArrayField } from '@altenar-payloadcms/ui'
 
 export const CustomArrayFieldServer: ArrayFieldServerComponent = ({
   clientField,

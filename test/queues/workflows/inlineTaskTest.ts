@@ -1,4 +1,4 @@
-import type { WorkflowConfig } from 'payload'
+import type { WorkflowConfig } from '@altenar/payload'
 
 export const inlineTaskTestWorkflow: WorkflowConfig<'inlineTaskTest'> = {
   slug: 'inlineTaskTest',

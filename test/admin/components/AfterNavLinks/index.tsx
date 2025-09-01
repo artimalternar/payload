@@ -1,11 +1,11 @@
 'use client'
 
-import type { PayloadClientReactComponent, SanitizedConfig } from 'payload'
+import type { PayloadClientReactComponent, SanitizedConfig } from '@altenar/payload'
 
 import LinkImport from 'next/link.js'
 const Link = 'default' in LinkImport ? LinkImport.default : LinkImport
 
-import { useConfig } from '@payloadcms/ui'
+import { useConfig } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 const baseClass = 'after-nav-links'

@@ -1,4 +1,4 @@
-import type { BlockJSX } from 'payload'
+import type { BlockJSX } from '@altenar/payload'
 
 export const codeConverter: BlockJSX = {
   customStartRegex: /^[ \t]*```(\w+)?/,

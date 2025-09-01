@@ -1,5 +1,5 @@
 import { renderPlaygroundPage } from 'graphql-playground-html'
-import { createPayloadRequest, type SanitizedConfig } from 'payload'
+import { createPayloadRequest, type SanitizedConfig } from '@altenar/payload'
 
 export const GET = (config: Promise<SanitizedConfig>) => async (request: Request) => {
   const req = await createPayloadRequest({

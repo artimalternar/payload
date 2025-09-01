@@ -4,9 +4,9 @@ import type {
   SanitizedGlobalConfig,
   TypedUser,
   Where,
-} from 'payload'
+} from '@altenar/payload'
 
-import { sanitizeID } from '@payloadcms/ui/shared'
+import { sanitizeID } from '@altenar-payloadcms/ui/shared'
 
 type Args = {
   collectionConfig?: SanitizedCollectionConfig

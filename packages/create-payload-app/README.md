@@ -8,9 +8,9 @@ CLI for easily starting new Payload project
 
   USAGE
 
-      $ npx create-payload-app
-      $ npx create-payload-app my-project
-      $ npx create-payload-app -n my-project -t website
+      $ npx @altenar/create-payload-app
+      $ npx @altenar/create-payload-app my-project
+      $ npx @altenar/create-payload-app -n my-project -t website
 
   OPTIONS
 

@@ -13,53 +13,53 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji";
 
 export interface Config {
   auth: {
@@ -70,45 +70,57 @@ export interface Config {
     users: User;
     point: Point;
     posts: Post;
-    'custom-ids': CustomId;
+    "custom-ids": CustomId;
     relation: Relation;
     dummy: Dummy;
-    'error-on-hooks': ErrorOnHook;
-    'payload-api-test-ones': PayloadApiTestOne;
-    'payload-api-test-twos': PayloadApiTestTwo;
-    'content-type': ContentType;
-    'cyclical-relationship': CyclicalRelationship;
+    "error-on-hooks": ErrorOnHook;
+    "payload-api-test-ones": PayloadApiTestOne;
+    "payload-api-test-twos": PayloadApiTestTwo;
+    "content-type": ContentType;
+    "cyclical-relationship": CyclicalRelationship;
     media: Media;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
     users: UsersSelect<false> | UsersSelect<true>;
     point: PointSelect<false> | PointSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
-    'custom-ids': CustomIdsSelect<false> | CustomIdsSelect<true>;
+    "custom-ids": CustomIdsSelect<false> | CustomIdsSelect<true>;
     relation: RelationSelect<false> | RelationSelect<true>;
     dummy: DummySelect<false> | DummySelect<true>;
-    'error-on-hooks': ErrorOnHooksSelect<false> | ErrorOnHooksSelect<true>;
-    'payload-api-test-ones': PayloadApiTestOnesSelect<false> | PayloadApiTestOnesSelect<true>;
-    'payload-api-test-twos': PayloadApiTestTwosSelect<false> | PayloadApiTestTwosSelect<true>;
-    'content-type': ContentTypeSelect<false> | ContentTypeSelect<true>;
-    'cyclical-relationship': CyclicalRelationshipSelect<false> | CyclicalRelationshipSelect<true>;
+    "error-on-hooks": ErrorOnHooksSelect<false> | ErrorOnHooksSelect<true>;
+    "payload-api-test-ones":
+      | PayloadApiTestOnesSelect<false>
+      | PayloadApiTestOnesSelect<true>;
+    "payload-api-test-twos":
+      | PayloadApiTestTwosSelect<false>
+      | PayloadApiTestTwosSelect<true>;
+    "content-type": ContentTypeSelect<false> | ContentTypeSelect<true>;
+    "cyclical-relationship":
+      | CyclicalRelationshipSelect<false>
+      | CyclicalRelationshipSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
   };
   globals: {};
   globalsSelect: {};
-  locale: 'en' | 'es';
+  locale: "en" | "es";
   user: User & {
-    collection: 'users';
+    collection: "users";
   };
   jobs: {
     tasks: unknown;
@@ -179,21 +191,21 @@ export interface Post {
   relationHasManyField?: (string | Relation)[] | null;
   relationMultiRelationTo?:
     | ({
-        relationTo: 'relation';
+        relationTo: "relation";
         value: string | Relation;
       } | null)
     | ({
-        relationTo: 'dummy';
+        relationTo: "dummy";
         value: string | Dummy;
       } | null);
   relationMultiRelationToHasMany?:
     | (
         | {
-            relationTo: 'relation';
+            relationTo: "relation";
             value: string | Relation;
           }
         | {
-            relationTo: 'dummy';
+            relationTo: "dummy";
             value: string | Dummy;
           }
       )[]
@@ -303,7 +315,7 @@ export interface CyclicalRelationship {
   media?: (string | null) | Media;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -332,56 +344,56 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null)
     | ({
-        relationTo: 'point';
+        relationTo: "point";
         value: string | Point;
       } | null)
     | ({
-        relationTo: 'posts';
+        relationTo: "posts";
         value: string | Post;
       } | null)
     | ({
-        relationTo: 'custom-ids';
+        relationTo: "custom-ids";
         value: number | CustomId;
       } | null)
     | ({
-        relationTo: 'relation';
+        relationTo: "relation";
         value: string | Relation;
       } | null)
     | ({
-        relationTo: 'dummy';
+        relationTo: "dummy";
         value: string | Dummy;
       } | null)
     | ({
-        relationTo: 'error-on-hooks';
+        relationTo: "error-on-hooks";
         value: string | ErrorOnHook;
       } | null)
     | ({
-        relationTo: 'payload-api-test-ones';
+        relationTo: "payload-api-test-ones";
         value: string | PayloadApiTestOne;
       } | null)
     | ({
-        relationTo: 'payload-api-test-twos';
+        relationTo: "payload-api-test-twos";
         value: string | PayloadApiTestTwo;
       } | null)
     | ({
-        relationTo: 'content-type';
+        relationTo: "content-type";
         value: string | ContentType;
       } | null)
     | ({
-        relationTo: 'cyclical-relationship';
+        relationTo: "cyclical-relationship";
         value: string | CyclicalRelationship;
       } | null)
     | ({
-        relationTo: 'media';
+        relationTo: "media";
         value: string | Media;
       } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   updatedAt: string;
@@ -394,7 +406,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: string;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   key?: string | null;
@@ -631,8 +643,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

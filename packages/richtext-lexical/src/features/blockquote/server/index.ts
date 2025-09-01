@@ -18,7 +18,7 @@ export type SerializedQuoteNode = Spread<
 
 export const BlockquoteFeature = createServerFeature({
   feature: {
-    ClientFeature: '@payloadcms/richtext-lexical/client#BlockquoteFeatureClient',
+    ClientFeature: '@altenar-payloadcms/richtext-lexical/client#BlockquoteFeatureClient',
     clientFeatureProps: null,
     i18n,
     markdownTransformers: [MarkdownTransformer],

@@ -3,9 +3,9 @@ import type {
   EmailFieldClientComponent,
   EmailFieldClientProps,
   EmailFieldValidation,
-} from 'payload'
+} from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import React, { useCallback, useMemo } from 'react'
 
 import { RenderCustomComponent } from '../../elements/RenderCustomComponent/index.js'

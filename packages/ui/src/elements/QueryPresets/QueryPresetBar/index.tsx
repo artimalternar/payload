@@ -1,8 +1,8 @@
-import type { QueryPreset, SanitizedCollectionPermission } from 'payload'
+import type { QueryPreset, SanitizedCollectionPermission } from '@altenar/payload'
 
 import { useModal } from '@faceless-ui/modal'
-import { getTranslation } from '@payloadcms/translations'
-import { transformColumnsToPreferences, transformColumnsToSearchParams } from 'payload/shared'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { transformColumnsToPreferences, transformColumnsToSearchParams } from '@altenar/payload/shared'
 import React, { Fragment, useCallback, useMemo } from 'react'
 import { toast } from 'sonner'
 

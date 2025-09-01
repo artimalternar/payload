@@ -1,13 +1,13 @@
 'use client'
 
-import type { FieldDiffClientProps } from 'payload'
+import type { FieldDiffClientProps } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
-import { useConfig, useTranslation } from '@payloadcms/ui'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { useConfig, useTranslation } from '@altenar-payloadcms/ui'
 
 import './index.scss'
 
-import { fieldIsArrayType, fieldIsBlockType } from 'payload/shared'
+import { fieldIsArrayType, fieldIsBlockType } from '@altenar/payload/shared'
 import React from 'react'
 
 import { useSelectedLocales } from '../../../Default/SelectedLocalesContext.js'

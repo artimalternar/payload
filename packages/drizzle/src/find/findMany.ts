@@ -1,4 +1,4 @@
-import type { FindArgs, FlattenedField, TypeWithID } from 'payload'
+import type { FindArgs, FlattenedField, TypeWithID } from '@altenar/payload'
 
 import { inArray } from 'drizzle-orm'
 

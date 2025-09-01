@@ -1,4 +1,4 @@
-import { multiTenantPlugin } from '@payloadcms/plugin-multi-tenant'
+import { multiTenantPlugin } from '@altenar-payloadcms/plugin-multi-tenant'
 import { fileURLToPath } from 'node:url'
 import path from 'path'
 const filename = fileURLToPath(import.meta.url)

@@ -1,6 +1,6 @@
-import type { Block } from 'payload'
+import type { Block } from '@altenar/payload'
 
-import { slateEditor } from '@payloadcms/richtext-slate'
+import { slateEditor } from '@altenar-payloadcms/richtext-slate'
 
 export const Archive: Block = {
   slug: 'archive',

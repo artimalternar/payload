@@ -1,7 +1,7 @@
-import type { DrizzleAdapter } from '@payloadcms/drizzle/types'
-import type { Connect, Migration } from 'payload'
+import type { DrizzleAdapter } from '@altenar-payloadcms/drizzle/types'
+import type { Connect, Migration } from '@altenar/payload'
 
-import { pushDevSchema } from '@payloadcms/drizzle'
+import { pushDevSchema } from '@altenar-payloadcms/drizzle'
 import { sql, VercelPool } from '@vercel/postgres'
 import { drizzle } from 'drizzle-orm/node-postgres'
 import { withReplicas } from 'drizzle-orm/pg-core'

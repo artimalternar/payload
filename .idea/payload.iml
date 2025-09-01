@@ -12,8 +12,8 @@
       <excludeFolder url="file://$MODULE_DIR$/.turbo" />
       <excludeFolder url="file://$MODULE_DIR$/examples" />
       <excludeFolder url="file://$MODULE_DIR$/media" />
-      <excludeFolder url="file://$MODULE_DIR$/packages/create-payload-app/.turbo" />
-      <excludeFolder url="file://$MODULE_DIR$/packages/create-payload-app/dist" />
+      <excludeFolder url="file://$MODULE_DIR$/packages/@altenar/create-payload-app/.turbo" />
+      <excludeFolder url="file://$MODULE_DIR$/packages/@altenar/create-payload-app/dist" />
       <excludeFolder url="file://$MODULE_DIR$/packages/db-mongodb/.turbo" />
       <excludeFolder url="file://$MODULE_DIR$/packages/db-mongodb/dist" />
       <excludeFolder url="file://$MODULE_DIR$/packages/db-postgres/.turbo" />

@@ -1,8 +1,8 @@
-import type { Payload, SanitizedCollectionConfig } from 'payload'
+import type { Payload, SanitizedCollectionConfig } from '@altenar/payload'
 
 import { randomBytes, randomUUID } from 'crypto'
 import path from 'path'
-import { APIError, NotFound } from 'payload'
+import { APIError, NotFound } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import type { NextRESTClient } from '../helpers/NextRESTClient.js'

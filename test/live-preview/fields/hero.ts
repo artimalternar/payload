@@ -1,6 +1,6 @@
-import type { Field } from 'payload'
+import type { Field } from '@altenar/payload'
 
-import { slateEditor } from '@payloadcms/richtext-slate'
+import { slateEditor } from '@altenar-payloadcms/richtext-slate'
 
 export const hero: Field = {
   name: 'hero',

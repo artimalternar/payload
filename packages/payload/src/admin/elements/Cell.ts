@@ -1,4 +1,4 @@
-import type { I18nClient } from '@payloadcms/translations'
+import type { I18nClient } from '@altenar-payloadcms/translations'
 
 import type { SanitizedCollectionConfig } from '../../collections/config/types.js'
 import type {

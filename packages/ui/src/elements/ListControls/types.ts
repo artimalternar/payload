@@ -4,7 +4,7 @@ import type {
   ResolvedFilterOptions,
   SanitizedCollectionPermission,
   Where,
-} from 'payload'
+} from '@altenar/payload'
 
 export type ListControlsProps = {
   readonly beforeActions?: React.ReactNode[]

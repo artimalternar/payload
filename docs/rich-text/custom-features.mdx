@@ -18,7 +18,7 @@ That way, we still maintain a clear boundary between server and client code, whi
   **Important:**
   Do not import directly from core lexical packages - this may break in minor Payload version bumps.
 
-Instead, import the re-exported versions from `@payloadcms/richtext-lexical`. For example, change `import { $insertNodeToNearestRoot } from '@lexical/utils'` to `import { $insertNodeToNearestRoot } from '@payloadcms/richtext-lexical/lexical/utils'`
+Instead, import the re-exported versions from `@altenar-payloadcms/richtext-lexical`. For example, change `import { $insertNodeToNearestRoot } from '@lexical/utils'` to `import { $insertNodeToNearestRoot } from '@altenar-payloadcms/richtext-lexical/lexical/utils'`
 
 </Banner>
 
@@ -30,7 +30,7 @@ Using the BlocksFeature, you can add both inline blocks (= can be inserted into 
 
 ### Example: Code Field Block with language picker
 
-This example demonstrates how to create a custom code field block with a language picker using the `BlocksFeature`. First, make sure to explicitly install `@payloadcms/ui` in your project.
+This example demonstrates how to create a custom code field block with a language picker using the `BlocksFeature`. First, make sure to explicitly install `@altenar-payloadcms/ui` in your project.
 
 Field Config:
 
@@ -38,7 +38,7 @@ Field Config:
 import {
   BlocksFeature,
   lexicalEditor,
-} from '@payloadcms/richtext-lexical'
+} from '@altenar-payloadcms/richtext-lexical'
 
 export const languages = {
   ts: 'TypeScript',
@@ -92,9 +92,9 @@ CodeComponent.tsx:
 
 ```tsx
 'use client'
-import type { CodeFieldClient, CodeFieldClientProps } from 'payload'
+import type { CodeFieldClient, CodeFieldClientProps } from '@altenar/payload'
 
-import { CodeField, useFormFields } from '@payloadcms/ui'
+import { CodeField, useFormFields } from '@altenar-payloadcms/ui'
 import React, { useMemo } from 'react'
 
 import { languages } from './yourFieldConfig'
@@ -167,7 +167,7 @@ Custom Blocks are not enough? To start building a custom feature, you should sta
 **Example myFeature/feature.server.ts:**
 
 ```ts
-import { createServerFeature } from '@payloadcms/richtext-lexical'
+import { createServerFeature } from '@altenar-payloadcms/richtext-lexical'
 
 export const MyFeature = createServerFeature({
   feature: {},
@@ -181,7 +181,7 @@ Now, the feature is ready to be used in the editor:
 
 ```ts
 import { MyFeature } from './myFeature/feature.server';
-import { lexicalEditor } from '@payloadcms/richtext-lexical';
+import { lexicalEditor } from '@altenar-payloadcms/richtext-lexical';
 
 //...
  {
@@ -202,7 +202,7 @@ By default, this server feature does nothing - you haven't added any functionali
 Each feature can register their own translations, which are automatically scoped to the feature key:
 
 ```ts
-import { createServerFeature } from '@payloadcms/richtext-lexical'
+import { createServerFeature } from '@altenar-payloadcms/richtext-lexical'
 
 export const MyFeature = createServerFeature({
   feature: {
@@ -226,8 +226,8 @@ This allows you to add i18n translations scoped to your feature. This specific e
 The Server Feature, just like the Client Feature, allows you to add markdown transformers. Markdown transformers on the server are used when [converting the editor from or to markdown](/docs/rich-text/converting-markdown).
 
 ```ts
-import { createServerFeature } from '@payloadcms/richtext-lexical'
-import type { ElementTransformer } from '@payloadcms/richtext-lexical/lexical/markdown'
+import { createServerFeature } from '@altenar-payloadcms/richtext-lexical'
+import type { ElementTransformer } from '@altenar-payloadcms/richtext-lexical/lexical/markdown'
 import { $createMyNode, $isMyNode, MyNode } from './nodes/MyNode'
 
 const MyMarkdownTransformer: ElementTransformer = {
@@ -271,7 +271,7 @@ While nodes added to the server feature do not control how the node is rendered 
 The `createNode` helper function is used to create nodes with proper typing. It is recommended to use this function to create nodes.
 
 ```ts
-import { createServerFeature, createNode } from '@payloadcms/richtext-lexical'
+import { createServerFeature, createNode } from '@altenar-payloadcms/richtext-lexical'
 import { MyNode } from './nodes/MyNode'
 
 export const MyFeature = createServerFeature({
@@ -315,7 +315,7 @@ While nodes in the client feature are added by themselves to the nodes array, no
 Server features can also accept a function as the `feature` property (useful for sanitizing props, as mentioned below). This function will be called when the feature is loaded during the Payload sanitization process:
 
 ```ts
-import { createServerFeature } from '@payloadcms/richtext-lexical'
+import { createServerFeature } from '@altenar-payloadcms/richtext-lexical'
 
 createServerFeature({
   //...
@@ -342,7 +342,7 @@ Within lexical, one example where this is done are our list features. Both `Unor
 Here is how we do it:
 
 ```ts
-import { createServerFeature, createNode } from '@payloadcms/richtext-lexical'
+import { createServerFeature, createNode } from '@altenar-payloadcms/richtext-lexical'
 
 export const OrderedListFeature = createServerFeature({
   feature: ({ featureProviderMap }) => {
@@ -366,7 +366,7 @@ export const OrderedListFeature = createServerFeature({
 If you wanted to make sure a feature is loaded before another feature, you can use the `dependenciesPriority` property:
 
 ```ts
-import { createServerFeature } from '@payloadcms/richtext-lexical'
+import { createServerFeature } from '@altenar-payloadcms/richtext-lexical'
 
 export const MyFeature = createServerFeature({
   feature: ({ featureProviderMap }) => {
@@ -400,19 +400,19 @@ To set up your client-side feature, follow these three steps:
 ```ts
 'use client'
 
-import { createClientFeature } from '@payloadcms/richtext-lexical/client'
+import { createClientFeature } from '@altenar-payloadcms/richtext-lexical/client'
 
 export const MyClientFeature = createClientFeature({})
 ```
 
-Explore the APIs available through ClientFeature to add the specific functionality you need. Remember, do not import directly from `'@payloadcms/richtext-lexical'` when working on the client-side, as it will cause errors with webpack or turbopack. Instead, use `'@payloadcms/richtext-lexical/client'` for all client-side imports. Type-imports are excluded from this rule and can always be imported.
+Explore the APIs available through ClientFeature to add the specific functionality you need. Remember, do not import directly from `'@altenar-payloadcms/richtext-lexical'` when working on the client-side, as it will cause errors with webpack or turbopack. Instead, use `'@altenar-payloadcms/richtext-lexical/client'` for all client-side imports. Type-imports are excluded from this rule and can always be imported.
 
 ### Adding a client feature to the server feature
 
 Inside of your server feature, you can provide an [import path](/docs/custom-components/overview#component-paths) to the client feature like this:
 
 ```ts
-import { createServerFeature } from '@payloadcms/richtext-lexical'
+import { createServerFeature } from '@altenar-payloadcms/richtext-lexical'
 
 export const MyFeature = createServerFeature({
   feature: {
@@ -434,7 +434,7 @@ Example:
 ```ts
 'use client'
 
-import { createClientFeature } from '@payloadcms/richtext-lexical/client'
+import { createClientFeature } from '@altenar-payloadcms/richtext-lexical/client'
 import { MyNode } from './nodes/MyNode'
 
 export const MyClientFeature = createClientFeature({
@@ -456,9 +456,9 @@ import type {
   EditorConfig,
   LexicalNode,
   SerializedLexicalNode,
-} from '@payloadcms/richtext-lexical/lexical'
+} from '@altenar-payloadcms/richtext-lexical/lexical'
 
-import { $applyNodeReplacement, DecoratorNode } from '@payloadcms/richtext-lexical/lexical'
+import { $applyNodeReplacement, DecoratorNode } from '@altenar-payloadcms/richtext-lexical/lexical'
 
 // SerializedLexicalNode is the default lexical node.
 // By setting your SerializedMyNode type to SerializedLexicalNode,
@@ -612,7 +612,7 @@ To add a plugin, simply add it to the `plugins` array in your client feature:
 ```ts
 'use client'
 
-import { createClientFeature } from '@payloadcms/richtext-lexical/client'
+import { createClientFeature } from '@altenar-payloadcms/richtext-lexical/client'
 import { MyPlugin } from './plugin'
 
 export const MyClientFeature = createClientFeature({
@@ -624,20 +624,20 @@ Example plugin.tsx:
 
 ```ts
 'use client'
-import type { LexicalCommand } from '@payloadcms/richtext-lexical/lexical'
+import type { LexicalCommand } from '@altenar-payloadcms/richtext-lexical/lexical'
 
 import {
   createCommand,
   $getSelection,
   $isRangeSelection,
   COMMAND_PRIORITY_EDITOR,
-} from '@payloadcms/richtext-lexical/lexical'
+} from '@altenar-payloadcms/richtext-lexical/lexical'
 
-import { useLexicalComposerContext } from '@payloadcms/richtext-lexical/lexical/react/LexicalComposerContext'
-import { $insertNodeToNearestRoot } from '@payloadcms/richtext-lexical/lexical/utils'
+import { useLexicalComposerContext } from '@altenar-payloadcms/richtext-lexical/lexical/react/LexicalComposerContext'
+import { $insertNodeToNearestRoot } from '@altenar-payloadcms/richtext-lexical/lexical/utils'
 import { useEffect } from 'react'
 
-import type { PluginComponent } from '@payloadcms/richtext-lexical' // type imports can be imported from @payloadcms/richtext-lexical - even on the client
+import type { PluginComponent } from '@altenar-payloadcms/richtext-lexical' // type imports can be imported from @altenar-payloadcms/richtext-lexical - even on the client
 
 import { $createMyNode } from '../nodes/MyNode'
 import './index.scss'
@@ -688,7 +688,7 @@ In this example, we register a lexical command, which simply inserts a new MyNod
 
 Toolbar groups are visual containers which hold toolbar items. There are different toolbar group types which determine _how_ a toolbar item is displayed: `dropdown` and `buttons`.
 
-All the default toolbar groups are exported from `@payloadcms/richtext-lexical/client`. You can use them to add your own toolbar items to the editor:
+All the default toolbar groups are exported from `@altenar-payloadcms/richtext-lexical/client`. You can use them to add your own toolbar items to the editor:
 
 - Dropdown: `toolbarAddDropdownGroupWithItems`
 - Dropdown: `toolbarTextDropdownGroupWithItems`
@@ -712,7 +712,7 @@ Example:
 import type {
   ToolbarGroup,
   ToolbarGroupItem,
-} from '@payloadcms/richtext-lexical'
+} from '@altenar-payloadcms/richtext-lexical'
 
 export const toolbarFormatGroupWithItems = (
   items: ToolbarGroupItem[],
@@ -742,7 +742,7 @@ Example:
 import type {
   ToolbarGroup,
   ToolbarGroupItem,
-} from '@payloadcms/richtext-lexical'
+} from '@altenar-payloadcms/richtext-lexical'
 
 import { MyIcon } from './icons/MyIcon'
 
@@ -777,11 +777,11 @@ To add a toolbar item to either the floating or the inline toolbar, you can add 
 import {
   createClientFeature,
   toolbarAddDropdownGroupWithItems,
-} from '@payloadcms/richtext-lexical/client'
+} from '@altenar-payloadcms/richtext-lexical/client'
 import { IconComponent } from './icon'
 import { $isHorizontalRuleNode } from './nodes/MyNode'
 import { INSERT_MYNODE_COMMAND } from './plugin'
-import { $isNodeSelection } from '@payloadcms/richtext-lexical/lexical'
+import { $isNodeSelection } from '@altenar-payloadcms/richtext-lexical/lexical'
 
 export const MyClientFeature = createClientFeature({
   toolbarFixed: {
@@ -830,13 +830,13 @@ The API for adding an item to the floating inline toolbar (`toolbarInline`) is i
 
 ### Slash Menu groups
 
-We're exporting `slashMenuBasicGroupWithItems` from `@payloadcms/richtext-lexical/client` which you can use to add items to the slash menu labelled "Basic". If you want to create your own slash menu group, here is an example:
+We're exporting `slashMenuBasicGroupWithItems` from `@altenar-payloadcms/richtext-lexical/client` which you can use to add items to the slash menu labelled "Basic". If you want to create your own slash menu group, here is an example:
 
 ```ts
 import type {
   SlashMenuGroup,
   SlashMenuItem,
-} from '@payloadcms/richtext-lexical'
+} from '@altenar-payloadcms/richtext-lexical'
 
 export function mwnSlashMenuGroupWithItems(
   items: SlashMenuItem[],
@@ -867,7 +867,7 @@ The API for adding items to the slash menu is similar. There are slash menu grou
 import {
   createClientFeature,
   slashMenuBasicGroupWithItems,
-} from '@payloadcms/richtext-lexical/client'
+} from '@altenar-payloadcms/richtext-lexical/client'
 import { INSERT_MYNODE_COMMAND } from './plugin'
 import { IconComponent } from './icon'
 
@@ -905,8 +905,8 @@ export const MyClientFeature = createClientFeature({
 The Client Feature, just like the Server Feature, allows you to add markdown transformers. Markdown transformers on the client are used to create new nodes when a certain markdown pattern is typed in the editor.
 
 ```ts
-import { createClientFeature } from '@payloadcms/richtext-lexical/client'
-import type { ElementTransformer } from '@payloadcms/richtext-lexical/lexical/markdown'
+import { createClientFeature } from '@altenar-payloadcms/richtext-lexical/client'
+import type { ElementTransformer } from '@altenar-payloadcms/richtext-lexical/lexical/markdown'
 import { $createMyNode, $isMyNode, MyNode } from './nodes/MyNode'
 
 const MyMarkdownTransformer: ElementTransformer = {
@@ -942,7 +942,7 @@ You can add providers to your client feature, which will be nested below the `Ed
 ```ts
 'use client'
 
-import { createClientFeature } from '@payloadcms/richtext-lexical/client'
+import { createClientFeature } from '@altenar-payloadcms/richtext-lexical/client'
 import { TableContext } from './context'
 
 export const MyClientFeature = createClientFeature({

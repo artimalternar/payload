@@ -1,4 +1,4 @@
-import { sanitizeID } from '@payloadcms/ui/shared'
+import { sanitizeID } from '@altenar-payloadcms/ui/shared'
 import {
   combineQueries,
   extractAccessFromPermission,
@@ -7,7 +7,7 @@ import {
   type SanitizedDocumentPermissions,
   type SanitizedGlobalConfig,
   type TypedUser,
-} from 'payload'
+} from '@altenar/payload'
 
 type Args = {
   collectionConfig?: SanitizedCollectionConfig

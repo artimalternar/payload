@@ -1,4 +1,4 @@
-import type { Config, SanitizedConfig } from 'payload'
+import type { Config, SanitizedConfig } from "@altenar/payload";
 
 import {
   AlignFeature,
@@ -23,18 +23,18 @@ import {
   UnderlineFeature,
   UnorderedListFeature,
   UploadFeature,
-} from '@payloadcms/richtext-lexical'
-// import { slateEditor } from '@payloadcms/richtext-slate'
-import { buildConfig } from 'payload'
-import { de } from 'payload/i18n/de'
-import { en } from 'payload/i18n/en'
-import { es } from 'payload/i18n/es'
-import sharp from 'sharp'
+} from "@altenar-payloadcms/richtext-lexical";
+// import { slateEditor } from '@altenar-payloadcms/richtext-slate'
+import { buildConfig } from "@altenar/payload";
+import { de } from "@altenar/payload/i18n/de";
+import { en } from "@altenar/payload/i18n/en";
+import { es } from "@altenar/payload/i18n/es";
+import sharp from "sharp";
 
-import { databaseAdapter } from './databaseAdapter.js'
-import { reInitEndpoint } from './helpers/reInitEndpoint.js'
-import { localAPIEndpoint } from './helpers/sdk/endpoint.js'
-import { testEmailAdapter } from './testEmailAdapter.js'
+import { databaseAdapter } from "./databaseAdapter.js";
+import { reInitEndpoint } from "./helpers/reInitEndpoint.js";
+import { localAPIEndpoint } from "./helpers/sdk/endpoint.js";
+import { testEmailAdapter } from "./testEmailAdapter.js";
 
 // process.env.POSTGRES_URL = 'postgres://postgres:postgres@127.0.0.1:5432/payloadtests'
 // process.env.PAYLOAD_DATABASE = 'postgres'
@@ -43,8 +43,8 @@ import { testEmailAdapter } from './testEmailAdapter.js'
 export async function buildConfigWithDefaults(
   testConfig?: Partial<Config>,
   options?: {
-    disableAutoLogin?: boolean
-  },
+    disableAutoLogin?: boolean;
+  }
 ): Promise<SanitizedConfig> {
   const config: Config = {
     db: databaseAdapter,
@@ -56,8 +56,8 @@ export async function buildConfigWithDefaults(
           fields: ({ defaultFields }) => [
             ...defaultFields,
             {
-              name: 'description',
-              type: 'text',
+              name: "description",
+              type: "text",
             },
           ],
         }),
@@ -73,8 +73,8 @@ export async function buildConfigWithDefaults(
             media: {
               fields: [
                 {
-                  name: 'alt',
-                  type: 'text',
+                  name: "alt",
+                  type: "text",
                 },
               ],
             },
@@ -92,36 +92,36 @@ export async function buildConfigWithDefaults(
         BlocksFeature({
           blocks: [
             {
-              slug: 'myBlock',
+              slug: "myBlock",
               fields: [
                 {
-                  name: 'someText',
-                  type: 'text',
+                  name: "someText",
+                  type: "text",
                 },
                 {
-                  name: 'someTextRequired',
-                  type: 'text',
+                  name: "someTextRequired",
+                  type: "text",
                   required: true,
                 },
                 {
-                  name: 'radios',
-                  type: 'radio',
+                  name: "radios",
+                  type: "radio",
                   options: [
                     {
-                      label: 'Option 1',
-                      value: 'option1',
+                      label: "Option 1",
+                      value: "option1",
                     },
                     {
-                      label: 'Option 2',
-                      value: 'option2',
+                      label: "Option 2",
+                      value: "option2",
                     },
                     {
-                      label: 'Option 3',
-                      value: 'option3',
+                      label: "Option 3",
+                      value: "option3",
                     },
                   ],
                   validate: (value) => {
-                    return value !== 'option2' ? true : 'Cannot be option2'
+                    return value !== "option2" ? true : "Cannot be option2";
                   },
                 },
               ],
@@ -132,7 +132,7 @@ export async function buildConfigWithDefaults(
     }),
     email: testEmailAdapter,
     endpoints: [localAPIEndpoint, reInitEndpoint],
-    secret: 'TEST_SECRET',
+    secret: "TEST_SECRET",
     sharp,
     telemetry: false,
     ...testConfig,
@@ -150,27 +150,28 @@ export async function buildConfigWithDefaults(
       },
       ...testConfig?.typescript,
     },
-  }
+  };
 
   if (!config.admin) {
-    config.admin = {}
+    config.admin = {};
   }
 
   if (config.admin.autoLogin === undefined) {
     config.admin.autoLogin =
-      process.env.PAYLOAD_PUBLIC_DISABLE_AUTO_LOGIN === 'true' || options?.disableAutoLogin
+      process.env.PAYLOAD_PUBLIC_DISABLE_AUTO_LOGIN === "true" ||
+      options?.disableAutoLogin
         ? false
         : {
-            email: 'dev@payloadcms.com',
-          }
+            email: "payloadcms-dev@altenar.com",
+          };
   }
 
-  if (process.env.PAYLOAD_DISABLE_ADMIN === 'true') {
-    if (typeof config.admin !== 'object') {
-      config.admin = {}
+  if (process.env.PAYLOAD_DISABLE_ADMIN === "true") {
+    if (typeof config.admin !== "object") {
+      config.admin = {};
     }
-    config.admin.disable = true
+    config.admin.disable = true;
   }
 
-  return await buildConfig(config)
+  return await buildConfig(config);
 }

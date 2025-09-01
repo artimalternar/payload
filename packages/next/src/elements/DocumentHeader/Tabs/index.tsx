@@ -5,9 +5,9 @@ import type {
   SanitizedCollectionConfig,
   SanitizedGlobalConfig,
   SanitizedPermissions,
-} from 'payload'
+} from '@altenar/payload'
 
-import { RenderServerComponent } from '@payloadcms/ui/elements/RenderServerComponent'
+import { RenderServerComponent } from '@altenar-payloadcms/ui/elements/RenderServerComponent'
 import React from 'react'
 
 import { ShouldRenderTabs } from './ShouldRenderTabs.js'

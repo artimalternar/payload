@@ -1,7 +1,7 @@
-import type { BlocksFieldServerComponent } from 'payload'
+import type { BlocksFieldServerComponent } from '@altenar/payload'
 import type React from 'react'
 
-import { BlocksField } from '@payloadcms/ui'
+import { BlocksField } from '@altenar-payloadcms/ui'
 
 export const CustomBlocksFieldServer: BlocksFieldServerComponent = ({
   clientField,

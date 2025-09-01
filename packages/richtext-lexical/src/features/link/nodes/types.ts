@@ -1,5 +1,5 @@
 import type { SerializedElementNode, SerializedLexicalNode, Spread } from 'lexical'
-import type { DefaultDocumentIDType, JsonValue } from 'payload'
+import type { DefaultDocumentIDType, JsonValue } from '@altenar/payload'
 
 export type LinkFields = {
   [key: string]: JsonValue

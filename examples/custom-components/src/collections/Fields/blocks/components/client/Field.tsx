@@ -1,7 +1,7 @@
 'use client'
-import type { BlocksFieldClientComponent } from 'payload'
+import type { BlocksFieldClientComponent } from '@altenar/payload'
 
-import { BlocksField } from '@payloadcms/ui'
+import { BlocksField } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomBlocksFieldClient: BlocksFieldClientComponent = (props) => {

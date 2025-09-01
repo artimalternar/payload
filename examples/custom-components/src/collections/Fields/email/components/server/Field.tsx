@@ -1,7 +1,7 @@
-import type { EmailFieldServerComponent } from 'payload'
+import type { EmailFieldServerComponent } from '@altenar/payload'
 import type React from 'react'
 
-import { EmailField } from '@payloadcms/ui'
+import { EmailField } from '@altenar-payloadcms/ui'
 
 export const CustomEmailFieldServer: EmailFieldServerComponent = ({
   clientField,

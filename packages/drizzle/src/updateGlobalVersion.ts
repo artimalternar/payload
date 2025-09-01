@@ -3,9 +3,9 @@ import type {
   TypeWithID,
   TypeWithVersion,
   UpdateGlobalVersionArgs,
-} from 'payload'
+} from '@altenar/payload'
 
-import { buildVersionGlobalFields } from 'payload'
+import { buildVersionGlobalFields } from '@altenar/payload'
 import toSnakeCase from 'to-snake-case'
 
 import type { DrizzleAdapter } from './types.js'

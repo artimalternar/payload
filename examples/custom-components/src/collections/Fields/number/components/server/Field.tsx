@@ -1,7 +1,7 @@
-import type { NumberFieldServerComponent } from 'payload'
+import type { NumberFieldServerComponent } from '@altenar/payload'
 import type React from 'react'
 
-import { NumberField } from '@payloadcms/ui'
+import { NumberField } from '@altenar-payloadcms/ui'
 
 export const CustomNumberFieldServer: NumberFieldServerComponent = ({
   clientField,

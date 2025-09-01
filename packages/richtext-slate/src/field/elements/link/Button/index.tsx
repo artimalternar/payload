@@ -1,6 +1,6 @@
 'use client'
 
-import type { FormState } from 'payload'
+import type { FormState } from '@altenar/payload'
 
 import {
   useDocumentInfo,
@@ -8,8 +8,8 @@ import {
   useModal,
   useServerFunctions,
   useTranslation,
-} from '@payloadcms/ui'
-import { reduceFieldsToValues } from 'payload/shared'
+} from '@altenar-payloadcms/ui'
+import { reduceFieldsToValues } from '@altenar/payload/shared'
 import React, { Fragment, useState } from 'react'
 import { Editor, Range, Transforms } from 'slate'
 import { ReactEditor, useSlate } from 'slate-react'

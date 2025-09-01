@@ -20,7 +20,7 @@ export const getPredefinedMigration = async ({
   payload: Payload
 }): Promise<MigrationTemplateArgs> => {
   // Check for predefined migration.
-  // Either passed in via --file or prefixed with '@payloadcms/db-mongodb/' for example
+  // Either passed in via --file or prefixed with '@altenar-payloadcms/db-mongodb/' for example
   const importPath = file ?? migrationNameArg
 
   if (importPath?.startsWith('@payloadcms/db-')) {

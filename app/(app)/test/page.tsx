@@ -1,5 +1,5 @@
 import configPromise from '@payload-config'
-import { getPayload } from 'payload'
+import { getPayload } from '@altenar/payload'
 
 export const Page = async ({ params, searchParams }) => {
   const payload = await getPayload({

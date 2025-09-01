@@ -1,6 +1,6 @@
-import type { PointFieldLabelServerComponent } from 'payload'
+import type { PointFieldLabelServerComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomPointFieldLabelServer: PointFieldLabelServerComponent = ({

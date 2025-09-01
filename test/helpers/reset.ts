@@ -1,5 +1,5 @@
-import type { DrizzleAdapter } from '@payloadcms/drizzle/types'
-import type { Payload } from 'payload'
+import type { DrizzleAdapter } from '@altenar-payloadcms/drizzle/types'
+import type { Payload } from '@altenar/payload'
 
 import { isMongoose } from './isMongoose.js'
 

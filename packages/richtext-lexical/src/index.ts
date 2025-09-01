@@ -8,7 +8,7 @@ import {
   beforeValidateTraverseFields,
   checkDependencies,
   withNullableJSONSchemaType,
-} from 'payload'
+} from '@altenar/payload'
 
 import type { FeatureProviderServer, ResolvedServerFeatureMap } from './features/typesServer.js'
 import type { SanitizedServerEditorConfig } from './lexical/config/types.js'
@@ -95,14 +95,14 @@ export function lexicalEditor(args?: LexicalEditorProps): LexicalRichTextAdapter
 
     return {
       CellComponent: {
-        path: '@payloadcms/richtext-lexical/rsc#RscEntryLexicalCell',
+        path: '@altenar-payloadcms/richtext-lexical/rsc#RscEntryLexicalCell',
         serverProps: {
           admin: args?.admin,
           sanitizedEditorConfig: finalSanitizedEditorConfig,
         },
       },
       DiffComponent: {
-        path: '@payloadcms/richtext-lexical/rsc#LexicalDiffComponent',
+        path: '@altenar-payloadcms/richtext-lexical/rsc#LexicalDiffComponent',
         serverProps: {
           admin: args?.admin,
           sanitizedEditorConfig: finalSanitizedEditorConfig,
@@ -111,7 +111,7 @@ export function lexicalEditor(args?: LexicalEditorProps): LexicalRichTextAdapter
       editorConfig: finalSanitizedEditorConfig,
       features,
       FieldComponent: {
-        path: '@payloadcms/richtext-lexical/rsc#RscEntryLexicalField',
+        path: '@altenar-payloadcms/richtext-lexical/rsc#RscEntryLexicalField',
         serverProps: {
           admin: args?.admin,
           sanitizedEditorConfig: finalSanitizedEditorConfig,

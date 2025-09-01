@@ -1,7 +1,7 @@
 'use client'
-import type { EmailFieldClientComponent } from 'payload'
+import type { EmailFieldClientComponent } from '@altenar/payload'
 
-import { EmailField } from '@payloadcms/ui'
+import { EmailField } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomEmailFieldClient: EmailFieldClientComponent = (props) => {

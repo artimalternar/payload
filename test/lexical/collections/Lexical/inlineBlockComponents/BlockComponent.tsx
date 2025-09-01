@@ -3,7 +3,7 @@ import {
   InlineBlockEditButton,
   InlineBlockLabel,
   InlineBlockRemoveButton,
-} from '@payloadcms/richtext-lexical/client'
+} from '@altenar-payloadcms/richtext-lexical/client'
 import React from 'react'
 
 export const BlockComponent: React.FC = () => {

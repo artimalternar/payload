@@ -1,4 +1,4 @@
-import type { CollectionAfterChangeHook, CollectionAfterDeleteHook } from 'payload'
+import type { CollectionAfterChangeHook, CollectionAfterDeleteHook } from '@altenar/payload'
 
 import { revalidatePath, revalidateTag } from 'next/cache'
 

@@ -4,7 +4,7 @@
   "description": "Release scripts for Payload",
   "keywords": [],
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "type": "module",
   "exports": {
     ".": {

@@ -8,7 +8,7 @@ To spin up this example locally, follow these steps:
 
 1. Run the following command to create a project from the example:
 
-- `npx create-payload-app --example draft-preview`
+- `npx @altenar/create-payload-app --example draft-preview`
 
 2. `cp .env.example .env` to copy the example environment variables
 3. `pnpm dev`, `yarn dev` or `npm run dev` to start the server

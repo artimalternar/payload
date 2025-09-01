@@ -7,11 +7,11 @@ import type {
   SanitizedCollectionConfig,
   ViewTypes,
   Where,
-} from 'payload'
+} from '@altenar/payload'
 
-import { renderTable } from '@payloadcms/ui/rsc'
-import { formatDate } from '@payloadcms/ui/shared'
-import { flattenAllFields } from 'payload'
+import { renderTable } from '@altenar-payloadcms/ui/rsc'
+import { formatDate } from '@altenar-payloadcms/ui/shared'
+import { flattenAllFields } from '@altenar/payload'
 
 export const handleGroupBy = async ({
   clientConfig,

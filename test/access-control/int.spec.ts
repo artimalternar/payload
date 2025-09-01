@@ -5,10 +5,10 @@ import type {
   Payload,
   PayloadRequest,
   RequiredDataFromCollectionSlug,
-} from 'payload'
+} from '@altenar/payload'
 
 import path from 'path'
-import { Forbidden, ValidationError } from 'payload'
+import { Forbidden, ValidationError } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import type { FullyRestricted, Post } from './payload-types.js'
@@ -706,7 +706,7 @@ describe('Access Control', () => {
         forgot = await payload.forgotPassword({
           collection: 'users',
           data: {
-            email: 'dev@payloadcms.com',
+            email: 'payloadcms-dev@altenar.com',
           },
         })
       } finally {

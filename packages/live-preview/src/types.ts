@@ -1,4 +1,4 @@
-import type { DocumentEvent, FieldSchemaJSON } from 'payload'
+import type { DocumentEvent, FieldSchemaJSON } from '@altenar/payload'
 
 export type CollectionPopulationRequestHandler = ({
   apiPath,

@@ -1,5 +1,5 @@
 'use client'
-import type { CodeFieldClientComponent } from 'payload'
+import type { CodeFieldClientComponent } from '@altenar/payload'
 
 import React, { useCallback, useMemo } from 'react'
 

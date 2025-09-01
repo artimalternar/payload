@@ -1,8 +1,8 @@
 'use client'
-import type { I18nClient } from '@payloadcms/translations'
-import type { ClientField } from 'payload'
+import type { I18nClient } from '@altenar-payloadcms/translations'
+import type { ClientField } from '@altenar/payload'
 
-import { fieldAffectsData, flattenTopLevelFields } from 'payload/shared'
+import { fieldAffectsData, flattenTopLevelFields } from '@altenar/payload/shared'
 
 export const getTextFieldsToBeSearched = (
   listSearchableFields: string[],

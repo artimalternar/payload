@@ -1,4 +1,4 @@
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
 import { devUser, regularUser } from '../credentials.js'
 import { executePromises } from '../helpers/executePromises.js'

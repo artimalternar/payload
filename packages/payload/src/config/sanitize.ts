@@ -1,7 +1,7 @@
-import type { AcceptedLanguages } from '@payloadcms/translations'
+import type { AcceptedLanguages } from '@altenar-payloadcms/translations'
 
-import { en } from '@payloadcms/translations/languages/en'
-import { deepMergeSimple } from '@payloadcms/translations/utilities'
+import { en } from '@altenar-payloadcms/translations/languages/en'
+import { deepMergeSimple } from '@altenar-payloadcms/translations/utilities'
 
 import type { CollectionSlug, GlobalSlug, SanitizedCollectionConfig } from '../index.js'
 import type { SanitizedJobsConfig } from '../queues/config/types/index.js'

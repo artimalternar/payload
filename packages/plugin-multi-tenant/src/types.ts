@@ -1,4 +1,4 @@
-import type { AcceptedLanguages } from '@payloadcms/translations'
+import type { AcceptedLanguages } from '@altenar-payloadcms/translations'
 import type {
   ArrayField,
   CollectionSlug,
@@ -6,7 +6,7 @@ import type {
   RelationshipField,
   SingleRelationshipField,
   TypedUser,
-} from 'payload'
+} from '@altenar/payload'
 
 export type MultiTenantPluginConfig<ConfigTypes = unknown> = {
   /**

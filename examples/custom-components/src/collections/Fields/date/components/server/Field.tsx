@@ -1,7 +1,7 @@
-import type { DateFieldServerComponent } from 'payload'
+import type { DateFieldServerComponent } from '@altenar/payload'
 import type React from 'react'
 
-import { DateTimeField } from '@payloadcms/ui'
+import { DateTimeField } from '@altenar-payloadcms/ui'
 
 export const CustomDateFieldServer: DateFieldServerComponent = ({
   clientField,

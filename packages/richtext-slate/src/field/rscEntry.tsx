@@ -5,10 +5,10 @@ import type {
   FieldPaths,
   RichTextFieldClient,
   ServerComponentProps,
-} from 'payload'
+} from '@altenar/payload'
 
-import { RenderServerComponent } from '@payloadcms/ui/elements/RenderServerComponent'
-import { createClientFields } from 'payload'
+import { RenderServerComponent } from '@altenar-payloadcms/ui/elements/RenderServerComponent'
+import { createClientFields } from '@altenar/payload'
 import React from 'react'
 
 import type { AdapterArguments, RichTextCustomElement, RichTextCustomLeaf } from '../types.js'

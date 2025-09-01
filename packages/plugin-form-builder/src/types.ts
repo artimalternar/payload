@@ -4,7 +4,7 @@ import type {
   CollectionConfig,
   Field,
   TypeWithID,
-} from 'payload'
+} from '@altenar/payload'
 
 export interface BlockConfig {
   block: Block

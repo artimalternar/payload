@@ -1,6 +1,6 @@
-import type { Block, Field } from 'payload'
+import type { Block, Field } from '@altenar/payload'
 
-import { slateEditor } from '@payloadcms/richtext-slate'
+import { slateEditor } from '@altenar-payloadcms/richtext-slate'
 
 import { invertBackground } from '../../fields/invertBackground.js'
 import link from '../../fields/link.js'

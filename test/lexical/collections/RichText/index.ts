@@ -1,4 +1,4 @@
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 import {
   BlocksFeature,
@@ -8,8 +8,8 @@ import {
   LinkFeature,
   TreeViewFeature,
   UploadFeature,
-} from '@payloadcms/richtext-lexical'
-import { slateEditor } from '@payloadcms/richtext-slate'
+} from '@altenar-payloadcms/richtext-lexical'
+import { slateEditor } from '@altenar-payloadcms/richtext-slate'
 
 import { richTextFieldsSlug } from '../../slugs.js'
 import { RelationshipBlock, SelectFieldBlock, TextBlock, UploadAndRichTextBlock } from './blocks.js'

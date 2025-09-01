@@ -1,6 +1,6 @@
 'use client'
 
-import type { ClientCollectionConfig, Column, OrderableEndpointBody } from 'payload'
+import type { ClientCollectionConfig, Column, OrderableEndpointBody } from '@altenar/payload'
 
 import './index.scss'
 

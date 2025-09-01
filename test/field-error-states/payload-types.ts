@@ -13,53 +13,53 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji";
 
 export interface Config {
   auth: {
@@ -67,44 +67,60 @@ export interface Config {
   };
   blocks: {};
   collections: {
-    'error-fields': ErrorField;
+    "error-fields": ErrorField;
     uploads: Upload;
-    'validate-drafts-on': ValidateDraftsOn;
-    'validate-drafts-off': ValidateDraftsOff;
-    'validate-drafts-on-autosave': ValidateDraftsOnAutosave;
-    'prev-value': PrevValue;
-    'prev-value-relation': PrevValueRelation;
+    "validate-drafts-on": ValidateDraftsOn;
+    "validate-drafts-off": ValidateDraftsOff;
+    "validate-drafts-on-autosave": ValidateDraftsOnAutosave;
+    "prev-value": PrevValue;
+    "prev-value-relation": PrevValueRelation;
     users: User;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
-    'error-fields': ErrorFieldsSelect<false> | ErrorFieldsSelect<true>;
+    "error-fields": ErrorFieldsSelect<false> | ErrorFieldsSelect<true>;
     uploads: UploadsSelect<false> | UploadsSelect<true>;
-    'validate-drafts-on': ValidateDraftsOnSelect<false> | ValidateDraftsOnSelect<true>;
-    'validate-drafts-off': ValidateDraftsOffSelect<false> | ValidateDraftsOffSelect<true>;
-    'validate-drafts-on-autosave': ValidateDraftsOnAutosaveSelect<false> | ValidateDraftsOnAutosaveSelect<true>;
-    'prev-value': PrevValueSelect<false> | PrevValueSelect<true>;
-    'prev-value-relation': PrevValueRelationSelect<false> | PrevValueRelationSelect<true>;
+    "validate-drafts-on":
+      | ValidateDraftsOnSelect<false>
+      | ValidateDraftsOnSelect<true>;
+    "validate-drafts-off":
+      | ValidateDraftsOffSelect<false>
+      | ValidateDraftsOffSelect<true>;
+    "validate-drafts-on-autosave":
+      | ValidateDraftsOnAutosaveSelect<false>
+      | ValidateDraftsOnAutosaveSelect<true>;
+    "prev-value": PrevValueSelect<false> | PrevValueSelect<true>;
+    "prev-value-relation":
+      | PrevValueRelationSelect<false>
+      | PrevValueRelationSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
   };
   globals: {
-    'global-validate-drafts-on': GlobalValidateDraftsOn;
+    "global-validate-drafts-on": GlobalValidateDraftsOn;
   };
   globalsSelect: {
-    'global-validate-drafts-on': GlobalValidateDraftsOnSelect<false> | GlobalValidateDraftsOnSelect<true>;
+    "global-validate-drafts-on":
+      | GlobalValidateDraftsOnSelect<false>
+      | GlobalValidateDraftsOnSelect<true>;
   };
   locale: null;
   user: User & {
-    collection: 'users';
+    collection: "users";
   };
   jobs: {
     tasks: unknown;
@@ -173,7 +189,7 @@ export interface ErrorField {
            * @maxItems 2
            */
           point: [number, number];
-          radio: 'mint' | 'dark_gray';
+          radio: "mint" | "dark_gray";
           relationship: string | User;
           richtext: {
             root: {
@@ -183,14 +199,21 @@ export interface ErrorField {
                 version: number;
                 [k: string]: unknown;
               }[];
-              direction: ('ltr' | 'rtl') | null;
-              format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+              direction: ("ltr" | "rtl") | null;
+              format:
+                | "left"
+                | "start"
+                | "center"
+                | "right"
+                | "end"
+                | "justify"
+                | "";
               indent: number;
               version: number;
             };
             [k: string]: unknown;
           };
-          select: 'mint' | 'dark_gray';
+          select: "mint" | "dark_gray";
           upload: string | Upload;
           text: string;
           textarea: string;
@@ -226,7 +249,7 @@ export interface ErrorField {
          * @maxItems 2
          */
         point: [number, number];
-        radio: 'mint' | 'dark_gray';
+        radio: "mint" | "dark_gray";
         relationship: string | User;
         richtext: {
           root: {
@@ -236,14 +259,21 @@ export interface ErrorField {
               version: number;
               [k: string]: unknown;
             }[];
-            direction: ('ltr' | 'rtl') | null;
-            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            direction: ("ltr" | "rtl") | null;
+            format:
+              | "left"
+              | "start"
+              | "center"
+              | "right"
+              | "end"
+              | "justify"
+              | "";
             indent: number;
             version: number;
           };
           [k: string]: unknown;
         };
-        select: 'mint' | 'dark_gray';
+        select: "mint" | "dark_gray";
         upload: string | Upload;
         text: string;
         textarea: string;
@@ -280,7 +310,7 @@ export interface ErrorField {
                * @maxItems 2
                */
               point: [number, number];
-              radio: 'mint' | 'dark_gray';
+              radio: "mint" | "dark_gray";
               relationship: string | User;
               richtext: {
                 root: {
@@ -290,14 +320,21 @@ export interface ErrorField {
                     version: number;
                     [k: string]: unknown;
                   }[];
-                  direction: ('ltr' | 'rtl') | null;
-                  format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+                  direction: ("ltr" | "rtl") | null;
+                  format:
+                    | "left"
+                    | "start"
+                    | "center"
+                    | "right"
+                    | "end"
+                    | "justify"
+                    | "";
                   indent: number;
                   version: number;
                 };
                 [k: string]: unknown;
               };
-              select: 'mint' | 'dark_gray';
+              select: "mint" | "dark_gray";
               upload: string | Upload;
               text: string;
               textarea: string;
@@ -306,7 +343,7 @@ export interface ErrorField {
           | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'block1';
+        blockType: "block1";
       }[]
     | null;
   group: {
@@ -355,8 +392,8 @@ export interface Upload {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -383,7 +420,7 @@ export interface ValidateDraftsOn {
   title: string;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -394,7 +431,7 @@ export interface ValidateDraftsOff {
   title: string;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -405,7 +442,7 @@ export interface ValidateDraftsOnAutosave {
   title: string;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -436,40 +473,40 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'error-fields';
+        relationTo: "error-fields";
         value: string | ErrorField;
       } | null)
     | ({
-        relationTo: 'uploads';
+        relationTo: "uploads";
         value: string | Upload;
       } | null)
     | ({
-        relationTo: 'validate-drafts-on';
+        relationTo: "validate-drafts-on";
         value: string | ValidateDraftsOn;
       } | null)
     | ({
-        relationTo: 'validate-drafts-off';
+        relationTo: "validate-drafts-off";
         value: string | ValidateDraftsOff;
       } | null)
     | ({
-        relationTo: 'validate-drafts-on-autosave';
+        relationTo: "validate-drafts-on-autosave";
         value: string | ValidateDraftsOnAutosave;
       } | null)
     | ({
-        relationTo: 'prev-value';
+        relationTo: "prev-value";
         value: string | PrevValue;
       } | null)
     | ({
-        relationTo: 'prev-value-relation';
+        relationTo: "prev-value-relation";
         value: string | PrevValueRelation;
       } | null)
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   updatedAt: string;
@@ -482,7 +519,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: string;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   key?: string | null;
@@ -763,7 +800,7 @@ export interface GlobalValidateDraftsOn {
   group: {
     title: string;
   };
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
   updatedAt?: string | null;
   createdAt?: string | null;
 }
@@ -790,8 +827,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

@@ -1,8 +1,8 @@
 'use client'
 
-import type { Option, SelectFieldClientComponent } from 'payload'
+import type { Option, SelectFieldClientComponent } from '@altenar/payload'
 
-import { SelectField, useField } from '@payloadcms/ui'
+import { SelectField, useField } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomMultiSelect: SelectFieldClientComponent = (props) => {

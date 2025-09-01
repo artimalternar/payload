@@ -1,7 +1,7 @@
 'use client'
-import type { TypedUser } from 'payload'
+import type { TypedUser } from '@altenar/payload'
 
-import { Button, ConfirmationModal, toast, useModal, useTranslation } from '@payloadcms/ui'
+import { Button, ConfirmationModal, toast, useModal, useTranslation } from '@altenar-payloadcms/ui'
 import * as qs from 'qs-esm'
 import { Fragment, useCallback } from 'react'
 

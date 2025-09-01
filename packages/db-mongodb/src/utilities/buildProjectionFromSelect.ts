@@ -4,14 +4,14 @@ import type {
   SelectIncludeType,
   SelectMode,
   SelectType,
-} from 'payload'
+} from '@altenar/payload'
 
 import {
   deepCopyObjectSimple,
   fieldAffectsData,
   fieldShouldBeLocalized,
   getSelectMode,
-} from 'payload/shared'
+} from '@altenar/payload/shared'
 
 import type { MongooseAdapter } from '../index.js'
 

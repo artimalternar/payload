@@ -1,7 +1,7 @@
 'use client'
-import { Link, useConfig, useTranslation } from '@payloadcms/ui'
-import { formatDate } from '@payloadcms/ui/shared'
-import { formatAdminURL } from 'payload/shared'
+import { Link, useConfig, useTranslation } from '@altenar-payloadcms/ui'
+import { formatDate } from '@altenar-payloadcms/ui/shared'
+import { formatAdminURL } from '@altenar/payload/shared'
 import React from 'react'
 
 export type CreatedAtCellProps = {

@@ -1,6 +1,6 @@
-import type { EmailFieldLabelServerComponent } from 'payload'
+import type { EmailFieldLabelServerComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomEmailFieldLabelServer: EmailFieldLabelServerComponent = ({

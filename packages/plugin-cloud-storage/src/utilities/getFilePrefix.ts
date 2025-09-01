@@ -1,4 +1,4 @@
-import type { CollectionConfig, PayloadRequest, UploadConfig } from 'payload'
+import type { CollectionConfig, PayloadRequest, UploadConfig } from '@altenar/payload'
 
 export async function getFilePrefix({
   clientUploadContext,

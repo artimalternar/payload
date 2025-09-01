@@ -1,8 +1,8 @@
-import type { AdminViewServerProps, DocumentViewServerPropsOnly } from 'payload'
+import type { AdminViewServerProps, DocumentViewServerPropsOnly } from '@altenar/payload'
 
-import { DocumentInfoProvider, EditDepthProvider, HydrateAuthProvider } from '@payloadcms/ui'
-import { RenderServerComponent } from '@payloadcms/ui/elements/RenderServerComponent'
-import { buildFormState } from '@payloadcms/ui/utilities/buildFormState'
+import { DocumentInfoProvider, EditDepthProvider, HydrateAuthProvider } from '@altenar-payloadcms/ui'
+import { RenderServerComponent } from '@altenar-payloadcms/ui/elements/RenderServerComponent'
+import { buildFormState } from '@altenar-payloadcms/ui/utilities/buildFormState'
 import { notFound } from 'next/navigation.js'
 import React from 'react'
 

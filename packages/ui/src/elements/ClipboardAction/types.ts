@@ -1,5 +1,5 @@
-import type { TFunction } from '@payloadcms/translations'
-import type { ClientBlock, ClientField, FormStateWithoutComponents } from 'payload'
+import type { TFunction } from '@altenar-payloadcms/translations'
+import type { ClientBlock, ClientField, FormStateWithoutComponents } from '@altenar/payload'
 
 export type ClipboardCopyBlocksSchema = {
   schemaBlocks: ClientBlock[]

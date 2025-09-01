@@ -1,5 +1,5 @@
-import type { I18n, I18nClient } from '@payloadcms/translations'
-import type { ClientConfig, ClientFieldSchemaMap, FieldSchemaMap, Payload } from 'payload'
+import type { I18n, I18nClient } from '@altenar-payloadcms/translations'
+import type { ClientConfig, ClientFieldSchemaMap, FieldSchemaMap, Payload } from '@altenar/payload'
 
 import { cache } from 'react'
 

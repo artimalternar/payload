@@ -1,4 +1,4 @@
-import type { CollectionBeforeChangeHook, CollectionConfig, FileData, TypeWithID } from 'payload'
+import type { CollectionBeforeChangeHook, CollectionConfig, FileData, TypeWithID } from '@altenar/payload'
 
 import type { GeneratedAdapter } from '../types.js'
 

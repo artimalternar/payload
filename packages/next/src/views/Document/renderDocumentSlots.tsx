@@ -15,10 +15,10 @@ import type {
   StaticDescription,
   ViewDescriptionClientProps,
   ViewDescriptionServerPropsOnly,
-} from 'payload'
+} from '@altenar/payload'
 
-import { ViewDescription } from '@payloadcms/ui'
-import { RenderServerComponent } from '@payloadcms/ui/elements/RenderServerComponent'
+import { ViewDescription } from '@altenar-payloadcms/ui'
+import { RenderServerComponent } from '@altenar-payloadcms/ui/elements/RenderServerComponent'
 
 import { getDocumentPermissions } from './getDocumentPermissions.js'
 

@@ -1,7 +1,7 @@
 /* eslint-disable jest/require-top-level-describe */
 import { existsSync, rmdirSync, rmSync } from 'fs'
 import path from 'path'
-import { buildConfig, getPayload } from 'payload'
+import { buildConfig, getPayload } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 const filename = fileURLToPath(import.meta.url)

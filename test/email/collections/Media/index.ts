@@ -1,6 +1,6 @@
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
-import { getPayload } from 'payload'
+import { getPayload } from '@altenar/payload'
 
 export const mediaSlug = 'media'
 

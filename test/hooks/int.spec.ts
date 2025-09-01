@@ -1,7 +1,7 @@
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
 import path from 'path'
-import { AuthenticationError } from 'payload'
+import { AuthenticationError } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import type { NextRESTClient } from '../helpers/NextRESTClient.js'

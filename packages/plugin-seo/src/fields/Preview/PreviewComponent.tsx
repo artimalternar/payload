@@ -1,6 +1,6 @@
 'use client'
 
-import type { FormField, UIField } from 'payload'
+import type { FormField, UIField } from '@altenar/payload'
 
 import {
   useAllFormFields,
@@ -10,8 +10,8 @@ import {
   useForm,
   useLocale,
   useTranslation,
-} from '@payloadcms/ui'
-import { reduceToSerializableFields } from '@payloadcms/ui/shared'
+} from '@altenar-payloadcms/ui'
+import { reduceToSerializableFields } from '@altenar-payloadcms/ui/shared'
 import React, { useEffect, useState } from 'react'
 
 import type { PluginSEOTranslationKeys, PluginSEOTranslations } from '../../translations/index.js'

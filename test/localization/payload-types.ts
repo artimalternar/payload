@@ -13,53 +13,53 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji";
 
 export interface Config {
   auth: {
@@ -68,71 +68,99 @@ export interface Config {
   blocks: {};
   collections: {
     richText: RichText;
-    'blocks-fields': BlocksField;
-    'nested-arrays': NestedArray;
-    'nested-field-tables': NestedFieldTable;
-    'localized-drafts': LocalizedDraft;
-    'localized-date-fields': LocalizedDateField;
+    "blocks-fields": BlocksField;
+    "nested-arrays": NestedArray;
+    "nested-field-tables": NestedFieldTable;
+    "localized-drafts": LocalizedDraft;
+    "localized-date-fields": LocalizedDateField;
     users: User;
-    'localized-posts': LocalizedPost;
-    'no-localized-fields': NoLocalizedField;
-    'array-fields': ArrayField;
-    'localized-required': LocalizedRequired;
-    'with-localized-relationship': WithLocalizedRelationship;
-    'relationship-localized': RelationshipLocalized;
-    'cannot-create-default-locale': CannotCreateDefaultLocale;
+    "localized-posts": LocalizedPost;
+    "no-localized-fields": NoLocalizedField;
+    "array-fields": ArrayField;
+    "localized-required": LocalizedRequired;
+    "with-localized-relationship": WithLocalizedRelationship;
+    "relationship-localized": RelationshipLocalized;
+    "cannot-create-default-locale": CannotCreateDefaultLocale;
     nested: Nested;
     groups: Group;
     tabs: Tab;
-    'localized-sort': LocalizedSort;
-    'blocks-same-name': BlocksSameName;
-    'localized-within-localized': LocalizedWithinLocalized;
-    'array-with-fallback-fields': ArrayWithFallbackField;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "localized-sort": LocalizedSort;
+    "blocks-same-name": BlocksSameName;
+    "localized-within-localized": LocalizedWithinLocalized;
+    "array-with-fallback-fields": ArrayWithFallbackField;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
     richText: RichTextSelect<false> | RichTextSelect<true>;
-    'blocks-fields': BlocksFieldsSelect<false> | BlocksFieldsSelect<true>;
-    'nested-arrays': NestedArraysSelect<false> | NestedArraysSelect<true>;
-    'nested-field-tables': NestedFieldTablesSelect<false> | NestedFieldTablesSelect<true>;
-    'localized-drafts': LocalizedDraftsSelect<false> | LocalizedDraftsSelect<true>;
-    'localized-date-fields': LocalizedDateFieldsSelect<false> | LocalizedDateFieldsSelect<true>;
+    "blocks-fields": BlocksFieldsSelect<false> | BlocksFieldsSelect<true>;
+    "nested-arrays": NestedArraysSelect<false> | NestedArraysSelect<true>;
+    "nested-field-tables":
+      | NestedFieldTablesSelect<false>
+      | NestedFieldTablesSelect<true>;
+    "localized-drafts":
+      | LocalizedDraftsSelect<false>
+      | LocalizedDraftsSelect<true>;
+    "localized-date-fields":
+      | LocalizedDateFieldsSelect<false>
+      | LocalizedDateFieldsSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
-    'localized-posts': LocalizedPostsSelect<false> | LocalizedPostsSelect<true>;
-    'no-localized-fields': NoLocalizedFieldsSelect<false> | NoLocalizedFieldsSelect<true>;
-    'array-fields': ArrayFieldsSelect<false> | ArrayFieldsSelect<true>;
-    'localized-required': LocalizedRequiredSelect<false> | LocalizedRequiredSelect<true>;
-    'with-localized-relationship': WithLocalizedRelationshipSelect<false> | WithLocalizedRelationshipSelect<true>;
-    'relationship-localized': RelationshipLocalizedSelect<false> | RelationshipLocalizedSelect<true>;
-    'cannot-create-default-locale': CannotCreateDefaultLocaleSelect<false> | CannotCreateDefaultLocaleSelect<true>;
+    "localized-posts": LocalizedPostsSelect<false> | LocalizedPostsSelect<true>;
+    "no-localized-fields":
+      | NoLocalizedFieldsSelect<false>
+      | NoLocalizedFieldsSelect<true>;
+    "array-fields": ArrayFieldsSelect<false> | ArrayFieldsSelect<true>;
+    "localized-required":
+      | LocalizedRequiredSelect<false>
+      | LocalizedRequiredSelect<true>;
+    "with-localized-relationship":
+      | WithLocalizedRelationshipSelect<false>
+      | WithLocalizedRelationshipSelect<true>;
+    "relationship-localized":
+      | RelationshipLocalizedSelect<false>
+      | RelationshipLocalizedSelect<true>;
+    "cannot-create-default-locale":
+      | CannotCreateDefaultLocaleSelect<false>
+      | CannotCreateDefaultLocaleSelect<true>;
     nested: NestedSelect<false> | NestedSelect<true>;
     groups: GroupsSelect<false> | GroupsSelect<true>;
     tabs: TabsSelect<false> | TabsSelect<true>;
-    'localized-sort': LocalizedSortSelect<false> | LocalizedSortSelect<true>;
-    'blocks-same-name': BlocksSameNameSelect<false> | BlocksSameNameSelect<true>;
-    'localized-within-localized': LocalizedWithinLocalizedSelect<false> | LocalizedWithinLocalizedSelect<true>;
-    'array-with-fallback-fields': ArrayWithFallbackFieldsSelect<false> | ArrayWithFallbackFieldsSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "localized-sort": LocalizedSortSelect<false> | LocalizedSortSelect<true>;
+    "blocks-same-name":
+      | BlocksSameNameSelect<false>
+      | BlocksSameNameSelect<true>;
+    "localized-within-localized":
+      | LocalizedWithinLocalizedSelect<false>
+      | LocalizedWithinLocalizedSelect<true>;
+    "array-with-fallback-fields":
+      | ArrayWithFallbackFieldsSelect<false>
+      | ArrayWithFallbackFieldsSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
   };
   globals: {
-    'global-array': GlobalArray;
-    'global-text': GlobalText;
+    "global-array": GlobalArray;
+    "global-text": GlobalText;
   };
   globalsSelect: {
-    'global-array': GlobalArraySelect<false> | GlobalArraySelect<true>;
-    'global-text': GlobalTextSelect<false> | GlobalTextSelect<true>;
+    "global-array": GlobalArraySelect<false> | GlobalArraySelect<true>;
+    "global-text": GlobalTextSelect<false> | GlobalTextSelect<true>;
   };
-  locale: 'xx' | 'en' | 'es' | 'pt' | 'ar' | 'hu';
+  locale: "xx" | "en" | "es" | "pt" | "ar" | "hu";
   user: User & {
-    collection: 'users';
+    collection: "users";
   };
   jobs: {
     tasks: unknown;
@@ -176,8 +204,8 @@ export interface RichText {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -197,7 +225,7 @@ export interface BlocksField {
         text?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'blockInsideTab';
+        blockType: "blockInsideTab";
       }[]
     | null;
   content?:
@@ -207,7 +235,7 @@ export interface BlocksField {
               text?: string | null;
               id?: string | null;
               blockName?: string | null;
-              blockType: 'textBlock';
+              blockType: "textBlock";
             }[]
           | null;
         array?:
@@ -220,12 +248,12 @@ export interface BlocksField {
           | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'blockInsideBlock';
+        blockType: "blockInsideBlock";
       }[]
     | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -243,7 +271,7 @@ export interface NestedArray {
               };
               id?: string | null;
               blockName?: string | null;
-              blockType: 'someBlock';
+              blockType: "someBlock";
             }[]
           | null;
         id?: string | null;
@@ -257,7 +285,7 @@ export interface NestedArray {
     | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -286,17 +314,17 @@ export interface NestedFieldTable {
   array?:
     | {
         relation?: {
-          relationTo: 'localized-posts';
+          relationTo: "localized-posts";
           value: string | LocalizedPost;
         } | null;
         hasManyRelation?: (string | LocalizedPost)[] | null;
         hasManyPolyRelation?:
           | {
-              relationTo: 'localized-posts';
+              relationTo: "localized-posts";
               value: string | LocalizedPost;
             }[]
           | null;
-        select?: ('one' | 'two' | 'three')[] | null;
+        select?: ("one" | "two" | "three")[] | null;
         number?: number[] | null;
         text?: string[] | null;
         id?: string | null;
@@ -307,18 +335,18 @@ export interface NestedFieldTable {
         nestedBlocks?:
           | {
               relation?: {
-                relationTo: 'localized-posts';
+                relationTo: "localized-posts";
                 value: string | LocalizedPost;
               } | null;
               id?: string | null;
               blockName?: string | null;
-              blockType: 'content';
+              blockType: "content";
             }[]
           | null;
         array?:
           | {
               relation?: {
-                relationTo: 'localized-posts';
+                relationTo: "localized-posts";
                 value: string | LocalizedPost;
               } | null;
               id?: string | null;
@@ -326,7 +354,7 @@ export interface NestedFieldTable {
           | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'block';
+        blockType: "block";
       }[]
     | null;
   updatedAt: string;
@@ -341,7 +369,7 @@ export interface LocalizedDraft {
   title?: string | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -353,7 +381,7 @@ export interface LocalizedDateField {
   date?: string | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -441,13 +469,13 @@ export interface LocalizedRequired {
             | null;
           id?: string | null;
           blockName?: string | null;
-          blockType: 'text';
+          blockType: "text";
         }
       | {
           number?: number | null;
           id?: string | null;
           blockName?: string | null;
-          blockType: 'number';
+          blockType: "number";
         }
     )[];
   };
@@ -476,21 +504,21 @@ export interface WithLocalizedRelationship {
   localizedRelationHasManyField?: (string | LocalizedPost)[] | null;
   localizedRelationMultiRelationTo?:
     | ({
-        relationTo: 'localized-posts';
+        relationTo: "localized-posts";
         value: string | LocalizedPost;
       } | null)
     | ({
-        relationTo: 'cannot-create-default-locale';
+        relationTo: "cannot-create-default-locale";
         value: string | CannotCreateDefaultLocale;
       } | null);
   localizedRelationMultiRelationToHasMany?:
     | (
         | {
-            relationTo: 'localized-posts';
+            relationTo: "localized-posts";
             value: string | LocalizedPost;
           }
         | {
-            relationTo: 'cannot-create-default-locale';
+            relationTo: "cannot-create-default-locale";
             value: string | CannotCreateDefaultLocale;
           }
       )[]
@@ -518,21 +546,21 @@ export interface RelationshipLocalized {
   relationshipHasMany?: (string | LocalizedPost)[] | null;
   relationMultiRelationTo?:
     | ({
-        relationTo: 'localized-posts';
+        relationTo: "localized-posts";
         value: string | LocalizedPost;
       } | null)
     | ({
-        relationTo: 'cannot-create-default-locale';
+        relationTo: "cannot-create-default-locale";
         value: string | CannotCreateDefaultLocale;
       } | null);
   relationMultiRelationToHasMany?:
     | (
         | {
-            relationTo: 'localized-posts';
+            relationTo: "localized-posts";
             value: string | LocalizedPost;
           }
         | {
-            relationTo: 'cannot-create-default-locale';
+            relationTo: "cannot-create-default-locale";
             value: string | CannotCreateDefaultLocale;
           }
       )[]
@@ -564,7 +592,7 @@ export interface Nested {
           | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'block';
+        blockType: "block";
       }[]
     | null;
   topLevelArray?:
@@ -610,7 +638,7 @@ export interface Group {
           title?: string | null;
           id?: string | null;
           blockName?: string | null;
-          blockType: 'first';
+          blockType: "first";
         }[]
       | null;
   };
@@ -647,7 +675,7 @@ export interface Tab {
           title?: string | null;
           id?: string | null;
           blockName?: string | null;
-          blockType: 'first';
+          blockType: "first";
         }[]
       | null;
   };
@@ -677,13 +705,13 @@ export interface BlocksSameName {
             title?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'block_first';
+            blockType: "block_first";
           }
         | {
             title?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'block_second';
+            blockType: "block_second";
           }
       )[]
     | null;
@@ -710,7 +738,7 @@ export interface LocalizedWithinLocalized {
         shouldNotBeLocalized?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'myBlock';
+        blockType: "myBlock";
       }[]
     | null;
   myGroup?: {
@@ -746,92 +774,92 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'richText';
+        relationTo: "richText";
         value: string | RichText;
       } | null)
     | ({
-        relationTo: 'blocks-fields';
+        relationTo: "blocks-fields";
         value: string | BlocksField;
       } | null)
     | ({
-        relationTo: 'nested-arrays';
+        relationTo: "nested-arrays";
         value: string | NestedArray;
       } | null)
     | ({
-        relationTo: 'nested-field-tables';
+        relationTo: "nested-field-tables";
         value: string | NestedFieldTable;
       } | null)
     | ({
-        relationTo: 'localized-drafts';
+        relationTo: "localized-drafts";
         value: string | LocalizedDraft;
       } | null)
     | ({
-        relationTo: 'localized-date-fields';
+        relationTo: "localized-date-fields";
         value: string | LocalizedDateField;
       } | null)
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null)
     | ({
-        relationTo: 'localized-posts';
+        relationTo: "localized-posts";
         value: string | LocalizedPost;
       } | null)
     | ({
-        relationTo: 'no-localized-fields';
+        relationTo: "no-localized-fields";
         value: string | NoLocalizedField;
       } | null)
     | ({
-        relationTo: 'array-fields';
+        relationTo: "array-fields";
         value: string | ArrayField;
       } | null)
     | ({
-        relationTo: 'localized-required';
+        relationTo: "localized-required";
         value: string | LocalizedRequired;
       } | null)
     | ({
-        relationTo: 'with-localized-relationship';
+        relationTo: "with-localized-relationship";
         value: string | WithLocalizedRelationship;
       } | null)
     | ({
-        relationTo: 'relationship-localized';
+        relationTo: "relationship-localized";
         value: string | RelationshipLocalized;
       } | null)
     | ({
-        relationTo: 'cannot-create-default-locale';
+        relationTo: "cannot-create-default-locale";
         value: string | CannotCreateDefaultLocale;
       } | null)
     | ({
-        relationTo: 'nested';
+        relationTo: "nested";
         value: string | Nested;
       } | null)
     | ({
-        relationTo: 'groups';
+        relationTo: "groups";
         value: string | Group;
       } | null)
     | ({
-        relationTo: 'tabs';
+        relationTo: "tabs";
         value: string | Tab;
       } | null)
     | ({
-        relationTo: 'localized-sort';
+        relationTo: "localized-sort";
         value: string | LocalizedSort;
       } | null)
     | ({
-        relationTo: 'blocks-same-name';
+        relationTo: "blocks-same-name";
         value: string | BlocksSameName;
       } | null)
     | ({
-        relationTo: 'localized-within-localized';
+        relationTo: "localized-within-localized";
         value: string | LocalizedWithinLocalized;
       } | null)
     | ({
-        relationTo: 'array-with-fallback-fields';
+        relationTo: "array-with-fallback-fields";
         value: string | ArrayWithFallbackField;
       } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   updatedAt: string;
@@ -844,7 +872,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: string;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   key?: string | null;
@@ -1518,8 +1546,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

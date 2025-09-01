@@ -5,7 +5,7 @@ import type {
   ClientField,
   FieldPaths,
   SanitizedFieldPermissions,
-} from 'payload'
+} from '@altenar/payload'
 
 import React from 'react'
 

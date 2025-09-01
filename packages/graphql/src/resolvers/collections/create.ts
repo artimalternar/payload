@@ -4,9 +4,9 @@ import type {
   DataFromCollectionSlug,
   PayloadRequest,
   RequiredDataFromCollectionSlug,
-} from 'payload'
+} from '@altenar/payload'
 
-import { createOperation, isolateObjectProperty } from 'payload'
+import { createOperation, isolateObjectProperty } from '@altenar/payload'
 
 import type { Context } from '../types.js'
 

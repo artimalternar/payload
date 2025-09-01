@@ -1,9 +1,9 @@
 'use client'
 
-import type { CollectionSlug } from 'payload'
+import type { CollectionSlug } from '@altenar/payload'
 
 import { useModal } from '@faceless-ui/modal'
-import { extractID } from 'payload/shared'
+import { extractID } from '@altenar/payload/shared'
 import React, { Fragment } from 'react'
 import { toast } from 'sonner'
 

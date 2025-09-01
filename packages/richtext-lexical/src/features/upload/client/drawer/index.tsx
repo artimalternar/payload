@@ -1,9 +1,9 @@
 'use client'
-import type { ListDrawerProps } from '@payloadcms/ui'
+import type { ListDrawerProps } from '@altenar-payloadcms/ui'
 import type { LexicalEditor } from 'lexical'
 
 import { useLexicalComposerContext } from '@lexical/react/LexicalComposerContext.js'
-import { toast } from '@payloadcms/ui'
+import { toast } from '@altenar-payloadcms/ui'
 import { $getNodeByKey, COMMAND_PRIORITY_EDITOR } from 'lexical'
 import React, { useCallback, useEffect, useState } from 'react'
 

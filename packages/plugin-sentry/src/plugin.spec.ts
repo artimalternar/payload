@@ -1,6 +1,6 @@
-import type { AfterErrorHook, AfterErrorHookArgs, Config, PayloadRequest } from 'payload'
+import type { AfterErrorHook, AfterErrorHookArgs, Config, PayloadRequest } from '@altenar/payload'
 
-import { APIError, defaults } from 'payload'
+import { APIError, defaults } from '@altenar/payload'
 
 import { sentryPlugin } from './index'
 import { randomUUID } from 'crypto'
@@ -13,7 +13,7 @@ const mockSentry = {
   },
 }
 
-describe('@payloadcms/plugin-sentry - unit', () => {
+describe('@altenar-payloadcms/plugin-sentry - unit', () => {
   it('should run the plugin', () => {
     const plugin = sentryPlugin({ Sentry: mockSentry, enabled: true })
     const config = plugin(createConfig())

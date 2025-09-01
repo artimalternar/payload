@@ -1,4 +1,4 @@
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 import { orderableJoinSlug } from '../OrderableJoin/index.js'
 

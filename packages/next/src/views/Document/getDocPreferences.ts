@@ -1,6 +1,6 @@
-import type { DocumentPreferences, Payload, TypedUser } from 'payload'
+import type { DocumentPreferences, Payload, TypedUser } from '@altenar/payload'
 
-import { sanitizeID } from '@payloadcms/ui/shared'
+import { sanitizeID } from '@altenar-payloadcms/ui/shared'
 
 type Args = {
   collectionSlug?: string

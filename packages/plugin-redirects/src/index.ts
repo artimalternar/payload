@@ -1,4 +1,4 @@
-import type { CollectionConfig, Config, Field, SelectField } from 'payload'
+import type { CollectionConfig, Config, Field, SelectField } from '@altenar/payload'
 
 import type { RedirectsPluginConfig } from './types.js'
 

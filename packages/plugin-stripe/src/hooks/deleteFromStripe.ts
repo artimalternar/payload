@@ -1,6 +1,6 @@
-import type { CollectionAfterDeleteHook, CollectionConfig } from 'payload'
+import type { CollectionAfterDeleteHook, CollectionConfig } from '@altenar/payload'
 
-import { APIError } from 'payload'
+import { APIError } from '@altenar/payload'
 import Stripe from 'stripe'
 
 import type { StripePluginConfig } from '../types.js'

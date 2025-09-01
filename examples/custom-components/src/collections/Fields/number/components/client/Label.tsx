@@ -1,7 +1,7 @@
 'use client'
-import type { NumberFieldLabelClientComponent } from 'payload'
+import type { NumberFieldLabelClientComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomNumberFieldLabelClient: NumberFieldLabelClientComponent = ({ field, path }) => {

@@ -1,4 +1,4 @@
-import type { I18nClient } from '@payloadcms/translations'
+import type { I18nClient } from '@altenar-payloadcms/translations'
 import type {
   ClientComponentProps,
   ClientField,
@@ -14,14 +14,14 @@ import type {
   ServerComponentProps,
   StaticLabel,
   ViewTypes,
-} from 'payload'
+} from '@altenar/payload'
 
 import {
   fieldIsHiddenOrDisabled,
   fieldIsID,
   fieldIsPresentationalOnly,
   flattenTopLevelFields,
-} from 'payload/shared'
+} from '@altenar/payload/shared'
 import React from 'react'
 
 import type { SortColumnProps } from '../../../elements/SortColumn/index.js'

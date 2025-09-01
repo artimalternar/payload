@@ -13,53 +13,53 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji";
 /**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "BlockColumns".
@@ -83,45 +83,69 @@ export interface Config {
   };
   blocks: {};
   collections: {
-    'lexical-fully-featured': LexicalFullyFeatured;
-    'lexical-link-feature': LexicalLinkFeature;
-    'lexical-jsx-converter': LexicalJsxConverter;
-    'lexical-fields': LexicalField;
-    'lexical-migrate-fields': LexicalMigrateField;
-    'lexical-localized-fields': LexicalLocalizedField;
+    "lexical-fully-featured": LexicalFullyFeatured;
+    "lexical-link-feature": LexicalLinkFeature;
+    "lexical-jsx-converter": LexicalJsxConverter;
+    "lexical-fields": LexicalField;
+    "lexical-migrate-fields": LexicalMigrateField;
+    "lexical-localized-fields": LexicalLocalizedField;
     lexicalObjectReferenceBug: LexicalObjectReferenceBug;
     LexicalInBlock: LexicalInBlock;
-    'lexical-access-control': LexicalAccessControl;
-    'lexical-relationship-fields': LexicalRelationshipField;
-    'rich-text-fields': RichTextField;
-    'text-fields': TextField;
+    "lexical-access-control": LexicalAccessControl;
+    "lexical-relationship-fields": LexicalRelationshipField;
+    "rich-text-fields": RichTextField;
+    "text-fields": TextField;
     uploads: Upload;
-    'array-fields': ArrayField;
+    "array-fields": ArrayField;
     users: User;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
-    'lexical-fully-featured': LexicalFullyFeaturedSelect<false> | LexicalFullyFeaturedSelect<true>;
-    'lexical-link-feature': LexicalLinkFeatureSelect<false> | LexicalLinkFeatureSelect<true>;
-    'lexical-jsx-converter': LexicalJsxConverterSelect<false> | LexicalJsxConverterSelect<true>;
-    'lexical-fields': LexicalFieldsSelect<false> | LexicalFieldsSelect<true>;
-    'lexical-migrate-fields': LexicalMigrateFieldsSelect<false> | LexicalMigrateFieldsSelect<true>;
-    'lexical-localized-fields': LexicalLocalizedFieldsSelect<false> | LexicalLocalizedFieldsSelect<true>;
-    lexicalObjectReferenceBug: LexicalObjectReferenceBugSelect<false> | LexicalObjectReferenceBugSelect<true>;
+    "lexical-fully-featured":
+      | LexicalFullyFeaturedSelect<false>
+      | LexicalFullyFeaturedSelect<true>;
+    "lexical-link-feature":
+      | LexicalLinkFeatureSelect<false>
+      | LexicalLinkFeatureSelect<true>;
+    "lexical-jsx-converter":
+      | LexicalJsxConverterSelect<false>
+      | LexicalJsxConverterSelect<true>;
+    "lexical-fields": LexicalFieldsSelect<false> | LexicalFieldsSelect<true>;
+    "lexical-migrate-fields":
+      | LexicalMigrateFieldsSelect<false>
+      | LexicalMigrateFieldsSelect<true>;
+    "lexical-localized-fields":
+      | LexicalLocalizedFieldsSelect<false>
+      | LexicalLocalizedFieldsSelect<true>;
+    lexicalObjectReferenceBug:
+      | LexicalObjectReferenceBugSelect<false>
+      | LexicalObjectReferenceBugSelect<true>;
     LexicalInBlock: LexicalInBlockSelect<false> | LexicalInBlockSelect<true>;
-    'lexical-access-control': LexicalAccessControlSelect<false> | LexicalAccessControlSelect<true>;
-    'lexical-relationship-fields': LexicalRelationshipFieldsSelect<false> | LexicalRelationshipFieldsSelect<true>;
-    'rich-text-fields': RichTextFieldsSelect<false> | RichTextFieldsSelect<true>;
-    'text-fields': TextFieldsSelect<false> | TextFieldsSelect<true>;
+    "lexical-access-control":
+      | LexicalAccessControlSelect<false>
+      | LexicalAccessControlSelect<true>;
+    "lexical-relationship-fields":
+      | LexicalRelationshipFieldsSelect<false>
+      | LexicalRelationshipFieldsSelect<true>;
+    "rich-text-fields":
+      | RichTextFieldsSelect<false>
+      | RichTextFieldsSelect<true>;
+    "text-fields": TextFieldsSelect<false> | TextFieldsSelect<true>;
     uploads: UploadsSelect<false> | UploadsSelect<true>;
-    'array-fields': ArrayFieldsSelect<false> | ArrayFieldsSelect<true>;
+    "array-fields": ArrayFieldsSelect<false> | ArrayFieldsSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
@@ -130,11 +154,13 @@ export interface Config {
     tabsWithRichText: TabsWithRichText;
   };
   globalsSelect: {
-    tabsWithRichText: TabsWithRichTextSelect<false> | TabsWithRichTextSelect<true>;
+    tabsWithRichText:
+      | TabsWithRichTextSelect<false>
+      | TabsWithRichTextSelect<true>;
   };
-  locale: 'en' | 'es';
+  locale: "en" | "es";
   user: User & {
-    collection: 'users';
+    collection: "users";
   };
   jobs: {
     tasks: unknown;
@@ -173,8 +199,8 @@ export interface LexicalFullyFeatured {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -197,8 +223,8 @@ export interface LexicalLinkFeature {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -221,8 +247,8 @@ export interface LexicalJsxConverter {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -246,8 +272,8 @@ export interface LexicalField {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -261,8 +287,8 @@ export interface LexicalField {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -276,8 +302,8 @@ export interface LexicalField {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -302,8 +328,8 @@ export interface LexicalMigrateField {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -317,8 +343,8 @@ export interface LexicalMigrateField {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -332,8 +358,8 @@ export interface LexicalMigrateField {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -349,8 +375,8 @@ export interface LexicalMigrateField {
           version: number;
           [k: string]: unknown;
         }[];
-        direction: ('ltr' | 'rtl') | null;
-        format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+        direction: ("ltr" | "rtl") | null;
+        format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
         indent: number;
         version: number;
       };
@@ -368,8 +394,15 @@ export interface LexicalMigrateField {
               version: number;
               [k: string]: unknown;
             }[];
-            direction: ('ltr' | 'rtl') | null;
-            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            direction: ("ltr" | "rtl") | null;
+            format:
+              | "left"
+              | "start"
+              | "center"
+              | "right"
+              | "end"
+              | "justify"
+              | "";
             indent: number;
             version: number;
           };
@@ -400,8 +433,8 @@ export interface LexicalLocalizedField {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -418,8 +451,8 @@ export interface LexicalLocalizedField {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -442,8 +475,8 @@ export interface LexicalObjectReferenceBug {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -457,8 +490,8 @@ export interface LexicalObjectReferenceBug {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -481,8 +514,8 @@ export interface LexicalInBlock {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -498,8 +531,15 @@ export interface LexicalInBlock {
               version: number;
               [k: string]: unknown;
             }[];
-            direction: ('ltr' | 'rtl') | null;
-            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            direction: ("ltr" | "rtl") | null;
+            format:
+              | "left"
+              | "start"
+              | "center"
+              | "right"
+              | "end"
+              | "justify"
+              | "";
             indent: number;
             version: number;
           };
@@ -507,7 +547,7 @@ export interface LexicalInBlock {
         } | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'lexicalInBlock2';
+        blockType: "lexicalInBlock2";
       }[]
     | null;
   updatedAt: string;
@@ -528,8 +568,8 @@ export interface LexicalAccessControl {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -552,8 +592,8 @@ export interface LexicalRelationshipField {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -567,8 +607,8 @@ export interface LexicalRelationshipField {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -592,8 +632,8 @@ export interface RichTextField {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -611,8 +651,8 @@ export interface RichTextField {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -621,7 +661,7 @@ export interface RichTextField {
   /**
    * This select field is rendered here to ensure its options dropdown renders above the rich text toolbar.
    */
-  selectHasMany?: ('one' | 'two' | 'three' | 'four' | 'five' | 'six')[] | null;
+  selectHasMany?: ("one" | "two" | "three" | "four" | "five" | "six")[] | null;
   richText: {
     [k: string]: unknown;
   }[];
@@ -641,7 +681,7 @@ export interface RichTextField {
             text?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'textBlock';
+            blockType: "textBlock";
           }
         | {
             text?:
@@ -651,7 +691,7 @@ export interface RichTextField {
               | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'richTextBlockSlate';
+            blockType: "richTextBlockSlate";
           }
       )[]
     | null;
@@ -704,7 +744,7 @@ export interface TextField {
         texts?: string[] | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'blockWithText';
+        blockType: "blockWithText";
       }[]
     | null;
   updatedAt: string;
@@ -860,68 +900,68 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'lexical-fully-featured';
+        relationTo: "lexical-fully-featured";
         value: string | LexicalFullyFeatured;
       } | null)
     | ({
-        relationTo: 'lexical-link-feature';
+        relationTo: "lexical-link-feature";
         value: string | LexicalLinkFeature;
       } | null)
     | ({
-        relationTo: 'lexical-jsx-converter';
+        relationTo: "lexical-jsx-converter";
         value: string | LexicalJsxConverter;
       } | null)
     | ({
-        relationTo: 'lexical-fields';
+        relationTo: "lexical-fields";
         value: string | LexicalField;
       } | null)
     | ({
-        relationTo: 'lexical-migrate-fields';
+        relationTo: "lexical-migrate-fields";
         value: string | LexicalMigrateField;
       } | null)
     | ({
-        relationTo: 'lexical-localized-fields';
+        relationTo: "lexical-localized-fields";
         value: string | LexicalLocalizedField;
       } | null)
     | ({
-        relationTo: 'lexicalObjectReferenceBug';
+        relationTo: "lexicalObjectReferenceBug";
         value: string | LexicalObjectReferenceBug;
       } | null)
     | ({
-        relationTo: 'LexicalInBlock';
+        relationTo: "LexicalInBlock";
         value: string | LexicalInBlock;
       } | null)
     | ({
-        relationTo: 'lexical-access-control';
+        relationTo: "lexical-access-control";
         value: string | LexicalAccessControl;
       } | null)
     | ({
-        relationTo: 'lexical-relationship-fields';
+        relationTo: "lexical-relationship-fields";
         value: string | LexicalRelationshipField;
       } | null)
     | ({
-        relationTo: 'rich-text-fields';
+        relationTo: "rich-text-fields";
         value: string | RichTextField;
       } | null)
     | ({
-        relationTo: 'text-fields';
+        relationTo: "text-fields";
         value: string | TextField;
       } | null)
     | ({
-        relationTo: 'uploads';
+        relationTo: "uploads";
         value: string | Upload;
       } | null)
     | ({
-        relationTo: 'array-fields';
+        relationTo: "array-fields";
         value: string | ArrayField;
       } | null)
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   updatedAt: string;
@@ -934,7 +974,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: string;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   key?: string | null;
@@ -1355,8 +1395,8 @@ export interface TabsWithRichText {
           version: number;
           [k: string]: unknown;
         }[];
-        direction: ('ltr' | 'rtl') | null;
-        format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+        direction: ("ltr" | "rtl") | null;
+        format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
         indent: number;
         version: number;
       };
@@ -1372,8 +1412,8 @@ export interface TabsWithRichText {
           version: number;
           [k: string]: unknown;
         }[];
-        direction: ('ltr' | 'rtl') | null;
-        format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+        direction: ("ltr" | "rtl") | null;
+        format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
         indent: number;
         version: number;
       };
@@ -1407,10 +1447,10 @@ export interface TabsWithRichTextSelect<T extends boolean = true> {
  * via the `definition` "LexicalBlocksRadioButtonsBlock".
  */
 export interface LexicalBlocksRadioButtonsBlock {
-  radioButtons?: ('option1' | 'option2' | 'option3') | null;
+  radioButtons?: ("option1" | "option2" | "option3") | null;
   id?: string | null;
   blockName?: string | null;
-  blockType: 'radioButtons';
+  blockType: "radioButtons";
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -1425,7 +1465,7 @@ export interface AvatarGroupBlock {
     | null;
   id?: string | null;
   blockName?: string | null;
-  blockType: 'AvatarGroup';
+  blockType: "AvatarGroup";
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -1435,8 +1475,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

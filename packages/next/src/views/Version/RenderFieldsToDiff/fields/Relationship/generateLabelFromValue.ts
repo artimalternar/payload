@@ -1,6 +1,6 @@
-import type { PayloadRequest, RelationshipField, TypeWithID } from 'payload'
+import type { PayloadRequest, RelationshipField, TypeWithID } from '@altenar/payload'
 
-import { fieldAffectsData, fieldIsPresentationalOnly, fieldShouldBeLocalized } from 'payload/shared'
+import { fieldAffectsData, fieldIsPresentationalOnly, fieldShouldBeLocalized } from '@altenar/payload/shared'
 
 import type { PopulatedRelationshipValue } from './index.js'
 

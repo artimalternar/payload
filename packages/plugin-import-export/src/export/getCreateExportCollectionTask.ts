@@ -1,4 +1,4 @@
-import type { Config, TaskConfig, TypedUser } from 'payload'
+import type { Config, TaskConfig, TypedUser } from '@altenar/payload'
 
 import type { ImportExportPluginConfig } from '../types.js'
 import type { CreateExportArgs, Export } from './createExport.js'

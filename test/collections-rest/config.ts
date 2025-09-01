@@ -2,7 +2,7 @@ import { fileURLToPath } from 'node:url'
 import path from 'path'
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
-import { APIError, type CollectionConfig, type Endpoint } from 'payload'
+import { APIError, type CollectionConfig, type Endpoint } from '@altenar/payload'
 
 import { buildConfigWithDefaults } from '../buildConfigWithDefaults.js'
 import { devUser } from '../credentials.js'
@@ -285,7 +285,7 @@ export default buildConfigWithDefaults({
     {
       handler: async ({ payload }) => {
         await payload.sendEmail({
-          from: 'dev@payloadcms.com',
+          from: 'payloadcms-dev@altenar.com',
           html: 'This is a test email.',
           subject: 'Test Email',
           to: devUser.email,

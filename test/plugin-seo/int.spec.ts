@@ -1,7 +1,7 @@
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
 import path from 'path'
-import { getFileByPath } from 'payload'
+import { getFileByPath } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import { initPayloadInt } from '../helpers/initPayloadInt.js'
@@ -13,7 +13,7 @@ const dirname = path.dirname(filename)
 
 let payload: Payload
 
-describe('@payloadcms/plugin-seo', () => {
+describe('@altenar-payloadcms/plugin-seo', () => {
   let page = null
   let mediaDoc = null
 

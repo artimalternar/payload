@@ -1,4 +1,4 @@
-import type { Access } from 'payload'
+import type { Access } from '@altenar/payload'
 
 import type { Tenant, User } from '../../../payload-types'
 

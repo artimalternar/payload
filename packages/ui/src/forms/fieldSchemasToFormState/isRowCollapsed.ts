@@ -1,4 +1,4 @@
-import type { ArrayField, BlocksField, CollapsedPreferences, Row } from 'payload'
+import type { ArrayField, BlocksField, CollapsedPreferences, Row } from '@altenar/payload'
 
 export function isRowCollapsed({
   collapsedPrefs,

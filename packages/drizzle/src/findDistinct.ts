@@ -1,4 +1,4 @@
-import type { FindDistinct, SanitizedCollectionConfig } from 'payload'
+import type { FindDistinct, SanitizedCollectionConfig } from '@altenar/payload'
 
 import toSnakeCase from 'to-snake-case'
 

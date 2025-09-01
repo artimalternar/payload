@@ -18,7 +18,7 @@ The Number Field stores and validates numeric entry and supports additional nume
 To add a Number Field, set the `type` to `number` in your [Field Config](./overview):
 
 ```ts
-import type { Field } from 'payload'
+import type { Field } from '@altenar/payload'
 
 export const MyNumberField: Field = {
   // ...
@@ -59,7 +59,7 @@ _\* An asterisk denotes that a property is required._
 To customize the appearance and behavior of the Number Field in the [Admin Panel](../admin/overview), you can use the `admin` option:
 
 ```ts
-import type { Field } from 'payload'
+import type { Field } from '@altenar/payload'
 
 export const MyNumberField: Field = {
   // ...
@@ -83,7 +83,7 @@ The Number Field inherits all of the default admin options from the base [Field 
 `collections/ExampleCollection.ts`
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const ExampleCollection: CollectionConfig = {
   slug: 'example-collection',
@@ -108,8 +108,8 @@ export const ExampleCollection: CollectionConfig = {
 
 ```tsx
 import type React from 'react'
-import { NumberField } from '@payloadcms/ui'
-import type { NumberFieldServerComponent } from 'payload'
+import { NumberField } from '@altenar-payloadcms/ui'
+import type { NumberFieldServerComponent } from '@altenar/payload'
 
 export const CustomNumberFieldServer: NumberFieldServerComponent = ({
   clientField,
@@ -133,8 +133,8 @@ export const CustomNumberFieldServer: NumberFieldServerComponent = ({
 ```tsx
 'use client'
 import React from 'react'
-import { NumberField } from '@payloadcms/ui'
-import type { NumberFieldClientComponent } from 'payload'
+import { NumberField } from '@altenar-payloadcms/ui'
+import type { NumberFieldClientComponent } from '@altenar/payload'
 
 export const CustomNumberFieldClient: NumberFieldClientComponent = (props) => {
   return <NumberField {...props} />
@@ -147,8 +147,8 @@ export const CustomNumberFieldClient: NumberFieldClientComponent = (props) => {
 
 ```tsx
 import React from 'react'
-import { FieldLabel } from '@payloadcms/ui'
-import type { NumberFieldLabelServerComponent } from 'payload'
+import { FieldLabel } from '@altenar-payloadcms/ui'
+import type { NumberFieldLabelServerComponent } from '@altenar/payload'
 
 export const CustomNumberFieldLabelServer: NumberFieldLabelServerComponent = ({
   clientField,
@@ -169,8 +169,8 @@ export const CustomNumberFieldLabelServer: NumberFieldLabelServerComponent = ({
 ```tsx
 'use client'
 import React from 'react'
-import { FieldLabel } from '@payloadcms/ui'
-import type { NumberFieldLabelClientComponent } from 'payload'
+import { FieldLabel } from '@altenar-payloadcms/ui'
+import type { NumberFieldLabelClientComponent } from '@altenar/payload'
 
 export const CustomNumberFieldLabelClient: NumberFieldLabelClientComponent = ({
   field,

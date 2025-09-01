@@ -1,4 +1,4 @@
-import type { CollectionSlug, Payload } from 'payload'
+import type { CollectionSlug, Payload } from '@altenar/payload'
 
 import fs from 'fs'
 import path from 'path'
@@ -18,7 +18,7 @@ let user: any
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
 
-describe('@payloadcms/plugin-import-export', () => {
+describe('@altenar-payloadcms/plugin-import-export', () => {
   beforeAll(async () => {
     ;({ payload, restClient } = await initPayloadInt(dirname))
     user = await payload.login({

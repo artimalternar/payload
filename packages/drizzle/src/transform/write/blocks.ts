@@ -1,6 +1,6 @@
-import type { FlattenedBlock, FlattenedBlocksField } from 'payload'
+import type { FlattenedBlock, FlattenedBlocksField } from '@altenar/payload'
 
-import { fieldShouldBeLocalized } from 'payload/shared'
+import { fieldShouldBeLocalized } from '@altenar/payload/shared'
 import toSnakeCase from 'to-snake-case'
 
 import type { DrizzleAdapter } from '../../types.js'

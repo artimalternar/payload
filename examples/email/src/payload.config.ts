@@ -1,8 +1,8 @@
-import { mongooseAdapter } from '@payloadcms/db-mongodb'
-import { nodemailerAdapter } from '@payloadcms/email-nodemailer'
-import { lexicalEditor } from '@payloadcms/richtext-lexical'
+import { mongooseAdapter } from '@altenar-payloadcms/db-mongodb'
+import { nodemailerAdapter } from '@altenar-payloadcms/email-nodemailer'
+import { lexicalEditor } from '@altenar-payloadcms/richtext-lexical'
 import path from 'path'
-import { buildConfig } from 'payload'
+import { buildConfig } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import { Newsletter } from './collections/Newsletter'

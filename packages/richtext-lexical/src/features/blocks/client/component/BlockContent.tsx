@@ -1,7 +1,7 @@
 'use client'
-import type { ClientField, FormState } from 'payload'
+import type { ClientField, FormState } from '@altenar/payload'
 
-import { RenderFields, useFormSubmitted } from '@payloadcms/ui'
+import { RenderFields, useFormSubmitted } from '@altenar-payloadcms/ui'
 import React, { createContext, useMemo } from 'react'
 
 type Props = {

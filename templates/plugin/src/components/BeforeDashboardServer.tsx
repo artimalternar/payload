@@ -1,4 +1,4 @@
-import type { ServerComponentProps } from 'payload'
+import type { ServerComponentProps } from '@altenar/payload'
 
 import styles from './BeforeDashboardServer.module.css'
 

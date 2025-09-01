@@ -4,10 +4,10 @@ import type {
   SerializedTableRowNode as _SerializedTableRowNode,
 } from '@lexical/table'
 import type { Spread } from 'lexical'
-import type { Config, Field, FieldSchemaMap } from 'payload'
+import type { Config, Field, FieldSchemaMap } from '@altenar/payload'
 
 import { TableCellNode, TableNode, TableRowNode } from '@lexical/table'
-import { sanitizeFields } from 'payload'
+import { sanitizeFields } from '@altenar/payload'
 
 import { createServerFeature } from '../../../utilities/createServerFeature.js'
 import { convertLexicalNodesToHTML } from '../../converters/lexicalToHtml_deprecated/converter/index.js'
@@ -61,7 +61,7 @@ export const EXPERIMENTAL_TableFeature = createServerFeature({
       validRelationships,
     })
     return {
-      ClientFeature: '@payloadcms/richtext-lexical/client#TableFeatureClient',
+      ClientFeature: '@altenar-payloadcms/richtext-lexical/client#TableFeatureClient',
       generateSchemaMap: () => {
         const schemaMap: FieldSchemaMap = new Map()
 

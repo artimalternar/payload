@@ -1,4 +1,4 @@
-import type { Upsert } from 'payload'
+import type { Upsert } from '@altenar/payload'
 
 import type { DrizzleAdapter } from './types.js'
 

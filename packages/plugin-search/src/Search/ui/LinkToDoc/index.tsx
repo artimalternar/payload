@@ -1,4 +1,4 @@
-import type { UIField } from 'payload'
+import type { UIField } from '@altenar/payload'
 
 import React from 'react'
 

@@ -1,6 +1,6 @@
 'use client'
 
-import type { SaveDraftButtonClientProps } from 'payload'
+import type { SaveDraftButtonClientProps } from '@altenar/payload'
 
 import React, { useCallback, useRef } from 'react'
 

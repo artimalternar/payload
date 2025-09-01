@@ -1,4 +1,4 @@
-import type { CollectionConfig, Field, FieldHook, FieldHookArgs } from 'payload'
+import type { CollectionConfig, Field, FieldHook, FieldHookArgs } from '@altenar/payload'
 
 import { fieldPathsSlug } from '../../shared.js'
 

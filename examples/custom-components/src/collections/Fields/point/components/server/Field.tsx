@@ -1,7 +1,7 @@
-import type { PointFieldServerComponent } from 'payload'
+import type { PointFieldServerComponent } from '@altenar/payload'
 import type React from 'react'
 
-import { PointField } from '@payloadcms/ui'
+import { PointField } from '@altenar-payloadcms/ui'
 
 export const CustomPointFieldServer: PointFieldServerComponent = ({
   clientField,

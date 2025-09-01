@@ -1,5 +1,5 @@
 import type { Media, User } from '@/payload-types'
-import { RequiredDataFromCollectionSlug } from 'payload'
+import { RequiredDataFromCollectionSlug } from '@altenar/payload'
 
 export type PostArgs = {
   heroImage: Media

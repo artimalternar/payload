@@ -1,7 +1,7 @@
-import type { I18nClient, SupportedLanguages } from '@payloadcms/translations'
-import type { ClientConfig, ImportMap, SanitizedConfig } from 'payload'
+import type { I18nClient, SupportedLanguages } from '@altenar-payloadcms/translations'
+import type { ClientConfig, ImportMap, SanitizedConfig } from '@altenar/payload'
 
-import { createClientConfig } from 'payload'
+import { createClientConfig } from '@altenar/payload'
 import { cache } from 'react'
 
 let cachedClientConfigs = global._payload_clientConfigs as Record<

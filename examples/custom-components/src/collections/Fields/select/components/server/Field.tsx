@@ -1,7 +1,7 @@
-import type { SelectFieldServerComponent } from 'payload'
+import type { SelectFieldServerComponent } from '@altenar/payload'
 import type React from 'react'
 
-import { SelectField } from '@payloadcms/ui'
+import { SelectField } from '@altenar-payloadcms/ui'
 
 export const CustomSelectFieldServer: SelectFieldServerComponent = ({
   clientField,

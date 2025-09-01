@@ -1,6 +1,6 @@
-import type { Access, CollectionConfig, Where } from 'payload'
+import type { Access, CollectionConfig, Where } from '@altenar/payload'
 
-import { getUserTenantIDs } from '@payloadcms/plugin-multi-tenant/utilities'
+import { getUserTenantIDs } from '@altenar-payloadcms/plugin-multi-tenant/utilities'
 
 import { menuItemsSlug } from '../shared.js'
 

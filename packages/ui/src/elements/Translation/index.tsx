@@ -1,4 +1,4 @@
-import type { ClientTranslationKeys, TFunction } from '@payloadcms/translations'
+import type { ClientTranslationKeys, TFunction } from '@altenar-payloadcms/translations'
 
 import * as React from 'react'
 

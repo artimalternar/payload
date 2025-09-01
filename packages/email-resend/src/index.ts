@@ -1,6 +1,6 @@
-import type { EmailAdapter, SendEmailOptions } from 'payload'
+import type { EmailAdapter, SendEmailOptions } from '@altenar/payload'
 
-import { APIError } from 'payload'
+import { APIError } from '@altenar/payload'
 
 export type ResendAdapterArgs = {
   apiKey: string

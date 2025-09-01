@@ -5,7 +5,7 @@ import type {
   PayloadRequest,
   TypeWithID,
   UploadCollectionSlug,
-} from 'payload'
+} from '@altenar/payload'
 
 export interface File {
   buffer: Buffer

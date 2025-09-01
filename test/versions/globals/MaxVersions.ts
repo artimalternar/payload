@@ -1,4 +1,4 @@
-import type { GlobalConfig } from 'payload'
+import type { GlobalConfig } from '@altenar/payload'
 
 export const MaxVersions: GlobalConfig = {
   slug: 'max-versions',

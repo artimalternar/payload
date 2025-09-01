@@ -1,7 +1,7 @@
-import type { StaticHandler } from '@payloadcms/plugin-cloud-storage/types'
-import type { CollectionConfig } from 'payload'
+import type { StaticHandler } from '@altenar-payloadcms/plugin-cloud-storage/types'
+import type { CollectionConfig } from '@altenar/payload'
 
-import { getFilePrefix } from '@payloadcms/plugin-cloud-storage/utilities'
+import { getFilePrefix } from '@altenar-payloadcms/plugin-cloud-storage/utilities'
 import { BlobNotFoundError, head } from '@vercel/blob'
 import path from 'path'
 

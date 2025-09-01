@@ -1,6 +1,6 @@
-import type { Collection } from 'payload'
+import type { Collection } from '@altenar/payload'
 
-import { generatePayloadCookie, isolateObjectProperty, refreshOperation } from 'payload'
+import { generatePayloadCookie, isolateObjectProperty, refreshOperation } from '@altenar/payload'
 
 import type { Context } from '../types.js'
 

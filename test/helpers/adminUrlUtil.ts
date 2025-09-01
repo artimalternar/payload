@@ -1,4 +1,4 @@
-import type { Config } from 'payload'
+import type { Config } from '@altenar/payload'
 
 // IMPORTANT: ensure that imports do not contain React components, etc. as this breaks Playwright tests
 // Instead of pointing to the bundled code, which will include React components, use direct import paths

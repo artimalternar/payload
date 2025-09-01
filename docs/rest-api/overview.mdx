@@ -271,7 +271,7 @@ Auth enabled collections are also given the following endpoints:
           credentials: true,
           headers: true,
           body: {
-            email: "dev@payloadcms.com",
+            email: "payloadcms-dev@altenar.com",
             password: "password",
           },
         },
@@ -279,7 +279,7 @@ Auth enabled collections are also given the following endpoints:
           message: "Auth Passed",
           user: {
             id: "644b8453cd20c7857da5a9b0",
-            email: "dev@payloadcms.com",
+            email: "payloadcms-dev@altenar.com",
             _verified: true,
             createdAt: "2023-04-28T08:31:15.788Z",
             updatedAt: "2023-04-28T11:11:03.716Z",
@@ -316,7 +316,7 @@ Auth enabled collections are also given the following endpoints:
           credentials: true,
           headers: true,
           body: {
-            email: "dev@payloadcms.com",
+            email: "payloadcms-dev@altenar.com",
           },
         },
         res: {
@@ -340,7 +340,7 @@ Auth enabled collections are also given the following endpoints:
           refreshedToken: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9",
           exp: 1682689362,
           user: {
-            email: "dev@payloadcms.com",
+            email: "payloadcms-dev@altenar.com",
             id: "644b8453cd20c7857da5a9b0",
             collection: "users",
           },
@@ -377,7 +377,7 @@ Auth enabled collections are also given the following endpoints:
         res: {
           user: {
             id: "644b8453cd20c7857da5a9b0",
-            email: "dev@payloadcms.com",
+            email: "payloadcms-dev@altenar.com",
             _verified: true,
             createdAt: "2023-04-28T08:31:15.788Z",
             updatedAt: "2023-04-28T11:45:23.926Z",
@@ -400,7 +400,7 @@ Auth enabled collections are also given the following endpoints:
           headers: true,
           credentials: true,
           body: {
-            email: "dev@payloadcms.com",
+            email: "payloadcms-dev@altenar.com",
           },
         },
         res: {
@@ -428,7 +428,7 @@ Auth enabled collections are also given the following endpoints:
           token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9",
           user: {
             id: "644baa473ea9538765cc30fc",
-            email: "dev@payloadcms.com",
+            email: "payloadcms-dev@altenar.com",
             _verified: true,
             createdAt: "2023-04-28T11:13:11.569Z",
             updatedAt: "2023-04-28T11:49:23.860Z",
@@ -586,7 +586,7 @@ Each endpoint object needs to have:
 Example:
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 // a collection of 'orders' with an additional route for tracking details, reachable at /api/orders/:id/tracking
 export const Orders: CollectionConfig = {
@@ -667,7 +667,7 @@ Data is not automatically appended to the request. You can read the body data by
 Or you could use our helper function that mutates the request and appends data and file if found.
 
 ```ts
-import { addDataAndFileToRequest } from 'payload'
+import { addDataAndFileToRequest } from '@altenar/payload'
 
 // custom endpoint example
 {
@@ -693,7 +693,7 @@ import { addDataAndFileToRequest } from 'payload'
 The locale and the fallback locale are not automatically appended to custom endpoint requests. If you would like to add them you can use this helper function.
 
 ```ts
-import { addLocalesToRequestFromData } from 'payload'
+import { addLocalesToRequestFromData } from '@altenar/payload'
 
 // custom endpoint example
 {
@@ -712,7 +712,7 @@ import { addLocalesToRequestFromData } from 'payload'
 By default, custom endpoints don't handle CORS headers in responses. The `headersWithCors` function checks the Payload config and sets the appropriate CORS headers in the response accordingly.
 
 ```ts
-import { headersWithCors } from 'payload'
+import { headersWithCors } from '@altenar/payload'
 
 // custom endpoint example
 {

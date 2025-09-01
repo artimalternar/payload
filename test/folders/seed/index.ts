@@ -1,4 +1,4 @@
-import type { Config, Payload } from 'payload'
+import type { Config, Payload } from '@altenar/payload'
 
 import type { FolderInterface, Post } from '../payload-types.js'
 

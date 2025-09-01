@@ -1,6 +1,6 @@
-import type { Collection, PayloadRequest, Where } from 'payload'
+import type { Collection, PayloadRequest, Where } from '@altenar/payload'
 
-import { countOperation, isolateObjectProperty } from 'payload'
+import { countOperation, isolateObjectProperty } from '@altenar/payload'
 
 import type { Context } from '../types.js'
 

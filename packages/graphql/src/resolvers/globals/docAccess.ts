@@ -3,9 +3,9 @@ import type {
   SanitizedCollectionPermission,
   SanitizedGlobalConfig,
   SanitizedGlobalPermission,
-} from 'payload'
+} from '@altenar/payload'
 
-import { docAccessOperationGlobal, isolateObjectProperty } from 'payload'
+import { docAccessOperationGlobal, isolateObjectProperty } from '@altenar/payload'
 
 import type { Context } from '../types.js'
 

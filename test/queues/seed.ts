@@ -1,4 +1,4 @@
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
 import { devUser } from '../credentials.js'
 import { seedDB } from '../helpers/seed.js'

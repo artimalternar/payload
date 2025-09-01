@@ -1,9 +1,9 @@
 'use client'
-import type { ClientUser, SanitizedPermissions, TypedUser } from 'payload'
+import type { ClientUser, SanitizedPermissions, TypedUser } from '@altenar/payload'
 
 import { useModal } from '@faceless-ui/modal'
 import { usePathname, useRouter } from 'next/navigation.js'
-import { formatAdminURL } from 'payload/shared'
+import { formatAdminURL } from '@altenar/payload/shared'
 import * as qs from 'qs-esm'
 import React, { createContext, use, useCallback, useEffect, useState } from 'react'
 import { toast } from 'sonner'

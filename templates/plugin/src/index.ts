@@ -1,4 +1,4 @@
-import type { CollectionSlug, Config } from 'payload'
+import type { CollectionSlug, Config } from '@altenar/payload'
 
 import { customEndpointHandler } from './endpoints/customEndpointHandler.js'
 

@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "description": "Shared constants for Payload internal tooling",
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "type": "module",
   "exports": {
     ".": {

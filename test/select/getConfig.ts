@@ -1,6 +1,6 @@
-import type { Config, GlobalConfig } from 'payload'
+import type { Config, GlobalConfig } from '@altenar/payload'
 
-import { lexicalEditor } from '@payloadcms/richtext-lexical'
+import { lexicalEditor } from '@altenar-payloadcms/richtext-lexical'
 import { fileURLToPath } from 'node:url'
 import path from 'path'
 

@@ -1,7 +1,7 @@
-import type { SanitizedConfig } from 'payload'
+import type { SanitizedConfig } from '@altenar/payload'
 
 import { writeFileSync } from 'fs'
-import payload from 'payload'
+import payload from '@altenar/payload'
 
 import { testFilePath } from './testFilePath.js'
 

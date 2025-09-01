@@ -5,12 +5,12 @@ import type {
   Locator,
   Page,
 } from '@playwright/test'
-import type { Config } from 'payload'
+import type { Config } from '@altenar/payload'
 
-import { formatAdminURL } from '@payloadcms/ui/shared'
+import { formatAdminURL } from '@altenar-payloadcms/ui/shared'
 import { expect } from '@playwright/test'
-import { defaults } from 'payload'
-import { wait } from 'payload/shared'
+import { defaults } from '@altenar/payload'
+import { wait } from '@altenar/payload/shared'
 import shelljs from 'shelljs'
 import { setTimeout } from 'timers/promises'
 

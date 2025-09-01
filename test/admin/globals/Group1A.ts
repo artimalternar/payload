@@ -1,4 +1,4 @@
-import type { GlobalConfig } from 'payload'
+import type { GlobalConfig } from '@altenar/payload'
 
 import { group1GlobalSlug } from '../slugs.js'
 

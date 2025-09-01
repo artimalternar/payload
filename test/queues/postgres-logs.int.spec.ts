@@ -1,4 +1,4 @@
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
 /* eslint-disable jest/require-top-level-describe */
 import assert from 'assert'

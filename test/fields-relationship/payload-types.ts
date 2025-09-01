@@ -13,53 +13,53 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji";
 
 export interface Config {
   auth: {
@@ -67,54 +67,74 @@ export interface Config {
   };
   blocks: {};
   collections: {
-    'fields-relationship': FieldsRelationship;
-    'relation-filter-false': RelationFilterFalse;
-    'relation-filter-true': RelationFilterTrue;
-    'relation-one': RelationOne;
-    'relation-two': RelationTwo;
-    'relation-restricted': RelationRestricted;
-    'relation-with-title': RelationWithTitle;
-    'relation-updated-externally': RelationUpdatedExternally;
-    'collection-1': Collection1;
-    'collection-2': Collection2;
+    "fields-relationship": FieldsRelationship;
+    "relation-filter-false": RelationFilterFalse;
+    "relation-filter-true": RelationFilterTrue;
+    "relation-one": RelationOne;
+    "relation-two": RelationTwo;
+    "relation-restricted": RelationRestricted;
+    "relation-with-title": RelationWithTitle;
+    "relation-updated-externally": RelationUpdatedExternally;
+    "collection-1": Collection1;
+    "collection-2": Collection2;
     videos: Video;
     podcasts: Podcast;
-    'mixed-media': MixedMedia;
-    'versioned-relationship-field': VersionedRelationshipField;
+    "mixed-media": MixedMedia;
+    "versioned-relationship-field": VersionedRelationshipField;
     users: User;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
-    'fields-relationship': FieldsRelationshipSelect<false> | FieldsRelationshipSelect<true>;
-    'relation-filter-false': RelationFilterFalseSelect<false> | RelationFilterFalseSelect<true>;
-    'relation-filter-true': RelationFilterTrueSelect<false> | RelationFilterTrueSelect<true>;
-    'relation-one': RelationOneSelect<false> | RelationOneSelect<true>;
-    'relation-two': RelationTwoSelect<false> | RelationTwoSelect<true>;
-    'relation-restricted': RelationRestrictedSelect<false> | RelationRestrictedSelect<true>;
-    'relation-with-title': RelationWithTitleSelect<false> | RelationWithTitleSelect<true>;
-    'relation-updated-externally': RelationUpdatedExternallySelect<false> | RelationUpdatedExternallySelect<true>;
-    'collection-1': Collection1Select<false> | Collection1Select<true>;
-    'collection-2': Collection2Select<false> | Collection2Select<true>;
+    "fields-relationship":
+      | FieldsRelationshipSelect<false>
+      | FieldsRelationshipSelect<true>;
+    "relation-filter-false":
+      | RelationFilterFalseSelect<false>
+      | RelationFilterFalseSelect<true>;
+    "relation-filter-true":
+      | RelationFilterTrueSelect<false>
+      | RelationFilterTrueSelect<true>;
+    "relation-one": RelationOneSelect<false> | RelationOneSelect<true>;
+    "relation-two": RelationTwoSelect<false> | RelationTwoSelect<true>;
+    "relation-restricted":
+      | RelationRestrictedSelect<false>
+      | RelationRestrictedSelect<true>;
+    "relation-with-title":
+      | RelationWithTitleSelect<false>
+      | RelationWithTitleSelect<true>;
+    "relation-updated-externally":
+      | RelationUpdatedExternallySelect<false>
+      | RelationUpdatedExternallySelect<true>;
+    "collection-1": Collection1Select<false> | Collection1Select<true>;
+    "collection-2": Collection2Select<false> | Collection2Select<true>;
     videos: VideosSelect<false> | VideosSelect<true>;
     podcasts: PodcastsSelect<false> | PodcastsSelect<true>;
-    'mixed-media': MixedMediaSelect<false> | MixedMediaSelect<true>;
-    'versioned-relationship-field': VersionedRelationshipFieldSelect<false> | VersionedRelationshipFieldSelect<true>;
+    "mixed-media": MixedMediaSelect<false> | MixedMediaSelect<true>;
+    "versioned-relationship-field":
+      | VersionedRelationshipFieldSelect<false>
+      | VersionedRelationshipFieldSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
   };
   globals: {};
   globalsSelect: {};
-  locale: 'en';
+  locale: "en";
   user: User & {
-    collection: 'users';
+    collection: "users";
   };
   jobs: {
     tasks: unknown;
@@ -149,21 +169,21 @@ export interface FieldsRelationship {
   relationshipHasMany?: (string | RelationOne)[] | null;
   relationshipMultiple?:
     | ({
-        relationTo: 'relation-one';
+        relationTo: "relation-one";
         value: string | RelationOne;
       } | null)
     | ({
-        relationTo: 'relation-two';
+        relationTo: "relation-two";
         value: string | RelationTwo;
       } | null);
   relationshipHasManyMultiple?:
     | (
         | {
-            relationTo: 'relation-one';
+            relationTo: "relation-one";
             value: string | RelationOne;
           }
         | {
-            relationTo: 'relation-two';
+            relationTo: "relation-two";
             value: string | RelationTwo;
           }
       )[]
@@ -186,19 +206,19 @@ export interface FieldsRelationship {
   relationshipManyFiltered?:
     | (
         | {
-            relationTo: 'relation-with-title';
+            relationTo: "relation-with-title";
             value: string | RelationWithTitle;
           }
         | {
-            relationTo: 'relation-filter-false';
+            relationTo: "relation-filter-false";
             value: string | RelationFilterFalse;
           }
         | {
-            relationTo: 'relation-filter-true';
+            relationTo: "relation-filter-true";
             value: string | RelationFilterTrue;
           }
         | {
-            relationTo: 'relation-one';
+            relationTo: "relation-one";
             value: string | RelationOne;
           }
       )[]
@@ -282,11 +302,11 @@ export interface RelationUpdatedExternally {
   relationToManyHasMany?:
     | (
         | {
-            relationTo: 'collection-1';
+            relationTo: "collection-1";
             value: string | Collection1;
           }
         | {
-            relationTo: 'collection-2';
+            relationTo: "collection-2";
             value: string | Collection2;
           }
       )[]
@@ -343,11 +363,11 @@ export interface MixedMedia {
   relatedMedia?:
     | (
         | {
-            relationTo: 'videos';
+            relationTo: "videos";
             value: number | Video;
           }
         | {
-            relationTo: 'podcasts';
+            relationTo: "podcasts";
             value: number | Podcast;
           }
       )[]
@@ -364,13 +384,13 @@ export interface VersionedRelationshipField {
   title: string;
   relationshipField?:
     | {
-        relationTo: 'collection-1';
+        relationTo: "collection-1";
         value: string | Collection1;
       }[]
     | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -404,68 +424,68 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'fields-relationship';
+        relationTo: "fields-relationship";
         value: string | FieldsRelationship;
       } | null)
     | ({
-        relationTo: 'relation-filter-false';
+        relationTo: "relation-filter-false";
         value: string | RelationFilterFalse;
       } | null)
     | ({
-        relationTo: 'relation-filter-true';
+        relationTo: "relation-filter-true";
         value: string | RelationFilterTrue;
       } | null)
     | ({
-        relationTo: 'relation-one';
+        relationTo: "relation-one";
         value: string | RelationOne;
       } | null)
     | ({
-        relationTo: 'relation-two';
+        relationTo: "relation-two";
         value: string | RelationTwo;
       } | null)
     | ({
-        relationTo: 'relation-restricted';
+        relationTo: "relation-restricted";
         value: string | RelationRestricted;
       } | null)
     | ({
-        relationTo: 'relation-with-title';
+        relationTo: "relation-with-title";
         value: string | RelationWithTitle;
       } | null)
     | ({
-        relationTo: 'relation-updated-externally';
+        relationTo: "relation-updated-externally";
         value: string | RelationUpdatedExternally;
       } | null)
     | ({
-        relationTo: 'collection-1';
+        relationTo: "collection-1";
         value: string | Collection1;
       } | null)
     | ({
-        relationTo: 'collection-2';
+        relationTo: "collection-2";
         value: string | Collection2;
       } | null)
     | ({
-        relationTo: 'videos';
+        relationTo: "videos";
         value: number | Video;
       } | null)
     | ({
-        relationTo: 'podcasts';
+        relationTo: "podcasts";
         value: number | Podcast;
       } | null)
     | ({
-        relationTo: 'mixed-media';
+        relationTo: "mixed-media";
         value: string | MixedMedia;
       } | null)
     | ({
-        relationTo: 'versioned-relationship-field';
+        relationTo: "versioned-relationship-field";
         value: string | VersionedRelationshipField;
       } | null)
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   updatedAt: string;
@@ -478,7 +498,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: string;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   key?: string | null;
@@ -716,8 +736,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

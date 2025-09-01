@@ -1,9 +1,9 @@
-import type { EntityToGroup } from '@payloadcms/ui/shared'
-import type { AdminViewServerProps } from 'payload'
+import type { EntityToGroup } from '@altenar-payloadcms/ui/shared'
+import type { AdminViewServerProps } from '@altenar/payload'
 
-import { HydrateAuthProvider, SetStepNav } from '@payloadcms/ui'
-import { RenderServerComponent } from '@payloadcms/ui/elements/RenderServerComponent'
-import { EntityType, groupNavItems } from '@payloadcms/ui/shared'
+import { HydrateAuthProvider, SetStepNav } from '@altenar-payloadcms/ui'
+import { RenderServerComponent } from '@altenar-payloadcms/ui/elements/RenderServerComponent'
+import { EntityType, groupNavItems } from '@altenar-payloadcms/ui/shared'
 import React, { Fragment } from 'react'
 
 import type { DashboardViewClientProps, DashboardViewServerPropsOnly } from './Default/index.js'

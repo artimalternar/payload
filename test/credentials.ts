@@ -1,5 +1,5 @@
 export const devUser = {
-  email: 'dev@payloadcms.com',
+  email: 'payloadcms-dev@altenar.com',
   password: 'test',
   roles: ['admin'],
 }

@@ -1,4 +1,4 @@
-import type { SanitizedConfig } from 'payload'
+import type { SanitizedConfig } from '@altenar/payload'
 
 import fs from 'fs'
 import { printSchema } from 'graphql'

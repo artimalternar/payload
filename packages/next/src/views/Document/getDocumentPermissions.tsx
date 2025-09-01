@@ -4,13 +4,13 @@ import type {
   SanitizedCollectionConfig,
   SanitizedDocumentPermissions,
   SanitizedGlobalConfig,
-} from 'payload'
+} from '@altenar/payload'
 
 import {
   hasSavePermission as getHasSavePermission,
   isEditing as getIsEditing,
-} from '@payloadcms/ui/shared'
-import { docAccessOperation, docAccessOperationGlobal, logError } from 'payload'
+} from '@altenar-payloadcms/ui/shared'
+import { docAccessOperation, docAccessOperationGlobal, logError } from '@altenar/payload'
 
 export const getDocumentPermissions = async (args: {
   collectionConfig?: SanitizedCollectionConfig

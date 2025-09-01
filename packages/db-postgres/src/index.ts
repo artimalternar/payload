@@ -1,4 +1,4 @@
-import type { DatabaseAdapterObj, Payload } from 'payload'
+import type { DatabaseAdapterObj, Payload } from '@altenar/payload'
 
 import {
   beginTransaction,
@@ -39,7 +39,7 @@ import {
   updateOne,
   updateVersion,
   upsert,
-} from '@payloadcms/drizzle'
+} from '@altenar-payloadcms/drizzle'
 import {
   columnToCodeConverter,
   countDistinct,
@@ -53,9 +53,9 @@ import {
   init,
   insert,
   requireDrizzleKit,
-} from '@payloadcms/drizzle/postgres'
+} from '@altenar-payloadcms/drizzle/postgres'
 import { pgEnum, pgSchema, pgTable } from 'drizzle-orm/pg-core'
-import { createDatabaseAdapter, defaultBeginTransaction } from 'payload'
+import { createDatabaseAdapter, defaultBeginTransaction } from '@altenar/payload'
 import pgDependency from 'pg'
 import { fileURLToPath } from 'url'
 
@@ -194,7 +194,7 @@ export function postgresAdapter(args: Args): DatabaseAdapterObj<PostgresAdapter>
       migrateReset,
       migrateStatus,
       migrationDir,
-      packageName: '@payloadcms/db-postgres',
+      packageName: '@altenar-payloadcms/db-postgres',
       payload,
       queryDrafts,
       rawRelations: {},
@@ -227,6 +227,6 @@ export type {
   GeneratedDatabaseSchema,
   PostgresAdapter,
 } from './types.js'
-export type { MigrateDownArgs, MigrateUpArgs } from '@payloadcms/drizzle/postgres'
-export { geometryColumn } from '@payloadcms/drizzle/postgres'
+export type { MigrateDownArgs, MigrateUpArgs } from '@altenar-payloadcms/drizzle/postgres'
+export { geometryColumn } from '@altenar-payloadcms/drizzle/postgres'
 export { sql } from 'drizzle-orm'

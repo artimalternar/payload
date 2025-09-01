@@ -1,7 +1,7 @@
 'use client'
-import type { JSONFieldLabelClientComponent } from 'payload'
+import type { JSONFieldLabelClientComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomJSONFieldLabelClient: JSONFieldLabelClientComponent = ({ field, path }) => {

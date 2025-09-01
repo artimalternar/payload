@@ -1,6 +1,6 @@
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
-import { createBreadcrumbsField, createParentField } from '@payloadcms/plugin-nested-docs'
+import { createBreadcrumbsField, createParentField } from '@altenar-payloadcms/plugin-nested-docs'
 
 export const Categories: CollectionConfig = {
   access: {

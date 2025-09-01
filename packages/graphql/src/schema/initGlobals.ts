@@ -2,9 +2,9 @@ import { GraphQLBoolean, GraphQLInt, GraphQLNonNull, GraphQLString } from 'graph
 import pluralize from 'pluralize'
 const { singular } = pluralize
 
-import type { Field, GraphQLInfo, SanitizedConfig, SanitizedGlobalConfig } from 'payload'
+import type { Field, GraphQLInfo, SanitizedConfig, SanitizedGlobalConfig } from '@altenar/payload'
 
-import { buildVersionGlobalFields, toWords } from 'payload'
+import { buildVersionGlobalFields, toWords } from '@altenar/payload'
 
 import { docAccessResolver } from '../resolvers/globals/docAccess.js'
 import { findOne } from '../resolvers/globals/findOne.js'

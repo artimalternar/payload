@@ -1,7 +1,7 @@
-import type { CollectionSlug, Where } from 'payload'
+import type { CollectionSlug, Where } from '@altenar/payload'
 
 import config from '@payload-config'
-import { getPayload } from 'payload'
+import { getPayload } from '@altenar/payload'
 
 export const getDoc = async <T>(args: {
   collection: CollectionSlug

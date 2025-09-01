@@ -1,7 +1,7 @@
-import type { Payload, TypedUser, ViewTypes } from 'payload'
+import type { Payload, TypedUser, ViewTypes } from '@altenar/payload'
 
 import { unauthorized } from 'next/navigation.js'
-import { formatAdminURL } from 'payload/shared'
+import { formatAdminURL } from '@altenar/payload/shared'
 
 import type { MultiTenantPluginConfig } from '../types.js'
 

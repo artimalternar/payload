@@ -1,4 +1,4 @@
-import type { PayloadServerReactComponent, SanitizedConfig } from 'payload'
+import type { PayloadServerReactComponent, SanitizedConfig } from '@altenar/payload'
 
 import React from 'react'
 

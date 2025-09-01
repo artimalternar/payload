@@ -29,14 +29,14 @@ import {
   type TextareaField,
   type TextField,
   type UploadField,
-} from 'payload'
+} from '@altenar/payload'
 import {
   fieldAffectsData,
   fieldIsPresentationalOnly,
   fieldIsVirtual,
   fieldShouldBeLocalized,
   tabHasName,
-} from 'payload/shared'
+} from '@altenar/payload/shared'
 
 export type BuildSchemaOptions = {
   allowIDField?: boolean
@@ -145,7 +145,7 @@ export const buildSchema = (args: {
       fields = {
         _id:
           idField.type === 'number'
-            ? payload.db.useBigIntForNumberIDs
+            ? 'useBigIntForNumberIDs' in payload.db ? payload.db.useBigIntForNumberIDs : false
               ? mongoose.Schema.Types.BigInt
               : Number
             : String,
@@ -905,7 +905,7 @@ const getRelationshipValueType = (field: RelationshipField | UploadField, payloa
     }
 
     if (customIDType === 'number') {
-      if (payload.db.useBigIntForNumberIDs) {
+      if ('useBigIntForNumberIDs' in payload.db ? payload.db.useBigIntForNumberIDs : false) {
         return mongoose.Schema.Types.BigInt
       } else {
         return mongoose.Schema.Types.Number

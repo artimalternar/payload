@@ -1,7 +1,7 @@
 import type { CountOptions } from 'mongodb'
-import type { CountGlobalVersions } from 'payload'
+import type { CountGlobalVersions } from '@altenar/payload'
 
-import { buildVersionGlobalFields, flattenWhereToOperators } from 'payload'
+import { buildVersionGlobalFields, flattenWhereToOperators } from '@altenar/payload'
 
 import type { MongooseAdapter } from './index.js'
 

@@ -1,5 +1,5 @@
 import configPromise from '@payload-config'
-import { getPayload } from 'payload'
+import { getPayload } from '@altenar/payload'
 
 export const GET = async (request: Request) => {
   const payload = await getPayload({

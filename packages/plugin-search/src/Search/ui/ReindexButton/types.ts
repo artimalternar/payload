@@ -1,4 +1,4 @@
-import type { CustomComponent, PayloadServerReactComponent } from 'payload'
+import type { CustomComponent, PayloadServerReactComponent } from '@altenar/payload'
 
 import type { CollectionLabels, ResolvedCollectionLabels } from '../../../types.js'
 

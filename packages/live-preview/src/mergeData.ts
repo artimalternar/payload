@@ -1,4 +1,4 @@
-import type { DocumentEvent, FieldSchemaJSON, PaginatedDocs } from 'payload'
+import type { DocumentEvent, FieldSchemaJSON, PaginatedDocs } from '@altenar/payload'
 
 import type { CollectionPopulationRequestHandler, PopulationsByCollection } from './types.js'
 

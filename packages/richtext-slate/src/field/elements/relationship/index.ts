@@ -4,7 +4,7 @@ import { relationshipName } from './shared.js'
 
 export const relationship: RichTextCustomElement = {
   name: relationshipName,
-  Button: '@payloadcms/richtext-slate/client#RelationshipButton',
-  Element: '@payloadcms/richtext-slate/client#RelationshipElement',
-  plugins: ['@payloadcms/richtext-slate/client#WithRelationship'],
+  Button: '@altenar-payloadcms/richtext-slate/client#RelationshipButton',
+  Element: '@altenar-payloadcms/richtext-slate/client#RelationshipElement',
+  plugins: ['@altenar-payloadcms/richtext-slate/client#WithRelationship'],
 }

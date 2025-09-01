@@ -1,4 +1,4 @@
-import type { DayPickerProps, SharedProps, TimePickerProps } from 'payload'
+import type { DayPickerProps, SharedProps, TimePickerProps } from '@altenar/payload'
 
 export type Props = {
   id?: string

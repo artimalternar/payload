@@ -1,5 +1,5 @@
 'use client'
-import type { Locale, SanitizedLocalizationConfig } from 'payload'
+import type { Locale, SanitizedLocalizationConfig } from '@altenar/payload'
 
 export const fieldBaseClass = 'field-type'
 

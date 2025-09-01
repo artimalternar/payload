@@ -1,4 +1,4 @@
-import type { TaskConfig } from 'payload'
+import type { TaskConfig } from '@altenar/payload'
 
 export const EverySecondTask: TaskConfig<'EverySecond'> = {
   schedule: [

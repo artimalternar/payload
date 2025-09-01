@@ -1,4 +1,4 @@
-import type { Payload, PayloadRequest } from 'payload'
+import type { Payload, PayloadRequest } from '@altenar/payload'
 
 import { formsSlug, formSubmissionsSlug, pagesSlug } from '../shared.js'
 

@@ -1,7 +1,7 @@
 'use client'
-import type { RelationshipFieldLabelClientComponent } from 'payload'
+import type { RelationshipFieldLabelClientComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomRelationshipFieldLabelClient: RelationshipFieldLabelClientComponent = ({

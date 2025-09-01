@@ -1,4 +1,4 @@
-import type { Config } from 'payload'
+import type { Config } from '@altenar/payload'
 
 import type { AllowList, PluginOptions } from './types.js'
 

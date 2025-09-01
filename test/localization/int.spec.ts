@@ -1,7 +1,7 @@
-import type { Payload, User, Where } from 'payload'
+import type { Payload, User, Where } from '@altenar/payload'
 
 import path from 'path'
-import { createLocalReq } from 'payload'
+import { createLocalReq } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import type { NextRESTClient } from '../helpers/NextRESTClient.js'
@@ -1026,7 +1026,7 @@ describe('Localization', () => {
 
       it('should allow user to login and retrieve populated localized field', async () => {
         const query = `mutation {
-        loginUser(email: "dev@payloadcms.com", password: "test") {
+        loginUser(email: "payloadcms-dev@altenar.com", password: "test") {
           token
           user {
             relation {

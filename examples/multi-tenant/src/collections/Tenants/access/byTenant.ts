@@ -1,4 +1,4 @@
-import type { Access } from 'payload'
+import type { Access } from '@altenar/payload'
 
 import { isSuperAdmin } from '../../../access/isSuperAdmin'
 

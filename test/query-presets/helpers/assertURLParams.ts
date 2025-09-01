@@ -1,10 +1,10 @@
 import type { Page } from '@playwright/test'
-import type { ColumnPreference, Where } from 'payload'
+import type { ColumnPreference, Where } from '@altenar/payload'
 
-// import { transformColumnsToSearchParams, transformWhereQuery } from 'payload/shared'
+// import { transformColumnsToSearchParams, transformWhereQuery } from '@altenar/payload/shared'
 // import * as qs from 'qs-esm'
 
-import { transformColumnsToSearchParams } from 'payload/shared'
+import { transformColumnsToSearchParams } from '@altenar/payload/shared'
 
 export async function assertURLParams({
   page,

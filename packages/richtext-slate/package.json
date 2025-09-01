@@ -1,19 +1,19 @@
 {
-  "name": "@payloadcms/richtext-slate",
-  "version": "3.53.0",
+  "name": "@altenar-payloadcms/richtext-slate",
+  "version": "3.54.15",
   "description": "The officially supported Slate richtext adapter for Payload",
   "homepage": "https://payloadcms.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/payloadcms/payload.git",
+    "url": "https://github.com/artimalternar/payload",
     "directory": "packages/richtext-slate"
   },
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "maintainers": [
     {
       "name": "Payload",
-      "email": "info@payloadcms.com",
+      "email": "payloadcms@altenar.com",
       "url": "https://payloadcms.com"
     }
   ],
@@ -55,8 +55,8 @@
     "prepublishOnly": "pnpm clean && pnpm turbo build"
   },
   "dependencies": {
-    "@payloadcms/translations": "workspace:*",
-    "@payloadcms/ui": "workspace:*",
+    "@altenar-payloadcms/translations": "workspace:*",
+    "@altenar-payloadcms/ui": "workspace:*",
     "is-hotkey": "0.2.0",
     "slate": "0.91.4",
     "slate-history": "0.86.0",
@@ -64,15 +64,15 @@
     "slate-react": "0.92.0"
   },
   "devDependencies": {
-    "@payloadcms/eslint-config": "workspace:*",
+    "@altenar-payloadcms/eslint-config": "workspace:*",
+    "@altenar/payload": "workspace:*",
     "@types/is-hotkey": "^0.1.10",
     "@types/node": "22.15.30",
     "@types/react": "19.1.8",
-    "@types/react-dom": "19.1.6",
-    "payload": "workspace:*"
+    "@types/react-dom": "19.1.6"
   },
   "peerDependencies": {
-    "payload": "workspace:*",
+    "@altenar/payload": "workspace:*",
     "react": "^19.0.0 || ^19.0.0-rc-65a56d0e-20241020"
   },
   "engines": {
@@ -97,7 +97,7 @@
       }
     },
     "main": "./dist/index.js",
-    "registry": "https://registry.npmjs.org/",
+    "registry": "https://https://artifactory.tech.altenar.net/artifactory/api/npm/npm-virtual-Frontend/",
     "types": "./dist/index.d.ts"
   }
 }

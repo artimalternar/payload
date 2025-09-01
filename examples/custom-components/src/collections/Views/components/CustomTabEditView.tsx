@@ -1,6 +1,6 @@
-import type { ServerSideEditViewProps } from 'payload'
+import type { ServerSideEditViewProps } from '@altenar/payload'
 
-import { Gutter } from '@payloadcms/ui'
+import { Gutter } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomTabEditView: React.FC<ServerSideEditViewProps> = () => {

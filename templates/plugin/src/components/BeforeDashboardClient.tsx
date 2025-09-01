@@ -1,5 +1,5 @@
 'use client'
-import { useConfig } from '@payloadcms/ui'
+import { useConfig } from '@altenar-payloadcms/ui'
 import { useEffect, useState } from 'react'
 
 export const BeforeDashboardClient = () => {

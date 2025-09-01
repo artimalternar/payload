@@ -1,6 +1,6 @@
-import type { Field, RichTextAdapter } from 'payload'
+import type { Field, RichTextAdapter } from '@altenar/payload'
 
-import { traverseFields } from '@payloadcms/ui/utilities/buildFieldSchemaMap/traverseFields'
+import { traverseFields } from '@altenar-payloadcms/ui/utilities/buildFieldSchemaMap/traverseFields'
 
 import type { AdapterArguments, RichTextCustomElement } from './types.js'
 

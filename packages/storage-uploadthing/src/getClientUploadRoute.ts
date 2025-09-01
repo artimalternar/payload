@@ -4,7 +4,7 @@ import {
   type PayloadHandler,
   type PayloadRequest,
   type UploadCollectionSlug,
-} from 'payload'
+} from '@altenar/payload'
 
 type Args = {
   access?: (args: {

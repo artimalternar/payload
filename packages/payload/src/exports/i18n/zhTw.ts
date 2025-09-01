@@ -1,1 +1,1 @@
-export { zhTw } from '@payloadcms/translations/languages/zhTw'
+export { zhTw } from '@altenar-payloadcms/translations/languages/zhTw'

@@ -1,7 +1,7 @@
 import fs from 'fs'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
-import { generateImportMap, type SanitizedConfig } from 'payload'
+import { generateImportMap, type SanitizedConfig } from '@altenar/payload'
 
 import type { allDatabaseAdapters } from './generateDatabaseAdapter.js'
 

@@ -1,4 +1,4 @@
-import type { RequireDrizzleKit } from '@payloadcms/drizzle/types'
+import type { RequireDrizzleKit } from '@altenar-payloadcms/drizzle/types'
 
 import { createRequire } from 'module'
 

@@ -1,19 +1,19 @@
 {
-  "name": "@payloadcms/db-mongodb",
-  "version": "3.53.0",
+  "name": "@altenar-payloadcms/db-mongodb",
+  "version": "3.54.15",
   "description": "The officially supported MongoDB database adapter for Payload",
   "homepage": "https://payloadcms.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/payloadcms/payload.git",
+    "url": "https://github.com/artimalternar/payload",
     "directory": "packages/db-mongodb"
   },
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "maintainers": [
     {
       "name": "Payload",
-      "email": "info@payloadcms.com",
+      "email": "payloadcms@altenar.com",
       "url": "https://payloadcms.com"
     }
   ],
@@ -53,16 +53,16 @@
     "uuid": "10.0.0"
   },
   "devDependencies": {
-    "@payloadcms/eslint-config": "workspace:*",
+    "@altenar-payloadcms/eslint-config": "workspace:*",
+    "@altenar/payload": "workspace:*",
     "@types/mongoose-aggregate-paginate-v2": "1.0.12",
     "@types/prompts": "^2.4.5",
     "@types/uuid": "10.0.0",
     "mongodb": "6.16.0",
-    "mongodb-memory-server": "10.1.4",
-    "payload": "workspace:*"
+    "mongodb-memory-server": "10.1.4"
   },
   "peerDependencies": {
-    "payload": "workspace:*"
+    "@altenar/payload": "workspace:*"
   },
   "publishConfig": {
     "exports": {

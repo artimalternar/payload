@@ -1,4 +1,4 @@
-import type { Config } from 'payload'
+import type { Config } from '@altenar/payload'
 
 import path from 'path'
 import { fileURLToPath } from 'url'

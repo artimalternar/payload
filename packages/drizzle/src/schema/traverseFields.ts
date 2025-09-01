@@ -1,12 +1,12 @@
-import type { FlattenedField } from 'payload'
+import type { FlattenedField } from '@altenar/payload'
 
-import { InvalidConfiguration } from 'payload'
+import { InvalidConfiguration } from '@altenar/payload'
 import {
   fieldAffectsData,
   fieldIsVirtual,
   fieldShouldBeLocalized,
   optionIsObject,
-} from 'payload/shared'
+} from '@altenar/payload/shared'
 import toSnakeCase from 'to-snake-case'
 
 import type {

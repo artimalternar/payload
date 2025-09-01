@@ -118,7 +118,7 @@ export interface BaseDatabaseAdapter {
   /**
    * Full package name of the database adapter
    *
-   * @example @payloadcms/db-postgres
+   * @example @altenar-payloadcms/db-postgrespostgres
    */
   packageName: string
   /**

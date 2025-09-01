@@ -1,11 +1,11 @@
-import type { CheckboxField, CollectionConfig } from 'payload'
+import type { CheckboxField, CollectionConfig } from '@altenar/payload'
 
 import {
   FixedToolbarFeature,
   lexicalEditor,
   LinkFeature,
   TreeViewFeature,
-} from '@payloadcms/richtext-lexical'
+} from '@altenar-payloadcms/richtext-lexical'
 
 import { lexicalLinkFeatureSlug } from '../../slugs.js'
 

@@ -6,7 +6,7 @@ import {
   FormSubmit,
   PasswordField,
   useFormFields,
-} from '@payloadcms/ui'
+} from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const ClientForm: React.FC = () => {

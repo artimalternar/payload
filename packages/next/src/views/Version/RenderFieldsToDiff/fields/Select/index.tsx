@@ -1,9 +1,9 @@
 'use client'
-import type { I18nClient } from '@payloadcms/translations'
-import type { Option, SelectField, SelectFieldDiffClientComponent } from 'payload'
+import type { I18nClient } from '@altenar-payloadcms/translations'
+import type { Option, SelectField, SelectFieldDiffClientComponent } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
-import { FieldDiffContainer, getHTMLDiffComponents, useTranslation } from '@payloadcms/ui'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { FieldDiffContainer, getHTMLDiffComponents, useTranslation } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 import './index.scss'

@@ -6,7 +6,7 @@ import {
   getFieldByPath,
   type SanitizedConfig,
   type Sort,
-} from 'payload'
+} from '@altenar/payload'
 
 import type { MongooseAdapter } from '../index.js'
 

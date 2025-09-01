@@ -1,9 +1,9 @@
 'use client'
 
-import type { TFunction } from '@payloadcms/translations'
-import type { LoginWithUsernameOptions, SanitizedFieldPermissions } from 'payload'
+import type { TFunction } from '@altenar-payloadcms/translations'
+import type { LoginWithUsernameOptions, SanitizedFieldPermissions } from '@altenar/payload'
 
-import { email, getFieldPermissions, username } from 'payload/shared'
+import { email, getFieldPermissions, username } from '@altenar/payload/shared'
 import React from 'react'
 
 import { EmailField } from '../../fields/Email/index.js'

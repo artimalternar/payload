@@ -8,14 +8,14 @@ Lexical Rich Text Editor for [Payload](https://payloadcms.com).
 ## Installation
 
 ```bash
-npm install @payloadcms/richtext-lexical
+npm install @altenar-payloadcms/richtext-lexical
 ```
 
 ## Usage
 
 ```ts
-import { buildConfig } from 'payload'
-import { lexicalEditor } from '@payloadcms/richtext-lexical'
+import { buildConfig } from '@altenar/payload'
+import { lexicalEditor } from '@altenar-payloadcms/richtext-lexical'
 
 export default buildConfig({
   editor: lexicalEditor({}),

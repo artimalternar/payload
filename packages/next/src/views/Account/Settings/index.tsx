@@ -1,7 +1,7 @@
-import type { I18n } from '@payloadcms/translations'
-import type { BasePayload, Config, LanguageOptions, TypedUser } from 'payload'
+import type { I18n } from '@altenar-payloadcms/translations'
+import type { BasePayload, Config, LanguageOptions, TypedUser } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 import { ResetPreferences } from '../ResetPreferences/index.js'

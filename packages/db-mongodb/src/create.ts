@@ -1,4 +1,4 @@
-import type { Create } from 'payload'
+import type { Create } from '@altenar/payload'
 
 import { type CreateOptions, Types } from 'mongoose'
 

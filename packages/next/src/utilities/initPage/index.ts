@@ -1,7 +1,7 @@
-import type { InitPageResult, VisibleEntities } from 'payload'
+import type { InitPageResult, VisibleEntities } from '@altenar/payload'
 
 import { notFound } from 'next/navigation.js'
-import { isEntityHidden } from 'payload'
+import { isEntityHidden } from '@altenar/payload'
 import * as qs from 'qs-esm'
 
 import type { Args } from './types.js'

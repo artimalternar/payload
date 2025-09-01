@@ -1,8 +1,8 @@
-import { payloadCloudPlugin } from '@payloadcms/payload-cloud'
-import { mongooseAdapter } from '@payloadcms/db-mongodb'
-import { lexicalEditor } from '@payloadcms/richtext-lexical'
+import { payloadCloudPlugin } from '@altenar-payloadcms/payload-cloud'
+import { mongooseAdapter } from '@altenar-payloadcms/db-mongodb'
+import { lexicalEditor } from '@altenar-payloadcms/richtext-lexical'
 import path from 'path'
-import { buildConfig } from 'payload'
+import { buildConfig } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 import sharp from 'sharp'
 

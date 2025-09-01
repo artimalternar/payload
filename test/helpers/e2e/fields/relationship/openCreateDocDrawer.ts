@@ -1,6 +1,6 @@
 import type { Page } from 'playwright'
 
-import { wait } from 'payload/shared'
+import { wait } from '@altenar/payload/shared'
 import { expect } from 'playwright/test'
 
 export async function openCreateDocDrawer({

@@ -1,4 +1,4 @@
-import type { GlobalConfig } from 'payload'
+import type { GlobalConfig } from '@altenar/payload'
 
 import { noApiViewGlobalSlug } from '../slugs.js'
 

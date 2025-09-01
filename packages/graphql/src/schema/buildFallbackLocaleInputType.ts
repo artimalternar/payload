@@ -1,4 +1,4 @@
-import type { SanitizedLocalizationConfig } from 'payload'
+import type { SanitizedLocalizationConfig } from '@altenar/payload'
 
 import { GraphQLEnumType } from 'graphql'
 

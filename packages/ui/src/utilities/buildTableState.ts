@@ -9,10 +9,10 @@ import type {
   SanitizedCollectionConfig,
   ServerFunction,
   Where,
-} from 'payload'
+} from '@altenar/payload'
 
-import { APIError, formatErrors } from 'payload'
-import { isNumber } from 'payload/shared'
+import { APIError, formatErrors } from '@altenar/payload'
+import { isNumber } from '@altenar/payload/shared'
 
 import { getClientConfig } from './getClientConfig.js'
 import { renderFilters, renderTable } from './renderTable.js'

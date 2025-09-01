@@ -1,7 +1,7 @@
 import type { Page } from '@playwright/test'
 import type { AdminUrlUtil } from 'helpers/adminUrlUtil.js'
 
-import { wait } from 'payload/shared'
+import { wait } from '@altenar/payload/shared'
 
 export const goToFirstCell = async (page: Page, urlUtil: AdminUrlUtil) => {
   const cellLink = page.locator(`tbody tr:first-child td a`).first()

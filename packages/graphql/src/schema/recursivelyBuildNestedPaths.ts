@@ -1,6 +1,6 @@
-import type { FieldWithSubFields, Tab, TabsField } from 'payload'
+import type { FieldWithSubFields, Tab, TabsField } from '@altenar/payload'
 
-import { fieldAffectsData, fieldIsPresentationalOnly } from 'payload/shared'
+import { fieldAffectsData, fieldIsPresentationalOnly } from '@altenar/payload/shared'
 
 import { fieldToSchemaMap } from './fieldToWhereInputSchemaMap.js'
 

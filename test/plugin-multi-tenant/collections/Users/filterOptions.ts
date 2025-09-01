@@ -1,6 +1,6 @@
-import type { FilterOptions } from 'payload'
+import type { FilterOptions } from '@altenar/payload'
 
-import { getTenantFromCookie } from '@payloadcms/plugin-multi-tenant/utilities'
+import { getTenantFromCookie } from '@altenar-payloadcms/plugin-multi-tenant/utilities'
 
 export const userFilterOptions: FilterOptions = ({ req }) => {
   const selectedTenant = getTenantFromCookie(req.headers, req.payload.db.defaultIDType)

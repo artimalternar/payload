@@ -7,11 +7,11 @@ import type {
   I18nOptions,
   Language,
   TFunction,
-} from '@payloadcms/translations'
+} from '@altenar-payloadcms/translations'
 import type { Locale } from 'date-fns'
-import type { LanguageOptions } from 'payload'
+import type { LanguageOptions } from '@altenar/payload'
 
-import { importDateFNSLocale, t } from '@payloadcms/translations'
+import { importDateFNSLocale, t } from '@altenar-payloadcms/translations'
 import { enUS } from 'date-fns/locale/en-US'
 import { useRouter } from 'next/navigation.js'
 import React, { createContext, use, useEffect, useState } from 'react'

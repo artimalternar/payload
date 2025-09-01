@@ -8,14 +8,14 @@ Official Postgres adapter for [Payload](https://payloadcms.com).
 ## Installation
 
 ```bash
-npm install @payloadcms/db-postgres
+npm install @altenar-payloadcms/db-postgres
 ```
 
 ## Usage
 
 ```ts
-import { buildConfig } from 'payload'
-import { postgresAdapter } from '@payloadcms/db-postgres'
+import { buildConfig } from '@altenar/payload'
+import { postgresAdapter } from '@altenar-payloadcms/db-postgres'
 
 export default buildConfig({
   db: postgresAdapter({

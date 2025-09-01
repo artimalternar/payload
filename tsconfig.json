@@ -10,7 +10,7 @@
       "path": "./packages/admin-bar"
     },
     {
-      "path": "./packages/create-payload-app"
+      "path": "./packages/@altenar/create-payload-app"
     },
     {
       "path": "./packages/db-mongodb"

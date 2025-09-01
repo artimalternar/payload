@@ -4,11 +4,11 @@ import type {
   FlattenedField,
   Payload,
   RelationshipField,
-} from 'payload'
+} from '@altenar/payload'
 
 import { Types } from 'mongoose'
-import { createArrayFromCommaDelineated } from 'payload'
-import { fieldShouldBeLocalized } from 'payload/shared'
+import { createArrayFromCommaDelineated } from '@altenar/payload'
+import { fieldShouldBeLocalized } from '@altenar/payload/shared'
 
 type SanitizeQueryValueArgs = {
   field: FlattenedField

@@ -1,11 +1,11 @@
 'use client'
 
-import type { SelectType, Where } from 'payload'
+import type { SelectType, Where } from '@altenar/payload'
 
 import { useModal } from '@faceless-ui/modal'
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import { useRouter, useSearchParams } from 'next/navigation.js'
-import { combineWhereConstraints, mergeListSearchAndWhere, unflatten } from 'payload/shared'
+import { combineWhereConstraints, mergeListSearchAndWhere, unflatten } from '@altenar/payload/shared'
 import * as qs from 'qs-esm'
 import React, { useCallback, useEffect, useMemo, useState } from 'react'
 

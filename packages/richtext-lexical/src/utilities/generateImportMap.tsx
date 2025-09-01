@@ -1,15 +1,15 @@
-import type { PayloadComponent, RichTextAdapter } from 'payload'
+import type { PayloadComponent, RichTextAdapter } from '@altenar/payload'
 
-import { genImportMapIterateFields } from 'payload'
+import { genImportMapIterateFields } from '@altenar/payload'
 
 import type { ResolvedServerFeatureMap } from '../features/typesServer.js'
 
 export const getGenerateImportMap =
   (args: { resolvedFeatureMap: ResolvedServerFeatureMap }): RichTextAdapter['generateImportMap'] =>
   ({ addToImportMap, baseDir, config, importMap, imports }) => {
-    addToImportMap('@payloadcms/richtext-lexical/rsc#RscEntryLexicalCell')
-    addToImportMap('@payloadcms/richtext-lexical/rsc#RscEntryLexicalField')
-    addToImportMap('@payloadcms/richtext-lexical/rsc#LexicalDiffComponent')
+    addToImportMap('@altenar-payloadcms/richtext-lexical/rsc#RscEntryLexicalCell')
+    addToImportMap('@altenar-payloadcms/richtext-lexical/rsc#RscEntryLexicalField')
+    addToImportMap('@altenar-payloadcms/richtext-lexical/rsc#LexicalDiffComponent')
 
     // iterate just through args.resolvedFeatureMap.values()
     for (const resolvedFeature of args.resolvedFeatureMap.values()) {

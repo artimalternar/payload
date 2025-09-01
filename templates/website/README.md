@@ -37,10 +37,10 @@ Go to Payload Cloud and [clone this template](https://payloadcms.com/new/clone/w
 
 #### Method 2
 
-Use the `create-payload-app` CLI to clone this template directly to your machine:
+Use the `@altenar/create-payload-app` CLI to clone this template directly to your machine:
 
 ```bash
-pnpx create-payload-app my-project -t website
+pnpx @altenar/create-payload-app my-project -t website
 ```
 
 #### Method 3
@@ -188,7 +188,7 @@ Core features:
 
 ### Cache
 
-Although Next.js includes a robust set of caching strategies out of the box, Payload Cloud proxies and caches all files through Cloudflare using the [Official Cloud Plugin](https://www.npmjs.com/package/@payloadcms/payload-cloud). This means that Next.js caching is not needed and is disabled by default. If you are hosting your app outside of Payload Cloud, you can easily reenable the Next.js caching mechanisms by removing the `no-store` directive from all fetch requests in `./src/app/_api` and then removing all instances of `export const dynamic = 'force-dynamic'` from pages files, such as `./src/app/(pages)/[slug]/page.tsx`. For more details, see the official [Next.js Caching Docs](https://nextjs.org/docs/app/building-your-application/caching).
+Although Next.js includes a robust set of caching strategies out of the box, Payload Cloud proxies and caches all files through Cloudflare using the [Official Cloud Plugin](https://www.npmjs.com/package/@altenar-payloadcms/payload-cloud). This means that Next.js caching is not needed and is disabled by default. If you are hosting your app outside of Payload Cloud, you can easily reenable the Next.js caching mechanisms by removing the `no-store` directive from all fetch requests in `./src/app/_api` and then removing all instances of `export const dynamic = 'force-dynamic'` from pages files, such as `./src/app/(pages)/[slug]/page.tsx`. For more details, see the official [Next.js Caching Docs](https://nextjs.org/docs/app/building-your-application/caching).
 
 ## Development
 
@@ -265,12 +265,12 @@ The easiest way to deploy your project is to use [Payload Cloud](https://payload
 This template can also be deployed to Vercel for free. You can get started by choosing the Vercel DB adapter during the setup of the template or by manually installing and configuring it:
 
 ```bash
-pnpm add @payloadcms/db-vercel-postgres
+pnpm add @altenar-payloadcms/db-vercel-postgres
 ```
 
 ```ts
 // payload.config.ts
-import { vercelPostgresAdapter } from '@payloadcms/db-vercel-postgres'
+import { vercelPostgresAdapter } from '@altenar-payloadcms/db-vercel-postgres'
 
 export default buildConfig({
   // ...
@@ -285,12 +285,12 @@ export default buildConfig({
 We also support Vercel's blob storage:
 
 ```bash
-pnpm add @payloadcms/storage-vercel-blob
+pnpm add @altenar-payloadcms/storage-vercel-blob
 ```
 
 ```ts
 // payload.config.ts
-import { vercelBlobStorage } from '@payloadcms/storage-vercel-blob'
+import { vercelBlobStorage } from '@altenar-payloadcms/storage-vercel-blob'
 
 export default buildConfig({
   // ...

@@ -1,14 +1,14 @@
-import type { FieldSchemaJSON, Payload } from 'payload'
+import type { FieldSchemaJSON, Payload } from '@altenar/payload'
 
 import {
   handleMessage,
   type LivePreviewMessageEvent,
   mergeData,
   traverseRichText,
-} from '@payloadcms/live-preview'
+} from '@altenar-payloadcms/live-preview'
 import path from 'path'
-import { createClientConfig, getFileByPath, getLocalI18n } from 'payload'
-import { fieldSchemaToJSON } from 'payload/shared'
+import { createClientConfig, getFileByPath, getLocalI18n } from '@altenar/payload'
+import { fieldSchemaToJSON } from '@altenar/payload/shared'
 import { fileURLToPath } from 'url'
 
 import type { NextRESTClient } from '../helpers/NextRESTClient.js'

@@ -1,11 +1,11 @@
-import type { I18n } from '@payloadcms/translations'
+import type { I18n } from '@altenar-payloadcms/translations'
 import type {
   PaginatedDocs,
   SanitizedCollectionConfig,
   SanitizedConfig,
   SanitizedGlobalConfig,
   TypedUser,
-} from 'payload'
+} from '@altenar/payload'
 
 export type DefaultVersionsViewProps = {
   canAccessAdmin: boolean

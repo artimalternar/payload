@@ -10,7 +10,7 @@ import type {
   SanitizedDocumentPermissions,
   SanitizedGlobalConfig,
   TypedUser,
-} from 'payload'
+} from '@altenar/payload'
 
 import React from 'react'
 
@@ -82,7 +82,7 @@ export type DocumentInfoContext = {
    * via the `useDocumentTitle` hook.
    * @example
    * ```tsx
-   * import { useDocumentTitle } from '@payloadcms/ui'
+   * import { useDocumentTitle } from '@altenar-payloadcms/ui'
    * const { setDocumentTitle } = useDocumentTitle()
    * ```
    */
@@ -98,7 +98,7 @@ export type DocumentInfoContext = {
    * via the `useDocumentTitle` hook.
    * @example
    * ```tsx
-   * import { useDocumentTitle } from '@payloadcms/ui'
+   * import { useDocumentTitle } from '@altenar-payloadcms/ui'
    * const { title } = useDocumentTitle()
    * ```
    */

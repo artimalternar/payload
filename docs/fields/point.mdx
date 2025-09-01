@@ -18,7 +18,7 @@ The Point Field saves a pair of coordinates in the database and assigns an index
 To add a Point Field, set the `type` to `point` in your [Field Config](./overview):
 
 ```ts
-import type { Field } from 'payload'
+import type { Field } from '@altenar/payload'
 
 export const MyPointField: Field = {
   // ...
@@ -58,7 +58,7 @@ _\* An asterisk denotes that a property is required._
 `collections/ExampleCollection.ts`
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const ExampleCollection: CollectionConfig = {
   slug: 'example-collection',
@@ -138,8 +138,8 @@ payload.find({
 
 ```tsx
 import type React from 'react'
-import { PointField } from '@payloadcms/ui'
-import type { PointFieldServerComponent } from 'payload'
+import { PointField } from '@altenar-payloadcms/ui'
+import type { PointFieldServerComponent } from '@altenar/payload'
 
 export const CustomPointFieldServer: PointFieldServerComponent = ({
   clientField,
@@ -163,8 +163,8 @@ export const CustomPointFieldServer: PointFieldServerComponent = ({
 ```tsx
 'use client'
 import React from 'react'
-import { PointField } from '@payloadcms/ui'
-import type { PointFieldClientComponent } from 'payload'
+import { PointField } from '@altenar-payloadcms/ui'
+import type { PointFieldClientComponent } from '@altenar/payload'
 
 export const CustomPointFieldClient: PointFieldClientComponent = (props) => {
   return <PointField {...props} />
@@ -177,8 +177,8 @@ export const CustomPointFieldClient: PointFieldClientComponent = (props) => {
 
 ```tsx
 import React from 'react'
-import { FieldLabel } from '@payloadcms/ui'
-import type { PointFieldLabelServerComponent } from 'payload'
+import { FieldLabel } from '@altenar-payloadcms/ui'
+import type { PointFieldLabelServerComponent } from '@altenar/payload'
 
 export const CustomPointFieldLabelServer: PointFieldLabelServerComponent = ({
   clientField,
@@ -199,8 +199,8 @@ export const CustomPointFieldLabelServer: PointFieldLabelServerComponent = ({
 ```tsx
 'use client'
 import React from 'react'
-import { FieldLabel } from '@payloadcms/ui'
-import type { PointFieldLabelClientComponent } from 'payload'
+import { FieldLabel } from '@altenar-payloadcms/ui'
+import type { PointFieldLabelClientComponent } from '@altenar/payload'
 
 export const CustomPointFieldLabelClient: PointFieldLabelClientComponent = ({
   field,

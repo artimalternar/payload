@@ -24,7 +24,7 @@ The Relationship field is used in a variety of ways, including:
 To add a Relationship Field, set the `type` to `relationship` in your [Field Config](./overview):
 
 ```ts
-import type { Field } from 'payload'
+import type { Field } from '@altenar/payload'
 
 export const MyRelationshipField: Field = {
   // ...
@@ -75,7 +75,7 @@ _\* An asterisk denotes that a property is required._
 To the appearance and behavior of the Relationship Field in the [Admin Panel](../admin/overview), you can use the `admin` option:
 
 ```ts
-import type { Field } from 'payload'
+import type { Field } from '@altenar/payload'
 
 export const MyRelationshipField: Field = {
   // ...
@@ -156,7 +156,7 @@ The `filterOptions` property can either be a `Where` query, or a function return
 ## Example
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const ExampleCollection: CollectionConfig = {
   slug: 'example-collection',
@@ -424,8 +424,8 @@ The path can be deeply nested into 2 or more relationship fields, for example `p
 
 ```tsx
 import type React from 'react'
-import { RelationshipField } from '@payloadcms/ui'
-import type { RelationshipFieldServerComponent } from 'payload'
+import { RelationshipField } from '@altenar-payloadcms/ui'
+import type { RelationshipFieldServerComponent } from '@altenar/payload'
 
 export const CustomRelationshipFieldServer: RelationshipFieldServerComponent =
   ({ clientField, path, schemaPath, permissions }) => {
@@ -445,8 +445,8 @@ export const CustomRelationshipFieldServer: RelationshipFieldServerComponent =
 ```tsx
 'use client'
 import React from 'react'
-import { RelationshipField } from '@payloadcms/ui'
-import type { RelationshipFieldClientComponent } from 'payload'
+import { RelationshipField } from '@altenar-payloadcms/ui'
+import type { RelationshipFieldClientComponent } from '@altenar/payload'
 
 export const CustomRelationshipFieldClient: RelationshipFieldClientComponent = (
   props,
@@ -461,8 +461,8 @@ export const CustomRelationshipFieldClient: RelationshipFieldClientComponent = (
 
 ```tsx
 import React from 'react'
-import { FieldLabel } from '@payloadcms/ui'
-import type { RelationshipFieldLabelServerComponent } from 'payload'
+import { FieldLabel } from '@altenar-payloadcms/ui'
+import type { RelationshipFieldLabelServerComponent } from '@altenar/payload'
 
 export const CustomRelationshipFieldLabelServer: RelationshipFieldLabelServerComponent =
   (clientField, path) => {
@@ -481,8 +481,8 @@ export const CustomRelationshipFieldLabelServer: RelationshipFieldLabelServerCom
 ```tsx
 'use client'
 import React from 'react'
-import { FieldLabel } from '@payloadcms/ui'
-import type { RelationshipFieldLabelClientComponent } from 'payload'
+import { FieldLabel } from '@altenar-payloadcms/ui'
+import type { RelationshipFieldLabelClientComponent } from '@altenar/payload'
 
 export const CustomRelationshipFieldLabelClient: RelationshipFieldLabelClientComponent =
   ({ field, path }) => {

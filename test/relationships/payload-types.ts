@@ -13,53 +13,53 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji";
 
 export interface Config {
   auth: {
@@ -70,69 +70,81 @@ export interface Config {
     posts: Post;
     postsLocalized: PostsLocalized;
     relation: Relation;
-    'strict-access': StrictAccess;
+    "strict-access": StrictAccess;
     chained: Chained;
-    'custom-id': CustomId;
-    'custom-id-number': CustomIdNumber;
+    "custom-id": CustomId;
+    "custom-id-number": CustomIdNumber;
     screenings: Screening;
     movies: Movie;
     directors: Director;
     movieReviews: MovieReview;
-    'polymorphic-relationships': PolymorphicRelationship;
+    "polymorphic-relationships": PolymorphicRelationship;
     tree: Tree;
     pages: Page;
-    'rels-to-pages': RelsToPage;
-    'rels-to-pages-and-custom-text-ids': RelsToPagesAndCustomTextId;
-    'object-writes': ObjectWrite;
-    'deep-nested': DeepNested;
+    "rels-to-pages": RelsToPage;
+    "rels-to-pages-and-custom-text-ids": RelsToPagesAndCustomTextId;
+    "object-writes": ObjectWrite;
+    "deep-nested": DeepNested;
     relations: Relation1;
     items: Item;
     blocks: Block;
     users: User;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {
     items: {
-      relation: 'relations';
+      relation: "relations";
     };
   };
   collectionsSelect: {
     posts: PostsSelect<false> | PostsSelect<true>;
     postsLocalized: PostsLocalizedSelect<false> | PostsLocalizedSelect<true>;
     relation: RelationSelect<false> | RelationSelect<true>;
-    'strict-access': StrictAccessSelect<false> | StrictAccessSelect<true>;
+    "strict-access": StrictAccessSelect<false> | StrictAccessSelect<true>;
     chained: ChainedSelect<false> | ChainedSelect<true>;
-    'custom-id': CustomIdSelect<false> | CustomIdSelect<true>;
-    'custom-id-number': CustomIdNumberSelect<false> | CustomIdNumberSelect<true>;
+    "custom-id": CustomIdSelect<false> | CustomIdSelect<true>;
+    "custom-id-number":
+      | CustomIdNumberSelect<false>
+      | CustomIdNumberSelect<true>;
     screenings: ScreeningsSelect<false> | ScreeningsSelect<true>;
     movies: MoviesSelect<false> | MoviesSelect<true>;
     directors: DirectorsSelect<false> | DirectorsSelect<true>;
     movieReviews: MovieReviewsSelect<false> | MovieReviewsSelect<true>;
-    'polymorphic-relationships': PolymorphicRelationshipsSelect<false> | PolymorphicRelationshipsSelect<true>;
+    "polymorphic-relationships":
+      | PolymorphicRelationshipsSelect<false>
+      | PolymorphicRelationshipsSelect<true>;
     tree: TreeSelect<false> | TreeSelect<true>;
     pages: PagesSelect<false> | PagesSelect<true>;
-    'rels-to-pages': RelsToPagesSelect<false> | RelsToPagesSelect<true>;
-    'rels-to-pages-and-custom-text-ids': RelsToPagesAndCustomTextIdsSelect<false> | RelsToPagesAndCustomTextIdsSelect<true>;
-    'object-writes': ObjectWritesSelect<false> | ObjectWritesSelect<true>;
-    'deep-nested': DeepNestedSelect<false> | DeepNestedSelect<true>;
+    "rels-to-pages": RelsToPagesSelect<false> | RelsToPagesSelect<true>;
+    "rels-to-pages-and-custom-text-ids":
+      | RelsToPagesAndCustomTextIdsSelect<false>
+      | RelsToPagesAndCustomTextIdsSelect<true>;
+    "object-writes": ObjectWritesSelect<false> | ObjectWritesSelect<true>;
+    "deep-nested": DeepNestedSelect<false> | DeepNestedSelect<true>;
     relations: RelationsSelect<false> | RelationsSelect<true>;
     items: ItemsSelect<false> | ItemsSelect<true>;
     blocks: BlocksSelect<false> | BlocksSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
   };
   globals: {};
   globalsSelect: {};
-  locale: 'en' | 'de';
+  locale: "en" | "de";
   user: User & {
-    collection: 'users';
+    collection: "users";
   };
   jobs: {
     tasks: unknown;
@@ -172,7 +184,7 @@ export interface Post {
         relationField?: (string | null) | Relation;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'block';
+        blockType: "block";
       }[]
     | null;
   defaultAccessRelation?: (string | null) | StrictAccess;
@@ -266,13 +278,13 @@ export interface Screening {
 export interface Movie {
   id: string;
   name?: string | null;
-  select?: ('a' | 'b' | 'c')[] | null;
+  select?: ("a" | "b" | "c")[] | null;
   director?: (string | null) | Director;
   array?:
     | {
         director?: (string | Director)[] | null;
         polymorphic?: {
-          relationTo: 'directors';
+          relationTo: "directors";
           value: string | Director;
         } | null;
         id?: string | null;
@@ -280,7 +292,7 @@ export interface Movie {
     | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -304,7 +316,7 @@ export interface MovieReview {
   id: string;
   movieReviewer: string | User;
   likes?: (string | User)[] | null;
-  visibility: 'followers' | 'public';
+  visibility: "followers" | "public";
   updatedAt: string;
   createdAt: string;
 }
@@ -339,22 +351,22 @@ export interface User {
 export interface PolymorphicRelationship {
   id: string;
   polymorphic?: {
-    relationTo: 'movies';
+    relationTo: "movies";
     value: string | Movie;
   } | null;
   polymorphicLocalized?: {
-    relationTo: 'movies';
+    relationTo: "movies";
     value: string | Movie;
   } | null;
   polymorphicMany?:
     | {
-        relationTo: 'movies';
+        relationTo: "movies";
         value: string | Movie;
       }[]
     | null;
   polymorphicManyLocalized?:
     | {
-        relationTo: 'movies';
+        relationTo: "movies";
         value: string | Movie;
       }[]
     | null;
@@ -405,15 +417,15 @@ export interface RelsToPagesAndCustomTextId {
   id: string;
   rel?:
     | ({
-        relationTo: 'pages';
+        relationTo: "pages";
         value: string | Page;
       } | null)
     | ({
-        relationTo: 'custom-id';
+        relationTo: "custom-id";
         value: string | CustomId;
       } | null)
     | ({
-        relationTo: 'custom-id-number';
+        relationTo: "custom-id-number";
         value: number | CustomIdNumber;
       } | null);
   updatedAt: string;
@@ -428,12 +440,12 @@ export interface ObjectWrite {
   one?: (string | null) | Movie;
   many?: (string | Movie)[] | null;
   onePoly?: {
-    relationTo: 'movies';
+    relationTo: "movies";
     value: string | Movie;
   } | null;
   manyPoly?:
     | {
-        relationTo: 'movies';
+        relationTo: "movies";
         value: string | Movie;
       }[]
     | null;
@@ -454,7 +466,7 @@ export interface DeepNested {
           };
           id?: string | null;
           blockName?: string | null;
-          blockType: 'testBlock';
+          blockType: "testBlock";
         }[]
       | null;
   };
@@ -468,7 +480,7 @@ export interface DeepNested {
 export interface Relation1 {
   id: string;
   item?: {
-    relationTo: 'items';
+    relationTo: "items";
     value: string | Item;
   } | null;
   updatedAt: string;
@@ -480,7 +492,7 @@ export interface Relation1 {
  */
 export interface Item {
   id: string;
-  status?: ('completed' | 'failed' | 'pending') | null;
+  status?: ("completed" | "failed" | "pending") | null;
   relation?: {
     docs?: (string | Relation1)[];
     hasNextPage?: boolean;
@@ -500,7 +512,7 @@ export interface Block {
         director?: (string | null) | Director;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'some';
+        blockType: "some";
       }[]
     | null;
   updatedAt: string;
@@ -514,96 +526,96 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'posts';
+        relationTo: "posts";
         value: string | Post;
       } | null)
     | ({
-        relationTo: 'postsLocalized';
+        relationTo: "postsLocalized";
         value: string | PostsLocalized;
       } | null)
     | ({
-        relationTo: 'relation';
+        relationTo: "relation";
         value: string | Relation;
       } | null)
     | ({
-        relationTo: 'strict-access';
+        relationTo: "strict-access";
         value: string | StrictAccess;
       } | null)
     | ({
-        relationTo: 'chained';
+        relationTo: "chained";
         value: string | Chained;
       } | null)
     | ({
-        relationTo: 'custom-id';
+        relationTo: "custom-id";
         value: string | CustomId;
       } | null)
     | ({
-        relationTo: 'custom-id-number';
+        relationTo: "custom-id-number";
         value: number | CustomIdNumber;
       } | null)
     | ({
-        relationTo: 'screenings';
+        relationTo: "screenings";
         value: string | Screening;
       } | null)
     | ({
-        relationTo: 'movies';
+        relationTo: "movies";
         value: string | Movie;
       } | null)
     | ({
-        relationTo: 'directors';
+        relationTo: "directors";
         value: string | Director;
       } | null)
     | ({
-        relationTo: 'movieReviews';
+        relationTo: "movieReviews";
         value: string | MovieReview;
       } | null)
     | ({
-        relationTo: 'polymorphic-relationships';
+        relationTo: "polymorphic-relationships";
         value: string | PolymorphicRelationship;
       } | null)
     | ({
-        relationTo: 'tree';
+        relationTo: "tree";
         value: string | Tree;
       } | null)
     | ({
-        relationTo: 'pages';
+        relationTo: "pages";
         value: string | Page;
       } | null)
     | ({
-        relationTo: 'rels-to-pages';
+        relationTo: "rels-to-pages";
         value: string | RelsToPage;
       } | null)
     | ({
-        relationTo: 'rels-to-pages-and-custom-text-ids';
+        relationTo: "rels-to-pages-and-custom-text-ids";
         value: string | RelsToPagesAndCustomTextId;
       } | null)
     | ({
-        relationTo: 'object-writes';
+        relationTo: "object-writes";
         value: string | ObjectWrite;
       } | null)
     | ({
-        relationTo: 'deep-nested';
+        relationTo: "deep-nested";
         value: string | DeepNested;
       } | null)
     | ({
-        relationTo: 'relations';
+        relationTo: "relations";
         value: string | Relation1;
       } | null)
     | ({
-        relationTo: 'items';
+        relationTo: "items";
         value: string | Item;
       } | null)
     | ({
-        relationTo: 'blocks';
+        relationTo: "blocks";
         value: string | Block;
       } | null)
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   updatedAt: string;
@@ -616,7 +628,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: string;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   key?: string | null;
@@ -978,8 +990,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

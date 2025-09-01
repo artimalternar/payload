@@ -1,6 +1,6 @@
 'use client'
 import type { EditorState, SerializedEditorState } from 'lexical'
-import type { Validate } from 'payload'
+import type { Validate } from '@altenar/payload'
 
 import {
   FieldDescription,
@@ -10,8 +10,8 @@ import {
   useEditDepth,
   useEffectEvent,
   useField,
-} from '@payloadcms/ui'
-import { mergeFieldStyles } from '@payloadcms/ui/shared'
+} from '@altenar-payloadcms/ui'
+import { mergeFieldStyles } from '@altenar-payloadcms/ui/shared'
 import React, { useCallback, useEffect, useMemo, useState } from 'react'
 import { ErrorBoundary } from 'react-error-boundary'
 

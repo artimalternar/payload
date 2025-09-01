@@ -2,7 +2,7 @@ import type { Page } from '@playwright/test'
 
 import { expect, test } from '@playwright/test'
 import path from 'path'
-import { wait } from 'payload/shared'
+import { wait } from '@altenar/payload/shared'
 import { fileURLToPath } from 'url'
 
 import {
@@ -169,7 +169,7 @@ describe('Rich Text', () => {
       await editLinkModal.locator('#field-doc .rs__control').click()
       await page.keyboard.type('dev@')
       await editLinkModal
-        .locator('#field-doc .rs__menu .rs__option:has-text("dev@payloadcms.com")')
+        .locator('#field-doc .rs__menu .rs__option:has-text("payloadcms-dev@altenar.com")')
         .click()
       // await wait(200);
       await editLinkModal.locator('button[type="submit"]').click()

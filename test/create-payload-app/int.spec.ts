@@ -2,7 +2,7 @@
 import type { CompilerOptions } from 'typescript'
 
 import * as CommentJson from 'comment-json'
-import { initNext } from 'create-payload-app/commands'
+import { initNext } from '@altenar/create-payload-app/commands'
 import execa from 'execa'
 import fs from 'fs'
 import fse from 'fs-extra'
@@ -22,10 +22,10 @@ const nextCreateCommands: Partial<Record<'noSrcDir' | 'srcDir', string>> = {
   srcDir: `pnpm create next-app@canary . ${commonNextCreateParams} --src-dir`,
 }
 
-describe('create-payload-app', () => {
+describe('@altenar/create-payload-app', () => {
   beforeAll(() => {
     // Runs copyfiles copy app/(payload) -> dist/app/(payload)
-    shelljs.exec('pnpm build:create-payload-app')
+    shelljs.exec('pnpm build:@altenar/create-payload-app')
   })
 
   describe.each(Object.keys(nextCreateCommands))(`--init-next with %s`, (nextCmdKey) => {
@@ -75,7 +75,7 @@ describe('create-payload-app', () => {
         dbType: 'mongodb',
         packageManager: 'pnpm',
         projectDir,
-        useDistFiles: true, // create-payload-app/dist/template
+        useDistFiles: true, // @altenar/create-payload-app/dist/template
       })
 
       // Will fail because we detect top-level layout.tsx file
@@ -99,7 +99,7 @@ describe('create-payload-app', () => {
         dbType: 'mongodb',
         packageManager: 'pnpm',
         projectDir,
-        useDistFiles: true, // create-payload-app/dist/app/(payload)
+        useDistFiles: true, // @altenar/create-payload-app/dist/app/(payload)
       })
 
       expect(result.success).toEqual(true)
@@ -133,9 +133,9 @@ describe('create-payload-app', () => {
         dependencies: Record<string, string>
       }
       expect(packageJson.dependencies).toMatchObject({
-        '@payloadcms/db-mongodb': expect.any(String),
-        '@payloadcms/next': expect.any(String),
-        '@payloadcms/richtext-lexical': expect.any(String),
+        '@altenar-payloadcms/db-mongodb': expect.any(String),
+        '@altenar-payloadcms/next': expect.any(String),
+        '@altenar-payloadcms/richtext-lexical': expect.any(String),
         payload: expect.any(String),
       })
     })

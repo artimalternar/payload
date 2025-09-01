@@ -1,4 +1,4 @@
-import type { ClientField, SanitizedFieldPermissions } from 'payload'
+import type { ClientField, SanitizedFieldPermissions } from '@altenar/payload'
 
 export type RenderFieldsProps = {
   readonly className?: string

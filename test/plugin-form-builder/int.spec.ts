@@ -1,7 +1,7 @@
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
 import path from 'path'
-import { ValidationError } from 'payload'
+import { ValidationError } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import type { Form } from './payload-types.js'
@@ -17,7 +17,7 @@ let form: Form
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
 
-describe('@payloadcms/plugin-form-builder', () => {
+describe('@altenar-payloadcms/plugin-form-builder', () => {
   beforeAll(async () => {
     ;({ payload } = await initPayloadInt(dirname))
 
@@ -232,7 +232,7 @@ describe('@payloadcms/plugin-form-builder', () => {
       describe('slate serializer', () => {
         it('specific field names', () => {
           const mockName = 'Test Submission'
-          const mockEmail = 'dev@payloadcms.com'
+          const mockEmail = 'payloadcms-dev@altenar.com'
 
           const serializedEmail = serializeSlate(
             [
@@ -259,7 +259,7 @@ describe('@payloadcms/plugin-form-builder', () => {
 
         it('wildcard "{{*}}"', () => {
           const mockName = 'Test Submission'
-          const mockEmail = 'dev@payloadcms.com'
+          const mockEmail = 'payloadcms-dev@altenar.com'
 
           const serializedEmail = serializeSlate(
             [{ text: '{{*}}' }],
@@ -275,7 +275,7 @@ describe('@payloadcms/plugin-form-builder', () => {
 
         it('wildcard with table formatting "{{*:table}}"', () => {
           const mockName = 'Test Submission'
-          const mockEmail = 'dev@payloadcms.com'
+          const mockEmail = 'payloadcms-dev@altenar.com'
 
           const serializedEmail = serializeSlate(
             [{ text: '{{*:table}}' }],
@@ -294,7 +294,7 @@ describe('@payloadcms/plugin-form-builder', () => {
       describe('lexical serializer', () => {
         it('specific field names', async () => {
           const mockName = 'Test Submission'
-          const mockEmail = 'dev@payloadcms.com'
+          const mockEmail = 'payloadcms-dev@altenar.com'
 
           const serializedEmail = await serializeLexical(
             {
@@ -351,7 +351,7 @@ describe('@payloadcms/plugin-form-builder', () => {
 
         it('wildcard "{{*}}"', async () => {
           const mockName = 'Test Submission'
-          const mockEmail = 'dev@payloadcms.com'
+          const mockEmail = 'payloadcms-dev@altenar.com'
 
           const serializedEmail = await serializeLexical(
             {
@@ -395,7 +395,7 @@ describe('@payloadcms/plugin-form-builder', () => {
 
         it('wildcard with table formatting "{{*:table}}"', async () => {
           const mockName = 'Test Submission'
-          const mockEmail = 'dev@payloadcms.com'
+          const mockEmail = 'payloadcms-dev@altenar.com'
 
           const serializedEmail = await serializeLexical(
             {

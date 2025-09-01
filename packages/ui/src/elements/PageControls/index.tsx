@@ -1,6 +1,6 @@
-import type { ClientCollectionConfig, PaginatedDocs } from 'payload'
+import type { ClientCollectionConfig, PaginatedDocs } from '@altenar/payload'
 
-import { isNumber } from 'payload/shared'
+import { isNumber } from '@altenar/payload/shared'
 import React, { Fragment } from 'react'
 
 import type { IListQueryContext } from '../../providers/ListQuery/types.js'

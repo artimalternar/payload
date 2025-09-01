@@ -2,7 +2,7 @@ import type {
   SanitizedCollectionPermission,
   SanitizedDocumentPermissions,
   SanitizedGlobalPermission,
-} from 'payload'
+} from '@altenar/payload'
 
 export const hasSavePermission = (args: {
   /*

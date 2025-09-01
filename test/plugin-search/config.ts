@@ -2,7 +2,7 @@ import { fileURLToPath } from 'node:url'
 import path from 'path'
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
-import { searchPlugin } from '@payloadcms/plugin-search'
+import { searchPlugin } from '@altenar-payloadcms/plugin-search'
 import { randomUUID } from 'node:crypto'
 
 import { buildConfigWithDefaults } from '../buildConfigWithDefaults.js'

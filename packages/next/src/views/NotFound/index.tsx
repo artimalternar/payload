@@ -1,8 +1,8 @@
-import type { I18n } from '@payloadcms/translations'
+import type { I18n } from '@altenar-payloadcms/translations'
 import type { Metadata } from 'next'
-import type { AdminViewServerProps, ImportMap, SanitizedConfig } from 'payload'
+import type { AdminViewServerProps, ImportMap, SanitizedConfig } from '@altenar/payload'
 
-import { formatAdminURL } from 'payload/shared'
+import { formatAdminURL } from '@altenar/payload/shared'
 import React from 'react'
 
 import { DefaultTemplate } from '../../templates/Default/index.js'

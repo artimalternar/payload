@@ -1,4 +1,4 @@
-import type { ClientField, Field, Tab, TabAsFieldClient } from 'payload'
+import type { ClientField, Field, Tab, TabAsFieldClient } from '@altenar/payload'
 
 type Args = {
   field: ClientField | Field | Tab | TabAsFieldClient

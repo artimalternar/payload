@@ -6,14 +6,14 @@ import React from 'react'
 const Link = 'default' in LinkImport ? LinkImport.default : LinkImport
 
 // In your projects, you can import as follows:
-// import { MinimalTemplate } from 'payload/components/templates';
-// import { Button } from 'payload/components/elements';
-// import { useConfig } from 'payload/components/utilities';
+// import { MinimalTemplate } from '@altenar/payload/components/templates';
+// import { Button } from '@altenar/payload/components/elements';
+// import { useConfig } from '@altenar/payload/components/utilities';
 
-import type { AdminViewServerProps } from 'payload'
+import type { AdminViewServerProps } from '@altenar/payload'
 
-import { MinimalTemplate } from '@payloadcms/next/templates'
-import { Button } from '@payloadcms/ui'
+import { MinimalTemplate } from '@altenar-payloadcms/next/templates'
+import { Button } from '@altenar-payloadcms/ui'
 
 import { customViewPath } from '../../../shared.js'
 import './index.scss'

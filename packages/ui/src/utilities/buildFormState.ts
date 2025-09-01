@@ -5,10 +5,10 @@ import type {
   ErrorResult,
   FormState,
   ServerFunction,
-} from 'payload'
+} from '@altenar/payload'
 
-import { formatErrors } from 'payload'
-import { getSelectMode, reduceFieldsToValues } from 'payload/shared'
+import { formatErrors } from '@altenar/payload'
+import { getSelectMode, reduceFieldsToValues } from '@altenar/payload/shared'
 
 import { fieldSchemasToFormState } from '../forms/fieldSchemasToFormState/index.js'
 import { renderField } from '../forms/fieldSchemasToFormState/renderField.js'

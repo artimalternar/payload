@@ -1,9 +1,9 @@
 'use client'
 
-import type { ClientTab } from 'payload'
+import type { ClientTab } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
-import { tabHasName } from 'payload/shared'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { tabHasName } from '@altenar/payload/shared'
 import React, { useState } from 'react'
 
 import { ErrorPill } from '../../../elements/ErrorPill/index.js'

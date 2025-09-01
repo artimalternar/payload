@@ -1,8 +1,8 @@
 'use client'
-import type { ClientCollectionConfig, Data, FormState, JsonObject } from 'payload'
+import type { ClientCollectionConfig, Data, FormState, JsonObject } from '@altenar/payload'
 
 import { useLexicalComposerContext } from '@lexical/react/LexicalComposerContext.js'
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import {
   Button,
   formatDrawerSlug,
@@ -11,9 +11,9 @@ import {
   useEditDepth,
   usePayloadAPI,
   useTranslation,
-} from '@payloadcms/ui'
+} from '@altenar-payloadcms/ui'
 import { $getNodeByKey } from 'lexical'
-import { isImage } from 'payload/shared'
+import { isImage } from '@altenar/payload/shared'
 import React, { useCallback, useId, useReducer, useRef, useState } from 'react'
 
 import type { BaseClientFeatureProps } from '../../../typesClient.js'

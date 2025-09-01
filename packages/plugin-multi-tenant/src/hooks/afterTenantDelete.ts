@@ -3,9 +3,9 @@ import type {
   CollectionConfig,
   JsonObject,
   PaginatedDocs,
-} from 'payload'
+} from '@altenar/payload'
 
-import { generateCookie, mergeHeaders } from 'payload'
+import { generateCookie, mergeHeaders } from '@altenar/payload'
 
 import type { UserWithTenantsField } from '../types.js'
 

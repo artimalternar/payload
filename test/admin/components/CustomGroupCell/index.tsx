@@ -1,6 +1,6 @@
 'use client'
 
-import type { DefaultCellComponentProps } from 'payload'
+import type { DefaultCellComponentProps } from '@altenar/payload'
 
 import React from 'react'
 

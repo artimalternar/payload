@@ -1,4 +1,4 @@
-import { RequiredDataFromCollectionSlug } from 'payload'
+import { RequiredDataFromCollectionSlug } from '@altenar/payload'
 
 export const contactForm: RequiredDataFromCollectionSlug<'forms'> = {
   confirmationMessage: {

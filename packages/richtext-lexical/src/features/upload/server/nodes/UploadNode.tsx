@@ -14,7 +14,7 @@ import type {
   JsonObject,
   TypedUploadCollection,
   UploadCollectionSlug,
-} from 'payload'
+} from '@altenar/payload'
 import type { JSX } from 'react'
 
 import { DecoratorBlockNode } from '@lexical/react/LexicalDecoratorBlockNode.js'

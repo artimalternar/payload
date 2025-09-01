@@ -1,4 +1,4 @@
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 import { roles } from '../../fields/roles.js'
 import { usersSlug } from '../../slugs.js'

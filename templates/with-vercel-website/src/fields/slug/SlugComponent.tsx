@@ -1,8 +1,8 @@
 'use client'
 import React, { useCallback } from 'react'
-import { TextFieldClientProps } from 'payload'
+import { TextFieldClientProps } from '@altenar/payload'
 
-import { useField, Button, TextInput, FieldLabel, useFormFields, useForm } from '@payloadcms/ui'
+import { useField, Button, TextInput, FieldLabel, useFormFields, useForm } from '@altenar-payloadcms/ui'
 
 import { formatSlug } from './formatSlug'
 import './index.scss'

@@ -2,7 +2,7 @@
 import type { JSX } from 'react'
 
 import { ContentEditable } from '@lexical/react/LexicalContentEditable.js'
-import { useTranslation } from '@payloadcms/ui'
+import { useTranslation } from '@altenar-payloadcms/ui'
 import * as React from 'react'
 
 import './ContentEditable.scss'

@@ -1,8 +1,8 @@
-import type { Plugin } from 'payload'
+import type { Plugin } from '@altenar/payload'
 
-import { azureStorage } from '@payloadcms/storage-azure'
-import { gcsStorage } from '@payloadcms/storage-gcs'
-import { s3Storage } from '@payloadcms/storage-s3'
+import { azureStorage } from '@altenar-payloadcms/storage-azure'
+import { gcsStorage } from '@altenar-payloadcms/storage-gcs'
+import { s3Storage } from '@altenar-payloadcms/storage-s3'
 import dotenv from 'dotenv'
 import { fileURLToPath } from 'node:url'
 import path from 'path'

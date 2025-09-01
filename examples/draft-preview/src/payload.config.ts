@@ -1,8 +1,8 @@
-import { mongooseAdapter } from '@payloadcms/db-mongodb'
-import { slateEditor } from '@payloadcms/richtext-slate'
+import { mongooseAdapter } from '@altenar-payloadcms/db-mongodb'
+import { slateEditor } from '@altenar-payloadcms/richtext-slate'
 import { fileURLToPath } from 'node:url'
 import path from 'path'
-import { buildConfig } from 'payload'
+import { buildConfig } from '@altenar/payload'
 
 import { Pages } from './collections/Pages'
 import { Users } from './collections/Users'

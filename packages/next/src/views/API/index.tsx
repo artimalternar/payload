@@ -1,4 +1,4 @@
-import type { DocumentViewServerProps } from 'payload'
+import type { DocumentViewServerProps } from '@altenar/payload'
 
 import React from 'react'
 

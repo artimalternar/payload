@@ -1,7 +1,7 @@
-import type { Field, PayloadRequest, ResolvedFilterOptions } from 'payload'
+import type { Field, PayloadRequest, ResolvedFilterOptions } from '@altenar/payload'
 
-import { resolveFilterOptions } from '@payloadcms/ui/rsc'
-import { fieldHasSubFields, fieldIsHiddenOrDisabled } from 'payload/shared'
+import { resolveFilterOptions } from '@altenar-payloadcms/ui/rsc'
+import { fieldHasSubFields, fieldIsHiddenOrDisabled } from '@altenar/payload/shared'
 
 export const resolveAllFilterOptions = async ({
   fields,

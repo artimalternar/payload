@@ -1,6 +1,6 @@
-import type { SanitizedConfig } from 'payload'
+import type { SanitizedConfig } from '@altenar/payload'
 
-import { accessOperation, isolateObjectProperty } from 'payload'
+import { accessOperation, isolateObjectProperty } from '@altenar/payload'
 
 import type { Context } from '../types.js'
 

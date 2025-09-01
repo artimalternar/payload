@@ -7,10 +7,10 @@ import type {
   SelectType,
   TabAsField,
   TypedUser,
-} from 'payload'
+} from '@altenar/payload'
 
-import { getBlockSelect, getDefaultValue, stripUnselectedFields } from 'payload'
-import { fieldAffectsData, tabHasName } from 'payload/shared'
+import { getBlockSelect, getDefaultValue, stripUnselectedFields } from '@altenar/payload'
+import { fieldAffectsData, tabHasName } from '@altenar/payload/shared'
 
 import { iterateFields } from './iterateFields.js'
 

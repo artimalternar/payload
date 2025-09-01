@@ -1,5 +1,5 @@
 import { getFieldsForRowComparison } from './getFieldsForRowComparison'
-import type { ArrayFieldClient, BlocksFieldClient, ClientField } from 'payload'
+import type { ArrayFieldClient, BlocksFieldClient, ClientField } from '@altenar/payload'
 
 describe('getFieldsForRowComparison', () => {
   describe('array fields', () => {

@@ -1,4 +1,4 @@
-import type { ArrayField } from 'payload'
+import type { ArrayField } from '@altenar/payload'
 
 export const getArrayRelationName = ({
   field,

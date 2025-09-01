@@ -4,12 +4,12 @@ import type {
   SanitizedCollectionPermission,
   SanitizedGlobalPermission,
   TypeWithVersion,
-} from 'payload'
+} from '@altenar/payload'
 
-import { formatDate } from '@payloadcms/ui/shared'
-import { getClientConfig } from '@payloadcms/ui/utilities/getClientConfig'
-import { getClientSchemaMap } from '@payloadcms/ui/utilities/getClientSchemaMap'
-import { getSchemaMap } from '@payloadcms/ui/utilities/getSchemaMap'
+import { formatDate } from '@altenar-payloadcms/ui/shared'
+import { getClientConfig } from '@altenar-payloadcms/ui/utilities/getClientConfig'
+import { getClientSchemaMap } from '@altenar-payloadcms/ui/utilities/getClientSchemaMap'
+import { getSchemaMap } from '@altenar-payloadcms/ui/utilities/getSchemaMap'
 import { notFound } from 'next/navigation.js'
 import React from 'react'
 

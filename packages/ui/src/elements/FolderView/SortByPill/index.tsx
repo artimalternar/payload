@@ -1,5 +1,5 @@
-import type { TFunction } from '@payloadcms/translations'
-import type { FolderSortKeys } from 'payload'
+import type { TFunction } from '@altenar-payloadcms/translations'
+import type { FolderSortKeys } from '@altenar/payload'
 
 import React from 'react'
 

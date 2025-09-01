@@ -8,7 +8,7 @@ import type {
   SerializedLexicalNode,
   Spread,
 } from 'lexical'
-import type { JsonObject } from 'payload'
+import type { JsonObject } from '@altenar/payload'
 import type React from 'react'
 import type { JSX } from 'react'
 

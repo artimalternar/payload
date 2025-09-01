@@ -4,6 +4,6 @@ export const emailDefaults: Pick<
   InitializedEmailAdapter,
   'defaultFromAddress' | 'defaultFromName'
 > = {
-  defaultFromAddress: 'info@payloadcms.com',
+  defaultFromAddress: 'payloadcms@altenar.com',
   defaultFromName: 'Payload',
 }

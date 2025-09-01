@@ -1,8 +1,8 @@
 'use client'
-import type { CollectionPreferences, LivePreviewConfig } from 'payload'
+import type { CollectionPreferences, LivePreviewConfig } from '@altenar/payload'
 
 import { DndContext } from '@dnd-kit/core'
-import { fieldSchemaToJSON } from 'payload/shared'
+import { fieldSchemaToJSON } from '@altenar/payload/shared'
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
 import { usePopupWindow } from '../../hooks/usePopupWindow.js'

@@ -1,5 +1,5 @@
 import type { ElementNode, SerializedEditorState, SerializedLexicalNode } from 'lexical'
-import type { Block } from 'payload'
+import type { Block } from '@altenar/payload'
 
 import { createHeadlessEditor } from '@lexical/headless'
 import { $parseSerializedNode } from 'lexical'

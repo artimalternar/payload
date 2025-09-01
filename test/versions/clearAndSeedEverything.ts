@@ -1,5 +1,5 @@
 import path from 'path'
-import { type Payload } from 'payload'
+import { type Payload } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import { seedDB } from '../helpers/seed.js'

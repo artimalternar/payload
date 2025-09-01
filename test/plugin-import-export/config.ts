@@ -2,9 +2,9 @@ import { fileURLToPath } from 'node:url'
 import path from 'path'
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
-import { importExportPlugin } from '@payloadcms/plugin-import-export'
-import { en } from '@payloadcms/translations/languages/en'
-import { es } from '@payloadcms/translations/languages/es'
+import { importExportPlugin } from '@altenar-payloadcms/plugin-import-export'
+import { en } from '@altenar-payloadcms/translations/languages/en'
+import { es } from '@altenar-payloadcms/translations/languages/es'
 
 import { buildConfigWithDefaults } from '../buildConfigWithDefaults.js'
 import { Pages } from './collections/Pages.js'

@@ -1,9 +1,9 @@
-import type { EntityToGroup } from '@payloadcms/ui/shared'
-import type { PayloadRequest, ServerProps } from 'payload'
+import type { EntityToGroup } from '@altenar-payloadcms/ui/shared'
+import type { PayloadRequest, ServerProps } from '@altenar/payload'
 
-import { Logout } from '@payloadcms/ui'
-import { RenderServerComponent } from '@payloadcms/ui/elements/RenderServerComponent'
-import { EntityType, groupNavItems } from '@payloadcms/ui/shared'
+import { Logout } from '@altenar-payloadcms/ui'
+import { RenderServerComponent } from '@altenar-payloadcms/ui/elements/RenderServerComponent'
+import { EntityType, groupNavItems } from '@altenar-payloadcms/ui/shared'
 import React from 'react'
 
 import { NavHamburger } from './NavHamburger/index.js'

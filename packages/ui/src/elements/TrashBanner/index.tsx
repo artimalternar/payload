@@ -1,6 +1,6 @@
 'use client'
 
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import React from 'react'
 
 import { TrashIcon } from '../../icons/Trash/index.js'

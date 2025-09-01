@@ -1,19 +1,19 @@
 {
-  "name": "@payloadcms/plugin-cloud-storage",
-  "version": "3.53.0",
+  "name": "@altenar-payloadcms/plugin-cloud-storage",
+  "version": "3.54.15",
   "description": "The official cloud storage plugin for Payload CMS",
   "homepage": "https://payloadcms.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/payloadcms/payload.git",
+    "url": "https://github.com/artimalternar/payload",
     "directory": "packages/plugin-cloud-storage"
   },
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "maintainers": [
     {
       "name": "Payload",
-      "email": "info@payloadcms.com",
+      "email": "payloadcms@altenar.com",
       "url": "https://payloadcms.com"
     }
   ],
@@ -59,18 +59,18 @@
     "test": "echo \"No tests available.\""
   },
   "dependencies": {
-    "@payloadcms/ui": "workspace:*",
+    "@altenar-payloadcms/ui": "workspace:*",
     "find-node-modules": "^2.1.3",
     "range-parser": "^1.2.1"
   },
   "devDependencies": {
+    "@altenar/payload": "workspace:*",
     "@types/find-node-modules": "^2.1.2",
     "@types/react": "19.1.8",
-    "@types/react-dom": "19.1.6",
-    "payload": "workspace:*"
+    "@types/react-dom": "19.1.6"
   },
   "peerDependencies": {
-    "payload": "workspace:*",
+    "@altenar/payload": "workspace:*",
     "react": "^19.0.0 || ^19.0.0-rc-65a56d0e-20241020",
     "react-dom": "^19.0.0 || ^19.0.0-rc-65a56d0e-20241020"
   },
@@ -98,7 +98,7 @@
       }
     },
     "main": "./dist/index.js",
-    "registry": "https://registry.npmjs.org/",
+    "registry": "https://https://artifactory.tech.altenar.net/artifactory/api/npm/npm-virtual-Frontend/",
     "types": "./dist/index.d.ts"
   }
 }

@@ -1,7 +1,7 @@
 'use client'
-import type { ClientField } from 'payload'
+import type { ClientField } from '@altenar/payload'
 
-import { fieldAffectsData } from 'payload/shared'
+import { fieldAffectsData } from '@altenar/payload/shared'
 
 export const createNestedClientFieldPath = (parentPath: string, field: ClientField): string => {
   if (parentPath) {

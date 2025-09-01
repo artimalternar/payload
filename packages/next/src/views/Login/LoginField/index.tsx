@@ -1,8 +1,8 @@
 'use client'
-import type { Validate, ValidateOptions } from 'payload'
+import type { Validate, ValidateOptions } from '@altenar/payload'
 
-import { EmailField, TextField, useTranslation } from '@payloadcms/ui'
-import { email, username } from 'payload/shared'
+import { EmailField, TextField, useTranslation } from '@altenar-payloadcms/ui'
+import { email, username } from '@altenar/payload/shared'
 import React from 'react'
 
 export type LoginFieldProps = {

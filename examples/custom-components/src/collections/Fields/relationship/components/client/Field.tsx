@@ -1,7 +1,7 @@
 'use client'
-import type { RelationshipFieldClientComponent } from 'payload'
+import type { RelationshipFieldClientComponent } from '@altenar/payload'
 
-import { RelationshipField } from '@payloadcms/ui'
+import { RelationshipField } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomRelationshipFieldClient: RelationshipFieldClientComponent = (props) => {

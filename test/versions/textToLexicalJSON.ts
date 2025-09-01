@@ -2,7 +2,7 @@ import type {
   SerializedEditorState,
   SerializedParagraphNode,
   SerializedTextNode,
-} from '@payloadcms/richtext-lexical/lexical'
+} from '@altenar-payloadcms/richtext-lexical/lexical'
 
 export function textToLexicalJSON({ text }: { text: string }): any {
   const editorJSON: SerializedEditorState = {

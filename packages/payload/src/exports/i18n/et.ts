@@ -1,1 +1,1 @@
-export { et } from '@payloadcms/translations/languages/et'
+export { et } from '@altenar-payloadcms/translations/languages/et'

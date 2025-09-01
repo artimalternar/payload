@@ -1,8 +1,8 @@
 'use client'
-import type { FormState, SanitizedCollectionConfig, UploadEdits } from 'payload'
+import type { FormState, SanitizedCollectionConfig, UploadEdits } from '@altenar/payload'
 
 import { useModal } from '@faceless-ui/modal'
-import { isImage } from 'payload/shared'
+import { isImage } from '@altenar/payload/shared'
 import React, { Fragment, useCallback, useEffect, useRef, useState } from 'react'
 import { toast } from 'sonner'
 

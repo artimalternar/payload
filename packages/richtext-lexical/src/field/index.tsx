@@ -1,8 +1,8 @@
 'use client'
 
-import type { RichTextFieldClient } from 'payload'
+import type { RichTextFieldClient } from '@altenar/payload'
 
-import { ShimmerEffect, useConfig } from '@payloadcms/ui'
+import { ShimmerEffect, useConfig } from '@altenar-payloadcms/ui'
 import React, { lazy, Suspense, useEffect, useState } from 'react'
 
 import type { FeatureProviderClient } from '../features/typesClient.js'

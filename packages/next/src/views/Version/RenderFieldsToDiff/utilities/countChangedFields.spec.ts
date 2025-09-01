@@ -1,5 +1,5 @@
 import { countChangedFields, countChangedFieldsInRows } from './countChangedFields.js'
-import type { ClientField } from 'payload'
+import type { ClientField } from '@altenar/payload'
 
 describe('countChangedFields', () => {
   // locales can be undefined when not configured in payload.config.js

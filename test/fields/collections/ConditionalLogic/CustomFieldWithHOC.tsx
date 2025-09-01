@@ -1,7 +1,7 @@
 'use client'
-import type { TextFieldClientComponent } from 'payload'
+import type { TextFieldClientComponent } from '@altenar/payload'
 
-import { TextField, withCondition } from '@payloadcms/ui'
+import { TextField, withCondition } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 const MyField: TextFieldClientComponent = (props) => {

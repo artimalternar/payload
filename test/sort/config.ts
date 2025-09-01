@@ -1,8 +1,8 @@
-import type { CollectionSlug, Payload } from 'payload'
+import type { CollectionSlug, Payload } from '@altenar/payload'
 
 import { fileURLToPath } from 'node:url'
 import path from 'path'
-import { wait } from 'payload/shared'
+import { wait } from '@altenar/payload/shared'
 
 import { buildConfigWithDefaults } from '../buildConfigWithDefaults.js'
 import { devUser } from '../credentials.js'

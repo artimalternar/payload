@@ -1,4 +1,4 @@
-import type { FlattenedField, JoinQuery, SanitizedConfig, TypeWithID } from 'payload'
+import type { FlattenedField, JoinQuery, SanitizedConfig, TypeWithID } from '@altenar/payload'
 
 import type { DrizzleAdapter } from '../../types.js'
 

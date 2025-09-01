@@ -1,6 +1,6 @@
-import type { Collection, SanitizedCollectionConfig, SanitizedGlobalConfig } from 'payload'
+import type { Collection, SanitizedCollectionConfig, SanitizedGlobalConfig } from '@altenar/payload'
 
-import { APIError } from 'payload'
+import { APIError } from '@altenar/payload'
 
 import type { MongooseAdapter } from '../index.js'
 import type { CollectionModel, GlobalModel } from '../types.js'

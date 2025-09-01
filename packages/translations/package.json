@@ -1,18 +1,18 @@
 {
-  "name": "@payloadcms/translations",
-  "version": "3.53.0",
+  "name": "@altenar-payloadcms/translations",
+  "version": "3.54.15",
   "homepage": "https://payloadcms.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/payloadcms/payload.git",
+    "url": "https://github.com/artimalternar/payload",
     "directory": "packages/translations"
   },
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "maintainers": [
     {
       "name": "Payload",
-      "email": "info@payloadcms.com",
+      "email": "payloadcms@altenar.com",
       "url": "https://payloadcms.com"
     }
   ],
@@ -58,7 +58,7 @@
     "date-fns": "4.1.0"
   },
   "devDependencies": {
-    "@payloadcms/eslint-config": "workspace:*",
+    "@altenar-payloadcms/eslint-config": "workspace:*",
     "@swc/core": "1.11.29",
     "@types/react": "19.1.8",
     "@types/react-dom": "19.1.6",

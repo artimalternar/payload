@@ -1,6 +1,6 @@
 {
-  "name": "@payloadcms/plugin-import-export",
-  "version": "3.53.0",
+  "name": "@altenar-payloadcms/plugin-import-export",
+  "version": "3.54.15",
   "description": "Import-Export plugin for Payload",
   "keywords": [
     "payload",
@@ -14,15 +14,15 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/payloadcms/payload.git",
+    "url": "https://github.com/artimalternar/payload",
     "directory": "packages/plugin-import-export"
   },
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "maintainers": [
     {
       "name": "Payload",
-      "email": "info@payloadcms.com",
+      "email": "payloadcms@altenar.com",
       "url": "https://payloadcms.com"
     }
   ],
@@ -70,21 +70,21 @@
     "prepublishOnly": "pnpm clean && pnpm turbo build"
   },
   "dependencies": {
+    "@altenar-payloadcms/translations": "workspace:*",
+    "@altenar-payloadcms/ui": "workspace:*",
     "@faceless-ui/modal": "3.0.0-beta.2",
-    "@payloadcms/translations": "workspace:*",
-    "@payloadcms/ui": "workspace:*",
     "csv-parse": "^5.6.0",
     "csv-stringify": "^6.5.2",
     "qs-esm": "7.0.2"
   },
   "devDependencies": {
-    "@payloadcms/eslint-config": "workspace:*",
-    "@payloadcms/ui": "workspace:*",
-    "payload": "workspace:*"
+    "@altenar-payloadcms/eslint-config": "workspace:*",
+    "@altenar-payloadcms/ui": "workspace:*",
+    "@altenar/payload": "workspace:*"
   },
   "peerDependencies": {
-    "@payloadcms/ui": "workspace:*",
-    "payload": "workspace:*"
+    "@altenar-payloadcms/ui": "workspace:*",
+    "@altenar/payload": "workspace:*"
   },
   "publishConfig": {
     "exports": {

@@ -9,11 +9,11 @@ import type {
   SanitizedConfig,
   TraverseFieldsCallback,
   UploadField,
-} from 'payload'
+} from '@altenar/payload'
 
 import { Types } from 'mongoose'
-import { flattenAllFields, traverseFields } from 'payload'
-import { fieldAffectsData, fieldShouldBeLocalized } from 'payload/shared'
+import { flattenAllFields, traverseFields } from '@altenar/payload'
+import { fieldAffectsData, fieldShouldBeLocalized } from '@altenar/payload/shared'
 
 import type { MongooseAdapter } from '../index.js'
 

@@ -35,7 +35,7 @@ export const SlateToLexicalFeature = createServerFeature<
     props.converters = converters
 
     return {
-      ClientFeature: '@payloadcms/richtext-lexical/client#SlateToLexicalFeatureClient',
+      ClientFeature: '@altenar-payloadcms/richtext-lexical/client#SlateToLexicalFeatureClient',
       hooks: props.disableHooks
         ? undefined
         : {

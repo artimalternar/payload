@@ -13,53 +13,53 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji";
 
 export interface Config {
   auth: {
@@ -68,97 +68,149 @@ export interface Config {
   blocks: {};
   collections: {
     uploads: Upload;
-    'uploads-two': UploadsTwo;
+    "uploads-two": UploadsTwo;
     posts: Post;
     users: User;
-    'hidden-collection': HiddenCollection;
-    'not-in-view-collection': NotInViewCollection;
-    'collection-no-api-view': CollectionNoApiView;
-    'custom-views-one': CustomViewsOne;
-    'custom-views-two': CustomViewsTwo;
-    'reorder-tabs': ReorderTab;
-    'custom-fields': CustomField;
-    'group-one-collection-ones': GroupOneCollectionOne;
-    'group-one-collection-twos': GroupOneCollectionTwo;
-    'group-two-collection-ones': GroupTwoCollectionOne;
-    'group-two-collection-twos': GroupTwoCollectionTwo;
+    "hidden-collection": HiddenCollection;
+    "not-in-view-collection": NotInViewCollection;
+    "collection-no-api-view": CollectionNoApiView;
+    "custom-views-one": CustomViewsOne;
+    "custom-views-two": CustomViewsTwo;
+    "reorder-tabs": ReorderTab;
+    "custom-fields": CustomField;
+    "group-one-collection-ones": GroupOneCollectionOne;
+    "group-one-collection-twos": GroupOneCollectionTwo;
+    "group-two-collection-ones": GroupTwoCollectionOne;
+    "group-two-collection-twos": GroupTwoCollectionTwo;
     geo: Geo;
     array: Array;
-    'disable-duplicate': DisableDuplicate;
-    'disable-copy-to-locale': DisableCopyToLocale;
-    'edit-menu-items': EditMenuItem;
-    'base-list-filters': BaseListFilter;
+    "disable-duplicate": DisableDuplicate;
+    "disable-copy-to-locale": DisableCopyToLocale;
+    "edit-menu-items": EditMenuItem;
+    "base-list-filters": BaseListFilter;
     with300documents: With300Document;
-    'with-list-drawer': WithListDrawer;
+    "with-list-drawer": WithListDrawer;
     placeholder: Placeholder;
-    'use-as-title-group-field': UseAsTitleGroupField;
-    'disable-bulk-edit': DisableBulkEdit;
-    'custom-list-drawer': CustomListDrawer;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "use-as-title-group-field": UseAsTitleGroupField;
+    "disable-bulk-edit": DisableBulkEdit;
+    "custom-list-drawer": CustomListDrawer;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
     uploads: UploadsSelect<false> | UploadsSelect<true>;
-    'uploads-two': UploadsTwoSelect<false> | UploadsTwoSelect<true>;
+    "uploads-two": UploadsTwoSelect<false> | UploadsTwoSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
-    'hidden-collection': HiddenCollectionSelect<false> | HiddenCollectionSelect<true>;
-    'not-in-view-collection': NotInViewCollectionSelect<false> | NotInViewCollectionSelect<true>;
-    'collection-no-api-view': CollectionNoApiViewSelect<false> | CollectionNoApiViewSelect<true>;
-    'custom-views-one': CustomViewsOneSelect<false> | CustomViewsOneSelect<true>;
-    'custom-views-two': CustomViewsTwoSelect<false> | CustomViewsTwoSelect<true>;
-    'reorder-tabs': ReorderTabsSelect<false> | ReorderTabsSelect<true>;
-    'custom-fields': CustomFieldsSelect<false> | CustomFieldsSelect<true>;
-    'group-one-collection-ones': GroupOneCollectionOnesSelect<false> | GroupOneCollectionOnesSelect<true>;
-    'group-one-collection-twos': GroupOneCollectionTwosSelect<false> | GroupOneCollectionTwosSelect<true>;
-    'group-two-collection-ones': GroupTwoCollectionOnesSelect<false> | GroupTwoCollectionOnesSelect<true>;
-    'group-two-collection-twos': GroupTwoCollectionTwosSelect<false> | GroupTwoCollectionTwosSelect<true>;
+    "hidden-collection":
+      | HiddenCollectionSelect<false>
+      | HiddenCollectionSelect<true>;
+    "not-in-view-collection":
+      | NotInViewCollectionSelect<false>
+      | NotInViewCollectionSelect<true>;
+    "collection-no-api-view":
+      | CollectionNoApiViewSelect<false>
+      | CollectionNoApiViewSelect<true>;
+    "custom-views-one":
+      | CustomViewsOneSelect<false>
+      | CustomViewsOneSelect<true>;
+    "custom-views-two":
+      | CustomViewsTwoSelect<false>
+      | CustomViewsTwoSelect<true>;
+    "reorder-tabs": ReorderTabsSelect<false> | ReorderTabsSelect<true>;
+    "custom-fields": CustomFieldsSelect<false> | CustomFieldsSelect<true>;
+    "group-one-collection-ones":
+      | GroupOneCollectionOnesSelect<false>
+      | GroupOneCollectionOnesSelect<true>;
+    "group-one-collection-twos":
+      | GroupOneCollectionTwosSelect<false>
+      | GroupOneCollectionTwosSelect<true>;
+    "group-two-collection-ones":
+      | GroupTwoCollectionOnesSelect<false>
+      | GroupTwoCollectionOnesSelect<true>;
+    "group-two-collection-twos":
+      | GroupTwoCollectionTwosSelect<false>
+      | GroupTwoCollectionTwosSelect<true>;
     geo: GeoSelect<false> | GeoSelect<true>;
     array: ArraySelect<false> | ArraySelect<true>;
-    'disable-duplicate': DisableDuplicateSelect<false> | DisableDuplicateSelect<true>;
-    'disable-copy-to-locale': DisableCopyToLocaleSelect<false> | DisableCopyToLocaleSelect<true>;
-    'edit-menu-items': EditMenuItemsSelect<false> | EditMenuItemsSelect<true>;
-    'base-list-filters': BaseListFiltersSelect<false> | BaseListFiltersSelect<true>;
-    with300documents: With300DocumentsSelect<false> | With300DocumentsSelect<true>;
-    'with-list-drawer': WithListDrawerSelect<false> | WithListDrawerSelect<true>;
+    "disable-duplicate":
+      | DisableDuplicateSelect<false>
+      | DisableDuplicateSelect<true>;
+    "disable-copy-to-locale":
+      | DisableCopyToLocaleSelect<false>
+      | DisableCopyToLocaleSelect<true>;
+    "edit-menu-items": EditMenuItemsSelect<false> | EditMenuItemsSelect<true>;
+    "base-list-filters":
+      | BaseListFiltersSelect<false>
+      | BaseListFiltersSelect<true>;
+    with300documents:
+      | With300DocumentsSelect<false>
+      | With300DocumentsSelect<true>;
+    "with-list-drawer":
+      | WithListDrawerSelect<false>
+      | WithListDrawerSelect<true>;
     placeholder: PlaceholderSelect<false> | PlaceholderSelect<true>;
-    'use-as-title-group-field': UseAsTitleGroupFieldSelect<false> | UseAsTitleGroupFieldSelect<true>;
-    'disable-bulk-edit': DisableBulkEditSelect<false> | DisableBulkEditSelect<true>;
-    'custom-list-drawer': CustomListDrawerSelect<false> | CustomListDrawerSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "use-as-title-group-field":
+      | UseAsTitleGroupFieldSelect<false>
+      | UseAsTitleGroupFieldSelect<true>;
+    "disable-bulk-edit":
+      | DisableBulkEditSelect<false>
+      | DisableBulkEditSelect<true>;
+    "custom-list-drawer":
+      | CustomListDrawerSelect<false>
+      | CustomListDrawerSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
   };
   globals: {
-    'hidden-global': HiddenGlobal;
-    'not-in-view-global': NotInViewGlobal;
-    'global-no-api-view': GlobalNoApiView;
+    "hidden-global": HiddenGlobal;
+    "not-in-view-global": NotInViewGlobal;
+    "global-no-api-view": GlobalNoApiView;
     global: Global;
-    'custom-global-views-one': CustomGlobalViewsOne;
-    'custom-global-views-two': CustomGlobalViewsTwo;
-    'group-globals-one': GroupGlobalsOne;
-    'group-globals-two': GroupGlobalsTwo;
+    "custom-global-views-one": CustomGlobalViewsOne;
+    "custom-global-views-two": CustomGlobalViewsTwo;
+    "group-globals-one": GroupGlobalsOne;
+    "group-globals-two": GroupGlobalsTwo;
     settings: Setting;
   };
   globalsSelect: {
-    'hidden-global': HiddenGlobalSelect<false> | HiddenGlobalSelect<true>;
-    'not-in-view-global': NotInViewGlobalSelect<false> | NotInViewGlobalSelect<true>;
-    'global-no-api-view': GlobalNoApiViewSelect<false> | GlobalNoApiViewSelect<true>;
+    "hidden-global": HiddenGlobalSelect<false> | HiddenGlobalSelect<true>;
+    "not-in-view-global":
+      | NotInViewGlobalSelect<false>
+      | NotInViewGlobalSelect<true>;
+    "global-no-api-view":
+      | GlobalNoApiViewSelect<false>
+      | GlobalNoApiViewSelect<true>;
     global: GlobalSelect<false> | GlobalSelect<true>;
-    'custom-global-views-one': CustomGlobalViewsOneSelect<false> | CustomGlobalViewsOneSelect<true>;
-    'custom-global-views-two': CustomGlobalViewsTwoSelect<false> | CustomGlobalViewsTwoSelect<true>;
-    'group-globals-one': GroupGlobalsOneSelect<false> | GroupGlobalsOneSelect<true>;
-    'group-globals-two': GroupGlobalsTwoSelect<false> | GroupGlobalsTwoSelect<true>;
+    "custom-global-views-one":
+      | CustomGlobalViewsOneSelect<false>
+      | CustomGlobalViewsOneSelect<true>;
+    "custom-global-views-two":
+      | CustomGlobalViewsTwoSelect<false>
+      | CustomGlobalViewsTwoSelect<true>;
+    "group-globals-one":
+      | GroupGlobalsOneSelect<false>
+      | GroupGlobalsOneSelect<true>;
+    "group-globals-two":
+      | GroupGlobalsTwoSelect<false>
+      | GroupGlobalsTwoSelect<true>;
     settings: SettingsSelect<false> | SettingsSelect<true>;
   };
-  locale: 'es' | 'en';
+  locale: "es" | "en";
   user: User & {
-    collection: 'users';
+    collection: "users";
   };
   jobs: {
     tasks: unknown;
@@ -271,8 +323,8 @@ export interface Post {
    * This is a very long description that takes many characters to complete and hopefully will wrap instead of push the sidebar open, lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum voluptates. Quisquam, voluptatum voluptates.
    */
   sidebarField?: string | null;
-  wavelengths?: ('fm' | 'am') | null;
-  selectField?: ('option1' | 'option2')[] | null;
+  wavelengths?: ("fm" | "am") | null;
+  selectField?: ("option1" | "option2")[] | null;
   file?: string | null;
   noReadAccessField?: string | null;
   disableListColumnTextInRow?: string | null;
@@ -281,7 +333,7 @@ export interface Post {
   };
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -397,7 +449,7 @@ export interface CustomField {
         textField?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'blockFields';
+        blockType: "blockFields";
       }[]
     | null;
   text?: string | null;
@@ -405,7 +457,7 @@ export interface CustomField {
     textOne?: string | null;
     textTwo?: string | null;
   };
-  radioFieldWithBeforeAfterInputs?: ('one' | 'two' | 'three') | null;
+  radioFieldWithBeforeAfterInputs?: ("one" | "two" | "three") | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -547,8 +599,8 @@ export interface WithListDrawer {
  */
 export interface Placeholder {
   id: string;
-  defaultSelect?: 'option1' | null;
-  placeholderSelect?: 'option1' | null;
+  defaultSelect?: "option1" | null;
+  placeholderSelect?: "option1" | null;
   defaultRelationship?: (string | null) | Post;
   placeholderRelationship?: (string | null) | Post;
   updatedAt: string;
@@ -590,116 +642,116 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'uploads';
+        relationTo: "uploads";
         value: string | Upload;
       } | null)
     | ({
-        relationTo: 'uploads-two';
+        relationTo: "uploads-two";
         value: string | UploadsTwo;
       } | null)
     | ({
-        relationTo: 'posts';
+        relationTo: "posts";
         value: string | Post;
       } | null)
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null)
     | ({
-        relationTo: 'hidden-collection';
+        relationTo: "hidden-collection";
         value: string | HiddenCollection;
       } | null)
     | ({
-        relationTo: 'not-in-view-collection';
+        relationTo: "not-in-view-collection";
         value: string | NotInViewCollection;
       } | null)
     | ({
-        relationTo: 'collection-no-api-view';
+        relationTo: "collection-no-api-view";
         value: string | CollectionNoApiView;
       } | null)
     | ({
-        relationTo: 'custom-views-one';
+        relationTo: "custom-views-one";
         value: string | CustomViewsOne;
       } | null)
     | ({
-        relationTo: 'custom-views-two';
+        relationTo: "custom-views-two";
         value: string | CustomViewsTwo;
       } | null)
     | ({
-        relationTo: 'reorder-tabs';
+        relationTo: "reorder-tabs";
         value: string | ReorderTab;
       } | null)
     | ({
-        relationTo: 'custom-fields';
+        relationTo: "custom-fields";
         value: string | CustomField;
       } | null)
     | ({
-        relationTo: 'group-one-collection-ones';
+        relationTo: "group-one-collection-ones";
         value: string | GroupOneCollectionOne;
       } | null)
     | ({
-        relationTo: 'group-one-collection-twos';
+        relationTo: "group-one-collection-twos";
         value: string | GroupOneCollectionTwo;
       } | null)
     | ({
-        relationTo: 'group-two-collection-ones';
+        relationTo: "group-two-collection-ones";
         value: string | GroupTwoCollectionOne;
       } | null)
     | ({
-        relationTo: 'group-two-collection-twos';
+        relationTo: "group-two-collection-twos";
         value: string | GroupTwoCollectionTwo;
       } | null)
     | ({
-        relationTo: 'geo';
+        relationTo: "geo";
         value: string | Geo;
       } | null)
     | ({
-        relationTo: 'array';
+        relationTo: "array";
         value: string | Array;
       } | null)
     | ({
-        relationTo: 'disable-duplicate';
+        relationTo: "disable-duplicate";
         value: string | DisableDuplicate;
       } | null)
     | ({
-        relationTo: 'disable-copy-to-locale';
+        relationTo: "disable-copy-to-locale";
         value: string | DisableCopyToLocale;
       } | null)
     | ({
-        relationTo: 'edit-menu-items';
+        relationTo: "edit-menu-items";
         value: string | EditMenuItem;
       } | null)
     | ({
-        relationTo: 'base-list-filters';
+        relationTo: "base-list-filters";
         value: string | BaseListFilter;
       } | null)
     | ({
-        relationTo: 'with300documents';
+        relationTo: "with300documents";
         value: string | With300Document;
       } | null)
     | ({
-        relationTo: 'with-list-drawer';
+        relationTo: "with-list-drawer";
         value: string | WithListDrawer;
       } | null)
     | ({
-        relationTo: 'placeholder';
+        relationTo: "placeholder";
         value: string | Placeholder;
       } | null)
     | ({
-        relationTo: 'use-as-title-group-field';
+        relationTo: "use-as-title-group-field";
         value: string | UseAsTitleGroupField;
       } | null)
     | ({
-        relationTo: 'disable-bulk-edit';
+        relationTo: "disable-bulk-edit";
         value: string | DisableBulkEdit;
       } | null)
     | ({
-        relationTo: 'custom-list-drawer';
+        relationTo: "custom-list-drawer";
         value: string | CustomListDrawer;
       } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   updatedAt: string;
@@ -712,7 +764,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: string;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   key?: string | null;
@@ -1180,7 +1232,7 @@ export interface Global {
   id: string;
   title?: string | null;
   sidebarField?: string | null;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
   updatedAt?: string | null;
   createdAt?: string | null;
 }
@@ -1333,8 +1385,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

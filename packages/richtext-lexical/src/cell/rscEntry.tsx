@@ -1,9 +1,9 @@
 import type { SerializedLexicalNode } from 'lexical'
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
-import { getTranslation, type I18nClient } from '@payloadcms/translations'
-import { Link } from '@payloadcms/ui'
-import { formatAdminURL } from 'payload/shared'
+import { getTranslation, type I18nClient } from '@altenar-payloadcms/translations'
+import { Link } from '@altenar-payloadcms/ui'
+import { formatAdminURL } from '@altenar/payload/shared'
 import React from 'react'
 
 import type { SanitizedServerEditorConfig } from '../lexical/config/types.js'

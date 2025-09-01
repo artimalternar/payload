@@ -1,7 +1,7 @@
-import type { CollectionSlug, File } from 'payload'
+import type { CollectionSlug, File } from '@altenar/payload'
 
 import path from 'path'
-import { getFileByPath } from 'payload'
+import { getFileByPath } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import { buildConfigWithDefaults } from '../buildConfigWithDefaults.js'

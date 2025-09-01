@@ -1,4 +1,4 @@
-import { ChevronIcon, Pill, useTranslation } from '@payloadcms/ui'
+import { ChevronIcon, Pill, useTranslation } from '@altenar-payloadcms/ui'
 
 export const ReindexButtonLabel = () => {
   const {

@@ -6,12 +6,12 @@ import type {
   NumberField,
   RelationshipField,
   TextField,
-} from 'payload'
+} from '@altenar/payload'
 
 import { and, eq, like, sql } from 'drizzle-orm'
 import { type PgTableWithColumns } from 'drizzle-orm/pg-core'
-import { APIError, getFieldByPath } from 'payload'
-import { fieldShouldBeLocalized, tabHasName } from 'payload/shared'
+import { APIError, getFieldByPath } from '@altenar/payload'
+import { fieldShouldBeLocalized, tabHasName } from '@altenar/payload/shared'
 import toSnakeCase from 'to-snake-case'
 import { validate as uuidValidate } from 'uuid'
 

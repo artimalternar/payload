@@ -10,12 +10,12 @@ import {
   headersWithCors as _headersWithCors,
   mergeHeaders as _mergeHeaders,
   sanitizeLocales as _sanitizeLocales,
-} from 'payload'
+} from '@altenar/payload'
 
 /**
  * Use:
  * ```ts
- * import { mergeHeaders } from 'payload'
+ * import { mergeHeaders } from '@altenar/payload'
  * ```
  * @deprecated
  */
@@ -25,7 +25,7 @@ export const mergeHeaders = _mergeHeaders
  * @deprecated
  * Use:
  * ```ts
- * import { headersWithCors } from 'payload'
+ * import { headersWithCors } from '@altenar/payload'
  * ```
  */
 export const headersWithCors = _headersWithCors
@@ -34,7 +34,7 @@ export const headersWithCors = _headersWithCors
  * @deprecated
  * Use:
  * ```ts
- * import { createPayloadRequest } from 'payload'
+ * import { createPayloadRequest } from '@altenar/payload'
  * ```
  */
 export const createPayloadRequest = _createPayloadRequest
@@ -43,7 +43,7 @@ export const createPayloadRequest = _createPayloadRequest
  * @deprecated
  * Use:
  * ```ts
- * import { addDataAndFileToRequest } from 'payload'
+ * import { addDataAndFileToRequest } from '@altenar/payload'
  * ```
  */
 export const addDataAndFileToRequest = _addDataAndFileToRequest
@@ -52,7 +52,7 @@ export const addDataAndFileToRequest = _addDataAndFileToRequest
  * @deprecated
  * Use:
  * ```ts
- * import { sanitizeLocales } from 'payload'
+ * import { sanitizeLocales } from '@altenar/payload'
  * ```
  */
 export const sanitizeLocales = _sanitizeLocales
@@ -61,7 +61,7 @@ export const sanitizeLocales = _sanitizeLocales
  * @deprecated
  * Use:
  * ```ts
- * import { addLocalesToRequestFromData } from 'payload'
+ * import { addLocalesToRequestFromData } from '@altenar/payload'
  * ```
  */
 export const addLocalesToRequestFromData = _addLocalesToRequestFromData

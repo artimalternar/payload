@@ -56,7 +56,7 @@ export type ScheduleConfig = {
 The following example demonstrates scheduling a Job to enqueue every day at midnight:
 
 ```ts
-import type { TaskConfig } from 'payload'
+import type { TaskConfig } from '@altenar/payload'
 
 export const SendDigestEmail: TaskConfig<'SendDigestEmail'> = {
   slug: 'SendDigestEmail',
@@ -110,7 +110,7 @@ Here's how the scheduling process operates in detail:
 You may want more control over concurrency or dynamically set Job inputs at scheduling time. For instance, allowing multiple overlapping Jobs to be scheduled, even if a previously scheduled job has not completed yet, or preparing dynamic data to pass to your Job handler:
 
 ```ts
-import { countRunnableOrActiveJobsForQueue } from 'payload'
+import { countRunnableOrActiveJobsForQueue } from '@altenar/payload'
 
 schedule: [
   {

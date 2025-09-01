@@ -1,4 +1,4 @@
-import type { CollectionConfig, FilterOptionsProps } from 'payload'
+import type { CollectionConfig, FilterOptionsProps } from '@altenar/payload'
 
 import type { FieldsRelationship } from '../../payload-types.js'
 

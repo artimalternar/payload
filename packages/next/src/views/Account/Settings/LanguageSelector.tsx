@@ -1,9 +1,9 @@
 'use client'
-import type { AcceptedLanguages } from '@payloadcms/translations'
-import type { ReactSelectOption } from '@payloadcms/ui'
-import type { LanguageOptions } from 'payload'
+import type { AcceptedLanguages } from '@altenar-payloadcms/translations'
+import type { ReactSelectOption } from '@altenar-payloadcms/ui'
+import type { LanguageOptions } from '@altenar/payload'
 
-import { ReactSelect, useTranslation } from '@payloadcms/ui'
+import { ReactSelect, useTranslation } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const LanguageSelector: React.FC<{

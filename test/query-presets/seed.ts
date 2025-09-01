@@ -1,4 +1,4 @@
-import type { Payload, QueryPreset } from 'payload'
+import type { Payload, QueryPreset } from '@altenar/payload'
 
 import { devUser as devCredentials, regularUser as regularCredentials } from '../credentials.js'
 import { executePromises } from '../helpers/executePromises.js'

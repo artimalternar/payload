@@ -1,8 +1,8 @@
-import type { I18n } from '@payloadcms/translations'
-import type { Field, FieldSchemaMap, SanitizedConfig } from 'payload'
+import type { I18n } from '@altenar-payloadcms/translations'
+import type { Field, FieldSchemaMap, SanitizedConfig } from '@altenar/payload'
 
-import { MissingEditorProp } from 'payload'
-import { fieldAffectsData, getFieldPaths, tabHasName } from 'payload/shared'
+import { MissingEditorProp } from '@altenar/payload'
+import { fieldAffectsData, getFieldPaths, tabHasName } from '@altenar/payload/shared'
 
 type Args = {
   config: SanitizedConfig

@@ -1,5 +1,5 @@
-import payloadEsLintConfig from '@payloadcms/eslint-config'
-import payloadPlugin from '@payloadcms/eslint-plugin'
+import payloadEsLintConfig from '@altenar-payloadcms/eslint-config'
+import payloadPlugin from '@altenar-payloadcms/eslint-config'
 
 export const defaultESLintIgnores = [
   '**/.temp',

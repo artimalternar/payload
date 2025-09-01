@@ -1,4 +1,4 @@
-import type { DefaultDocumentIDType, Payload } from 'payload'
+import type { DefaultDocumentIDType, Payload } from '@altenar/payload'
 
 import { cache } from 'react'
 

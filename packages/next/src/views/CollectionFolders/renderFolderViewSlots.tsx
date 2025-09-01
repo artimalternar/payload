@@ -14,9 +14,9 @@ import type {
   StaticDescription,
   ViewDescriptionClientProps,
   ViewDescriptionServerPropsOnly,
-} from 'payload'
+} from '@altenar/payload'
 
-import { RenderServerComponent } from '@payloadcms/ui/elements/RenderServerComponent'
+import { RenderServerComponent } from '@altenar-payloadcms/ui/elements/RenderServerComponent'
 
 type Args = {
   clientProps: ListViewSlotSharedClientProps

@@ -12,7 +12,7 @@ import type {
   RenderDocumentVersionsProperties,
   ServerFunction,
   ServerFunctionClient,
-} from 'payload'
+} from '@altenar/payload'
 
 import React, { createContext, useCallback } from 'react'
 

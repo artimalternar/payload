@@ -1,4 +1,4 @@
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 import {
   MetaDescriptionField,
@@ -6,7 +6,7 @@ import {
   MetaTitleField,
   OverviewField,
   PreviewField,
-} from '@payloadcms/plugin-seo/fields'
+} from '@altenar-payloadcms/plugin-seo/fields'
 
 import { pagesWithImportedFieldsSlug } from '../shared.js'
 

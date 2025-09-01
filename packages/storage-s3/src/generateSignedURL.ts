@@ -1,10 +1,10 @@
-import type { ClientUploadsAccess } from '@payloadcms/plugin-cloud-storage/types'
-import type { PayloadHandler } from 'payload'
+import type { ClientUploadsAccess } from '@altenar-payloadcms/plugin-cloud-storage/types'
+import type { PayloadHandler } from '@altenar/payload'
 
 import * as AWS from '@aws-sdk/client-s3'
 import { getSignedUrl } from '@aws-sdk/s3-request-presigner'
 import path from 'path'
-import { APIError, Forbidden } from 'payload'
+import { APIError, Forbidden } from '@altenar/payload'
 
 import type { S3StorageOptions } from './index.js'
 
@@ -50,7 +50,6 @@ export const getGenerateSignedURLHandler = ({
     const fileKey = path.posix.join(prefix, filename)
 
     const url = await getSignedUrl(
-      // @ts-expect-error mismatch versions or something
       getStorageClient(),
       new AWS.PutObjectCommand({ ACL: acl, Bucket: bucket, ContentType: mimeType, Key: fileKey }),
       {

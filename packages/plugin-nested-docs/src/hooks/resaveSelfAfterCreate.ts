@@ -1,4 +1,4 @@
-import type { CollectionAfterChangeHook, CollectionConfig } from 'payload'
+import type { CollectionAfterChangeHook, CollectionConfig } from '@altenar/payload'
 
 import type { Breadcrumb, NestedDocsPluginConfig } from '../types.js'
 

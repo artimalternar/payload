@@ -13,8 +13,8 @@ const mongodbReplacement: DbAdapterReplacement = {
     `    url: process.env.${envName} || '',`,
     '  }),',
   ],
-  importReplacement: "import { mongooseAdapter } from '@payloadcms/db-mongodb'",
-  packageName: '@payloadcms/db-mongodb',
+  importReplacement: "import { mongooseAdapter } from '@altenar-payloadcms/db-mongodb'",
+  packageName: '@altenar-payloadcms/db-mongodb',
 }
 
 const postgresReplacement: DbAdapterReplacement = {
@@ -37,8 +37,8 @@ const vercelPostgresReplacement: DbAdapterReplacement = {
     '    },',
     '  }),',
   ],
-  importReplacement: "import { vercelPostgresAdapter } from '@payloadcms/db-vercel-postgres'",
-  packageName: '@payloadcms/db-vercel-postgres',
+  importReplacement: "import { vercelPostgresAdapter } from '@altenar-payloadcms/db-vercel-postgres'",
+  packageName: '@altenar-payloadcms/db-vercel-postgres',
 }
 
 const sqliteReplacement: DbAdapterReplacement = {
@@ -76,14 +76,14 @@ const vercelBlobStorageReplacement: StorageAdapterReplacement = {
     "      token: process.env.BLOB_READ_WRITE_TOKEN || '',",
     '    }),',
   ],
-  importReplacement: "import { vercelBlobStorage } from '@payloadcms/storage-vercel-blob'",
-  packageName: '@payloadcms/storage-vercel-blob',
+  importReplacement: "import { vercelBlobStorage } from '@altenar-payloadcms/storage-vercel-blob'",
+  packageName: '@altenar-payloadcms/storage-vercel-blob',
 }
 
 const payloadCloudReplacement: StorageAdapterReplacement = {
   configReplacement: ['    payloadCloudPlugin(),'],
-  importReplacement: "import { payloadCloudPlugin } from '@payloadcms/payload-cloud'",
-  packageName: '@payloadcms/payload-cloud',
+  importReplacement: "import { payloadCloudPlugin } from '@altenar-payloadcms/payload-cloud'",
+  packageName: '@altenar-payloadcms/payload-cloud',
 }
 
 // Removes placeholders

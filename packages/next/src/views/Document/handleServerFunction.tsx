@@ -1,9 +1,9 @@
-import type { RenderDocumentServerFunction } from '@payloadcms/ui'
-import type { DocumentPreferences, VisibleEntities } from 'payload'
+import type { RenderDocumentServerFunction } from '@altenar-payloadcms/ui'
+import type { DocumentPreferences, VisibleEntities } from '@altenar/payload'
 
-import { getClientConfig } from '@payloadcms/ui/utilities/getClientConfig'
+import { getClientConfig } from '@altenar-payloadcms/ui/utilities/getClientConfig'
 import { headers as getHeaders } from 'next/headers.js'
-import { getAccessResults, isEntityHidden, parseCookies } from 'payload'
+import { getAccessResults, isEntityHidden, parseCookies } from '@altenar/payload'
 
 import { renderDocument } from './index.js'
 

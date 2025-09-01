@@ -1,6 +1,6 @@
-import type { ClientField, Field } from 'payload'
+import type { ClientField, Field } from '@altenar/payload'
 
-import { fieldIsHiddenOrDisabled, fieldIsID } from 'payload/shared'
+import { fieldIsHiddenOrDisabled, fieldIsID } from '@altenar/payload/shared'
 
 /**
  * Filters fields that are hidden, disabled, or have `disableListColumn` set to `true`.

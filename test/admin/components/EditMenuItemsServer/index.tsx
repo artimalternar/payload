@@ -1,4 +1,4 @@
-import type { EditMenuItemsServerProps } from 'payload'
+import type { EditMenuItemsServerProps } from '@altenar/payload'
 
 import React from 'react'
 

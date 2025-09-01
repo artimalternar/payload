@@ -1,6 +1,6 @@
-import type { JSONFieldLabelServerComponent } from 'payload'
+import type { JSONFieldLabelServerComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomJSONFieldLabelServer: JSONFieldLabelServerComponent = ({

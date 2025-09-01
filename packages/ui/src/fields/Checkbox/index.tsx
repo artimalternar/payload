@@ -3,9 +3,9 @@ import type {
   CheckboxFieldClientComponent,
   CheckboxFieldClientProps,
   CheckboxFieldValidation,
-} from 'payload'
+} from '@altenar/payload'
 
-import { rtlLanguages } from '@payloadcms/translations'
+import { rtlLanguages } from '@altenar-payloadcms/translations'
 import React, { useCallback, useMemo } from 'react'
 
 import type { CheckboxInputProps } from './Input.js'

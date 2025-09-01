@@ -1,4 +1,4 @@
-import type { PayloadRequest, Where } from 'payload'
+import type { PayloadRequest, Where } from '@altenar/payload'
 
 import { defaults } from '../defaults.js'
 import { getCollectionIDType } from '../utilities/getCollectionIDType.js'

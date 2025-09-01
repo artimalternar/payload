@@ -1,6 +1,6 @@
 'use client'
 
-import { useFormFields } from '@payloadcms/ui'
+import { useFormFields } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const LabelComponent: React.FC = () => {

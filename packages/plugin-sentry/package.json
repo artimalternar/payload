@@ -1,6 +1,6 @@
 {
-  "name": "@payloadcms/plugin-sentry",
-  "version": "3.53.0",
+  "name": "@altenar-payloadcms/plugin-sentry",
+  "version": "3.54.15",
   "description": "Sentry plugin for Payload",
   "keywords": [
     "payload",
@@ -12,15 +12,15 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/payloadcms/payload.git",
+    "url": "https://github.com/artimalternar/payload",
     "directory": "packages/plugin-sentry"
   },
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "maintainers": [
     {
       "name": "Payload",
-      "email": "info@payloadcms.com",
+      "email": "payloadcms@altenar.com",
       "url": "https://payloadcms.com"
     }
   ],
@@ -58,13 +58,13 @@
     "@sentry/types": "^8.33.1"
   },
   "devDependencies": {
-    "@payloadcms/eslint-config": "workspace:*",
+    "@altenar-payloadcms/eslint-config": "workspace:*",
+    "@altenar/payload": "workspace:*",
     "@types/react": "19.1.8",
-    "@types/react-dom": "19.1.6",
-    "payload": "workspace:*"
+    "@types/react-dom": "19.1.6"
   },
   "peerDependencies": {
-    "payload": "workspace:*",
+    "@altenar/payload": "workspace:*",
     "react": "^19.0.0 || ^19.0.0-rc-65a56d0e-20241020",
     "react-dom": "^19.0.0 || ^19.0.0-rc-65a56d0e-20241020"
   },

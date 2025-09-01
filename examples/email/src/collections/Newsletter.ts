@@ -1,5 +1,5 @@
-import type { CollectionConfig } from 'payload'
-import { sanitizeUserDataForEmail } from 'payload/shared'
+import type { CollectionConfig } from '@altenar/payload'
+import { sanitizeUserDataForEmail } from '@altenar/payload/shared'
 
 import { generateEmailHTML } from '../email/generateEmailHTML'
 

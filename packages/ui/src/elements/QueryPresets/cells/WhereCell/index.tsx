@@ -1,6 +1,6 @@
-import type { DefaultCellComponentProps, Where } from 'payload'
+import type { DefaultCellComponentProps, Where } from '@altenar/payload'
 
-import { toWords } from 'payload/shared'
+import { toWords } from '@altenar/payload/shared'
 import React from 'react'
 
 /** @todo: improve this */

@@ -13,108 +13,120 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji";
 
 export interface Config {
   auth: {
-    'hooks-users': HooksUserAuthOperations;
+    "hooks-users": HooksUserAuthOperations;
   };
   blocks: {};
   collections: {
-    'before-change-hooks': BeforeChangeHook;
-    'before-validate': BeforeValidate;
+    "before-change-hooks": BeforeChangeHook;
+    "before-validate": BeforeValidate;
     afterOperation: AfterOperation;
-    'context-hooks': ContextHook;
+    "context-hooks": ContextHook;
     transforms: Transform;
     hooks: Hook;
-    'nested-after-read-hooks': NestedAfterReadHook;
-    'chaining-hooks': ChainingHook;
+    "nested-after-read-hooks": NestedAfterReadHook;
+    "chaining-hooks": ChainingHook;
     relations: Relation;
-    'hooks-users': HooksUser;
-    'data-hooks': DataHook;
-    'field-paths': FieldPath;
-    'value-hooks': ValueHook;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "hooks-users": HooksUser;
+    "data-hooks": DataHook;
+    "field-paths": FieldPath;
+    "value-hooks": ValueHook;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
-    'before-change-hooks': BeforeChangeHooksSelect<false> | BeforeChangeHooksSelect<true>;
-    'before-validate': BeforeValidateSelect<false> | BeforeValidateSelect<true>;
+    "before-change-hooks":
+      | BeforeChangeHooksSelect<false>
+      | BeforeChangeHooksSelect<true>;
+    "before-validate": BeforeValidateSelect<false> | BeforeValidateSelect<true>;
     afterOperation: AfterOperationSelect<false> | AfterOperationSelect<true>;
-    'context-hooks': ContextHooksSelect<false> | ContextHooksSelect<true>;
+    "context-hooks": ContextHooksSelect<false> | ContextHooksSelect<true>;
     transforms: TransformsSelect<false> | TransformsSelect<true>;
     hooks: HooksSelect<false> | HooksSelect<true>;
-    'nested-after-read-hooks': NestedAfterReadHooksSelect<false> | NestedAfterReadHooksSelect<true>;
-    'chaining-hooks': ChainingHooksSelect<false> | ChainingHooksSelect<true>;
+    "nested-after-read-hooks":
+      | NestedAfterReadHooksSelect<false>
+      | NestedAfterReadHooksSelect<true>;
+    "chaining-hooks": ChainingHooksSelect<false> | ChainingHooksSelect<true>;
     relations: RelationsSelect<false> | RelationsSelect<true>;
-    'hooks-users': HooksUsersSelect<false> | HooksUsersSelect<true>;
-    'data-hooks': DataHooksSelect<false> | DataHooksSelect<true>;
-    'field-paths': FieldPathsSelect<false> | FieldPathsSelect<true>;
-    'value-hooks': ValueHooksSelect<false> | ValueHooksSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "hooks-users": HooksUsersSelect<false> | HooksUsersSelect<true>;
+    "data-hooks": DataHooksSelect<false> | DataHooksSelect<true>;
+    "field-paths": FieldPathsSelect<false> | FieldPathsSelect<true>;
+    "value-hooks": ValueHooksSelect<false> | ValueHooksSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
   };
   globals: {
-    'data-hooks-global': DataHooksGlobal;
+    "data-hooks-global": DataHooksGlobal;
   };
   globalsSelect: {
-    'data-hooks-global': DataHooksGlobalSelect<false> | DataHooksGlobalSelect<true>;
+    "data-hooks-global":
+      | DataHooksGlobalSelect<false>
+      | DataHooksGlobalSelect<true>;
   };
   locale: null;
   user: HooksUser & {
-    collection: 'hooks-users';
+    collection: "hooks-users";
   };
   jobs: {
     tasks: unknown;
@@ -156,7 +168,7 @@ export interface BeforeChangeHook {
 export interface BeforeValidate {
   id: string;
   title?: string | null;
-  selection?: ('a' | 'b') | null;
+  selection?: ("a" | "b") | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -267,7 +279,7 @@ export interface ChainingHook {
  */
 export interface HooksUser {
   id: string;
-  roles: ('admin' | 'user')[];
+  roles: ("admin" | "user")[];
   afterLoginHook?: boolean | null;
   updatedAt: string;
   createdAt: string;
@@ -633,60 +645,60 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'before-change-hooks';
+        relationTo: "before-change-hooks";
         value: string | BeforeChangeHook;
       } | null)
     | ({
-        relationTo: 'before-validate';
+        relationTo: "before-validate";
         value: string | BeforeValidate;
       } | null)
     | ({
-        relationTo: 'afterOperation';
+        relationTo: "afterOperation";
         value: string | AfterOperation;
       } | null)
     | ({
-        relationTo: 'context-hooks';
+        relationTo: "context-hooks";
         value: string | ContextHook;
       } | null)
     | ({
-        relationTo: 'transforms';
+        relationTo: "transforms";
         value: string | Transform;
       } | null)
     | ({
-        relationTo: 'hooks';
+        relationTo: "hooks";
         value: string | Hook;
       } | null)
     | ({
-        relationTo: 'nested-after-read-hooks';
+        relationTo: "nested-after-read-hooks";
         value: string | NestedAfterReadHook;
       } | null)
     | ({
-        relationTo: 'chaining-hooks';
+        relationTo: "chaining-hooks";
         value: string | ChainingHook;
       } | null)
     | ({
-        relationTo: 'relations';
+        relationTo: "relations";
         value: string | Relation;
       } | null)
     | ({
-        relationTo: 'hooks-users';
+        relationTo: "hooks-users";
         value: string | HooksUser;
       } | null)
     | ({
-        relationTo: 'data-hooks';
+        relationTo: "data-hooks";
         value: string | DataHook;
       } | null)
     | ({
-        relationTo: 'field-paths';
+        relationTo: "field-paths";
         value: string | FieldPath;
       } | null)
     | ({
-        relationTo: 'value-hooks';
+        relationTo: "value-hooks";
         value: string | ValueHook;
       } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: 'hooks-users';
+    relationTo: "hooks-users";
     value: string | HooksUser;
   };
   updatedAt: string;
@@ -699,7 +711,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: string;
   user: {
-    relationTo: 'hooks-users';
+    relationTo: "hooks-users";
     value: string | HooksUser;
   };
   key?: string | null;
@@ -1008,8 +1020,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

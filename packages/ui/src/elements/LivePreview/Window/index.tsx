@@ -1,8 +1,8 @@
 'use client'
 
-import type { EditViewProps } from 'payload'
+import type { EditViewProps } from '@altenar/payload'
 
-import { reduceFieldsToValues } from 'payload/shared'
+import { reduceFieldsToValues } from '@altenar/payload/shared'
 import React, { useEffect } from 'react'
 
 import { useAllFormFields } from '../../../forms/Form/context.js'

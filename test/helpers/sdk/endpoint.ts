@@ -1,7 +1,7 @@
-import type { Endpoint, PayloadHandler } from 'payload'
+import type { Endpoint, PayloadHandler } from '@altenar/payload'
 
 import { status as httpStatus } from 'http-status'
-import { addDataAndFileToRequest } from 'payload'
+import { addDataAndFileToRequest } from '@altenar/payload'
 
 export const handler: PayloadHandler = async (req) => {
   await addDataAndFileToRequest(req)

@@ -1,4 +1,4 @@
-import type { FileData, PayloadRequest } from 'payload'
+import type { FileData, PayloadRequest } from '@altenar/payload'
 
 import type { File } from '../types.js'
 

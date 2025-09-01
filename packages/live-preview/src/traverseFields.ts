@@ -1,4 +1,4 @@
-import type { DocumentEvent, FieldSchemaJSON } from 'payload'
+import type { DocumentEvent, FieldSchemaJSON } from '@altenar/payload'
 
 import type { PopulationsByCollection } from './types.js'
 

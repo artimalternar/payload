@@ -1,4 +1,4 @@
-import type { CollectionSlug, Data, ListQuery } from 'payload'
+import type { CollectionSlug, Data, ListQuery } from '@altenar/payload'
 
 import { createContext, use } from 'react'
 

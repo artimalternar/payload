@@ -1,4 +1,4 @@
-import type { CollectionConfig, PayloadRequest } from 'payload'
+import type { CollectionConfig, PayloadRequest } from '@altenar/payload'
 
 import type { NestedDocsPluginConfig } from '../types.js'
 

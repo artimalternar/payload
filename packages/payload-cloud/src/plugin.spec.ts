@@ -1,9 +1,9 @@
-import type { Config, Payload } from 'payload'
+import type { Config, Payload } from '@altenar/payload'
 
 import { jest } from '@jest/globals'
-import { nodemailerAdapter } from '@payloadcms/email-nodemailer'
+import { nodemailerAdapter } from '@altenar-payloadcms/email-nodemailer'
 import nodemailer from 'nodemailer'
-import { defaults } from 'payload'
+import { defaults } from '@altenar/payload'
 
 // TO-DO: this would be needed for the TO-DO tests below.
 // maybe we have to use jest.unstable_mockModule? (already tried)

@@ -1,7 +1,7 @@
-import type { AdminViewProps } from 'payload'
+import type { AdminViewProps } from '@altenar/payload'
 
-import { DefaultTemplate } from '@payloadcms/next/templates'
-import { Gutter } from '@payloadcms/ui'
+import { DefaultTemplate } from '@altenar-payloadcms/next/templates'
+import { Gutter } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomDefaultRootView: React.FC<AdminViewProps> = ({

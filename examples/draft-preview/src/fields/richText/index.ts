@@ -1,7 +1,7 @@
-import type { RichTextElement, RichTextLeaf } from '@payloadcms/richtext-slate'
-import type { RichTextField } from 'payload'
+import type { RichTextElement, RichTextLeaf } from '@altenar-payloadcms/richtext-slate'
+import type { RichTextField } from '@altenar/payload'
 
-import { slateEditor } from '@payloadcms/richtext-slate'
+import { slateEditor } from '@altenar-payloadcms/richtext-slate'
 
 import deepMerge from '../../utilities/deepMerge'
 import link from '../link'

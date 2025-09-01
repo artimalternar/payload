@@ -1,6 +1,6 @@
 // @ts-check
 
-import payloadEsLintConfig from '@payloadcms/eslint-config'
+import payloadEsLintConfig from '@altenar-payloadcms/eslint-config'
 
 export const defaultESLintIgnores = [
   '**/.temp',

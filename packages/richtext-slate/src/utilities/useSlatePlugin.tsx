@@ -1,6 +1,6 @@
 import type { Editor } from 'slate'
 
-import { useAddClientFunction } from '@payloadcms/ui'
+import { useAddClientFunction } from '@altenar-payloadcms/ui'
 
 import { useSlateProps } from './SlatePropsProvider.js'
 

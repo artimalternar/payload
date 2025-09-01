@@ -9,7 +9,7 @@ import type {
   Operation,
   PayloadRequest,
   SanitizedFieldPermissions,
-} from 'payload'
+} from '@altenar/payload'
 
 export type RenderFieldArgs = {
   clientFieldSchemaMap?: ClientFieldSchemaMap

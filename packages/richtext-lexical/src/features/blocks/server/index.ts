@@ -5,9 +5,9 @@ import type {
   Config,
   FieldSchemaMap,
   FlattenedBlocksField,
-} from 'payload'
+} from '@altenar/payload'
 
-import { fieldsToJSONSchema, flattenAllFields, sanitizeFields } from 'payload'
+import { fieldsToJSONSchema, flattenAllFields, sanitizeFields } from '@altenar/payload'
 
 import { createServerFeature } from '../../../utilities/createServerFeature.js'
 import { createNode } from '../../typeUtilities.js'
@@ -75,7 +75,7 @@ export const BlocksFeature = createServerFeature<BlocksFeatureProps, BlocksFeatu
     }
 
     return {
-      ClientFeature: '@payloadcms/richtext-lexical/client#BlocksFeatureClient',
+      ClientFeature: '@altenar-payloadcms/richtext-lexical/client#BlocksFeatureClient',
       generatedTypes: {
         modifyOutputSchema: ({
           collectionIDFieldTypes,

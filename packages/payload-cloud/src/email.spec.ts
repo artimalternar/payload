@@ -1,8 +1,8 @@
-import type { Config, Payload } from 'payload'
+import type { Config, Payload } from '@altenar/payload'
 
 import { jest } from '@jest/globals'
 import nodemailer from 'nodemailer'
-import { defaults } from 'payload'
+import { defaults } from '@altenar/payload'
 
 import { payloadCloudEmail } from './email.js'
 

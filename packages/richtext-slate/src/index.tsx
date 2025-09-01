@@ -1,6 +1,6 @@
-import type { Config, RichTextAdapterProvider } from 'payload'
+import type { Config, RichTextAdapterProvider } from '@altenar/payload'
 
-import { sanitizeFields, withNullableJSONSchemaType } from 'payload'
+import { sanitizeFields, withNullableJSONSchemaType } from '@altenar/payload'
 
 import type { AdapterArguments } from './types.js'
 
@@ -47,16 +47,16 @@ export function slateEditor(
     }
 
     return {
-      CellComponent: '@payloadcms/richtext-slate/rsc#RscEntrySlateCell',
+      CellComponent: '@altenar-payloadcms/richtext-slate/rsc#RscEntrySlateCell',
       FieldComponent: {
-        path: '@payloadcms/richtext-slate/rsc#RscEntrySlateField',
+        path: '@altenar-payloadcms/richtext-slate/rsc#RscEntrySlateField',
         serverProps: {
           args,
         },
       },
       generateImportMap: ({ addToImportMap }) => {
-        addToImportMap('@payloadcms/richtext-slate/rsc#RscEntrySlateCell')
-        addToImportMap('@payloadcms/richtext-slate/rsc#RscEntrySlateField')
+        addToImportMap('@altenar-payloadcms/richtext-slate/rsc#RscEntrySlateCell')
+        addToImportMap('@altenar-payloadcms/richtext-slate/rsc#RscEntrySlateField')
         Object.values(leafTypes).forEach((leaf) => {
           if (leaf.Button) {
             addToImportMap(leaf.Button)

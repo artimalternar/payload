@@ -1,8 +1,8 @@
 'use server'
 
-import type { CollectionSlug } from 'payload'
+import type { CollectionSlug } from '@altenar/payload'
 
-import { getPayload } from 'payload'
+import { getPayload } from '@altenar/payload'
 
 import { setPayloadAuthCookie } from '../utilities/setPayloadAuthCookie.js'
 

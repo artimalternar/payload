@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { getPayload } from 'payload'
+import { getPayload } from '@altenar/payload'
 import React from 'react'
 
 import config from '../../../../payload.config'

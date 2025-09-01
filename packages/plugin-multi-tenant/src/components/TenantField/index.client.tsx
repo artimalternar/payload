@@ -1,8 +1,8 @@
 'use client'
 
-import type { RelationshipFieldClientProps, StaticLabel } from 'payload'
+import type { RelationshipFieldClientProps, StaticLabel } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import {
   ConfirmationModal,
   RelationshipField,
@@ -12,7 +12,7 @@ import {
   useFormModified,
   useModal,
   useTranslation,
-} from '@payloadcms/ui'
+} from '@altenar-payloadcms/ui'
 import React from 'react'
 
 import type {

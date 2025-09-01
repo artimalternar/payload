@@ -1,5 +1,5 @@
 import type { Form } from '@/payload-types'
-import { RequiredDataFromCollectionSlug } from 'payload'
+import { RequiredDataFromCollectionSlug } from '@altenar/payload'
 
 type ContactArgs = {
   contactForm: Form

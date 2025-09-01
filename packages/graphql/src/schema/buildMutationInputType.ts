@@ -24,7 +24,7 @@ import type {
   TextareaField,
   TextField,
   UploadField,
-} from 'payload'
+} from '@altenar/payload'
 
 import {
   GraphQLBoolean,
@@ -36,8 +36,8 @@ import {
   GraphQLNonNull,
   GraphQLString,
 } from 'graphql'
-import { flattenTopLevelFields, toWords } from 'payload'
-import { fieldAffectsData, optionIsObject, tabHasName } from 'payload/shared'
+import { flattenTopLevelFields, toWords } from '@altenar/payload'
+import { fieldAffectsData, optionIsObject, tabHasName } from '@altenar/payload/shared'
 
 import { GraphQLJSON } from '../packages/graphql-type-json/index.js'
 import { combineParentName } from '../utilities/combineParentName.js'

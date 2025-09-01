@@ -1,6 +1,6 @@
 import { getUserTenantIDs } from '@/utilities/getUserTenantIDs'
 import { isSuperAdmin } from '../../../access/isSuperAdmin'
-import { Access } from 'payload'
+import { Access } from '@altenar/payload'
 
 /**
  * Tenant admins and super admins can will be allowed access

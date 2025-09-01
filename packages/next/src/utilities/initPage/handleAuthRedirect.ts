@@ -1,6 +1,6 @@
-import type { TypedUser } from 'payload'
+import type { TypedUser } from '@altenar/payload'
 
-import { formatAdminURL } from 'payload/shared'
+import { formatAdminURL } from '@altenar/payload/shared'
 import * as qs from 'qs-esm'
 
 type Args = {

@@ -1,4 +1,4 @@
-import type { RichTextField, Validate } from 'payload'
+import type { RichTextField, Validate } from '@altenar/payload'
 
 import type { AdapterArguments } from '../types.js'
 

@@ -1,5 +1,5 @@
-import { mongooseAdapter } from '@payloadcms/db-mongodb'
-import { formBuilderPlugin } from '@payloadcms/plugin-form-builder'
+import { mongooseAdapter } from '@altenar-payloadcms/db-mongodb'
+import { formBuilderPlugin } from '@altenar-payloadcms/plugin-form-builder'
 import {
   BoldFeature,
   FixedToolbarFeature,
@@ -8,9 +8,9 @@ import {
   ItalicFeature,
   lexicalEditor,
   LinkFeature,
-} from '@payloadcms/richtext-lexical'
+} from '@altenar-payloadcms/richtext-lexical'
 import path from 'path'
-import { buildConfig } from 'payload'
+import { buildConfig } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import { Pages } from './collections/Pages'

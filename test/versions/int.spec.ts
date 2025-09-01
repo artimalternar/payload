@@ -1,9 +1,9 @@
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
-import { schedulePublishHandler } from '@payloadcms/ui/utilities/schedulePublishHandler'
+import { schedulePublishHandler } from '@altenar-payloadcms/ui/utilities/schedulePublishHandler'
 import path from 'path'
-import { createLocalReq, ValidationError } from 'payload'
-import { wait } from 'payload/shared'
+import { createLocalReq, ValidationError } from '@altenar/payload'
+import { wait } from '@altenar/payload/shared'
 import * as qs from 'qs-esm'
 import { fileURLToPath } from 'url'
 

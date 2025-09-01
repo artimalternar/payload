@@ -17,10 +17,10 @@ import type {
   SelectType,
   TabAsField,
   Validate,
-} from 'payload'
+} from '@altenar/payload'
 
 import ObjectIdImport from 'bson-objectid'
-import { getBlockSelect, stripUnselectedFields } from 'payload'
+import { getBlockSelect, stripUnselectedFields } from '@altenar/payload'
 import {
   deepCopyObjectSimple,
   fieldAffectsData,
@@ -30,7 +30,7 @@ import {
   fieldIsLocalized,
   getFieldPaths,
   tabHasName,
-} from 'payload/shared'
+} from '@altenar/payload/shared'
 
 import type { RenderFieldMethod } from './types.js'
 

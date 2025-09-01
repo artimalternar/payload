@@ -10,8 +10,8 @@ import {
   getQueryDraftsSort,
   type JoinQuery,
   type SanitizedCollectionConfig,
-} from 'payload'
-import { fieldShouldBeLocalized } from 'payload/shared'
+} from '@altenar/payload'
+import { fieldShouldBeLocalized } from '@altenar/payload/shared'
 
 import type { MongooseAdapter } from '../index.js'
 import type { CollectionModel } from '../types.js'

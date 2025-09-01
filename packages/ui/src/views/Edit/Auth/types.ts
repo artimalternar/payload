@@ -1,4 +1,4 @@
-import type { SanitizedCollectionConfig } from 'payload'
+import type { SanitizedCollectionConfig } from '@altenar/payload'
 
 export type Props = {
   className?: string

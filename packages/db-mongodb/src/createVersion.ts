@@ -1,4 +1,4 @@
-import { buildVersionCollectionFields, type CreateVersion } from 'payload'
+import { buildVersionCollectionFields, type CreateVersion } from '@altenar/payload'
 
 import type { MongooseAdapter } from './index.js'
 

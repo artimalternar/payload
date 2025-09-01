@@ -1,4 +1,4 @@
-import type { SingleRelationshipField } from 'payload'
+import type { SingleRelationshipField } from '@altenar/payload'
 
 export const createParentField = (
   relationTo: string,

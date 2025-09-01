@@ -1,4 +1,4 @@
-import type { MongooseAdapter } from '@payloadcms/db-mongodb'
+import type { MongooseAdapter } from '@altenar-payloadcms/db-mongodb'
 import type { PostgresAdapter } from '@payloadcms/db-postgres'
 import type { NextRESTClient } from 'helpers/NextRESTClient.js'
 import type {
@@ -7,12 +7,12 @@ import type {
   PayloadRequest,
   TypeWithID,
   ValidationError,
-} from 'payload'
+} from '@altenar/payload'
 
 import {
   migrateRelationshipsV2_V3,
   migrateVersionsV1_V2,
-} from '@payloadcms/db-mongodb/migration-utils'
+} from '@altenar-payloadcms/db-mongodb/migration-utils'
 import { randomUUID } from 'crypto'
 import * as drizzlePg from 'drizzle-orm/pg-core'
 import * as drizzleSqlite from 'drizzle-orm/sqlite-core'
@@ -25,7 +25,7 @@ import {
   isolateObjectProperty,
   killTransaction,
   QueryError,
-} from 'payload'
+} from '@altenar/payload'
 import { assert } from 'ts-essentials'
 import { fileURLToPath } from 'url'
 

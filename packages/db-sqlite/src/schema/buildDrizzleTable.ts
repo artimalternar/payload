@@ -1,4 +1,4 @@
-import type { BuildDrizzleTable, RawColumn } from '@payloadcms/drizzle/types'
+import type { BuildDrizzleTable, RawColumn } from '@altenar-payloadcms/drizzle/types'
 import type { ForeignKeyBuilder, IndexBuilder } from 'drizzle-orm/sqlite-core'
 
 import { sql } from 'drizzle-orm'

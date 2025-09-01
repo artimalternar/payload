@@ -7,7 +7,7 @@ import type {
   Payload,
   PayloadRequest,
   StaticLabel,
-} from 'payload'
+} from '@altenar/payload'
 
 export type DocToSync = {
   [key: string]: any

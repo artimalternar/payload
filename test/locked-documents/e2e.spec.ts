@@ -3,8 +3,8 @@ import type { Page } from '@playwright/test'
 import { expect, test } from '@playwright/test'
 import { goToNextPage } from 'helpers/e2e/goToNextPage.js'
 import * as path from 'path'
-import { mapAsync } from 'payload'
-import { wait } from 'payload/shared'
+import { mapAsync } from '@altenar/payload'
+import { wait } from '@altenar/payload/shared'
 import { fileURLToPath } from 'url'
 
 import type { PayloadTestSDK } from '../helpers/sdk/index.js'
@@ -859,7 +859,7 @@ describe('Locked Documents', () => {
         'email' in lockedDoc.docs[0].user.value &&
         lockedDoc.docs[0].user.value.email
 
-      expect(userEmail).toEqual('dev@payloadcms.com')
+      expect(userEmail).toEqual('payloadcms-dev@altenar.com')
     })
   })
 
@@ -950,7 +950,7 @@ describe('Locked Documents', () => {
         'email' in lockedDoc.docs[0].user.value &&
         lockedDoc.docs[0].user.value.email
 
-      expect(userEmail).toEqual('dev@payloadcms.com')
+      expect(userEmail).toEqual('payloadcms-dev@altenar.com')
     })
   })
 

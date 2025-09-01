@@ -1,7 +1,7 @@
 import type { PaginateOptions, PipelineStage } from 'mongoose'
-import type { Find } from 'payload'
+import type { Find } from '@altenar/payload'
 
-import { flattenWhereToOperators } from 'payload'
+import { flattenWhereToOperators } from '@altenar/payload'
 
 import type { MongooseAdapter } from './index.js'
 

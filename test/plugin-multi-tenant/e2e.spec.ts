@@ -1,9 +1,9 @@
 import type { Page } from '@playwright/test'
-import type { BasePayload } from 'payload'
+import type { BasePayload } from '@altenar/payload'
 
 import { expect, test } from '@playwright/test'
 import * as path from 'path'
-import { wait } from 'payload/shared'
+import { wait } from '@altenar/payload/shared'
 import { fileURLToPath } from 'url'
 
 import type { Config } from './payload-types.js'
@@ -225,7 +225,7 @@ test.describe('Multi Tenant', () => {
         ).toBeVisible()
         await expect(
           page.locator('.collection-list .table .cell-email', {
-            hasText: 'dev@payloadcms.com',
+            hasText: 'payloadcms-dev@altenar.com',
           }),
         ).toBeVisible()
       })
@@ -255,7 +255,7 @@ test.describe('Multi Tenant', () => {
         ).toBeHidden()
         await expect(
           page.locator('.collection-list .table .cell-email', {
-            hasText: 'dev@payloadcms.com',
+            hasText: 'payloadcms-dev@altenar.com',
           }),
         ).toBeHidden()
       })

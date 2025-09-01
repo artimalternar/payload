@@ -1,7 +1,7 @@
 import type { ReadonlyRequestCookies } from 'next/dist/server/web/spec-extension/adapters/request-cookies.js'
-import type { SanitizedConfig } from 'payload'
+import type { SanitizedConfig } from '@altenar/payload'
 
-import { defaultTheme, type Theme } from '@payloadcms/ui'
+import { defaultTheme, type Theme } from '@altenar-payloadcms/ui'
 
 type GetRequestLanguageArgs = {
   config: SanitizedConfig

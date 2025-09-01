@@ -1,8 +1,8 @@
 'use client'
 
-import type { GenericLabelProps } from 'payload'
+import type { GenericLabelProps } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import React from 'react'
 
 import { useForm } from '../../forms/Form/context.js'

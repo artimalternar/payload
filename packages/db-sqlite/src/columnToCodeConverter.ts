@@ -1,4 +1,4 @@
-import type { ColumnToCodeConverter } from '@payloadcms/drizzle/types'
+import type { ColumnToCodeConverter } from '@altenar-payloadcms/drizzle/types'
 
 export const columnToCodeConverter: ColumnToCodeConverter = ({
   adapter,

@@ -1,14 +1,14 @@
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
 import { jest } from '@jest/globals'
 
 import { resendAdapter } from './index.js'
 
 describe('email-resend', () => {
-  const defaultFromAddress = 'dev@payloadcms.com'
+  const defaultFromAddress = 'payloadcms-dev@altenar.com'
   const defaultFromName = 'Payload CMS'
   const apiKey = 'test-api-key'
-  const from = 'dev@payloadcms.com'
+  const from = 'payloadcms-dev@altenar.com'
   const to = from
   const subject = 'This was sent on init'
   const text = 'This is my message body'

@@ -1,4 +1,4 @@
-import type { PayloadRequest, SchedulePublishTaskInput } from 'payload'
+import type { PayloadRequest, SchedulePublishTaskInput } from '@altenar/payload'
 
 export type SchedulePublishHandlerArgs = {
   date?: Date

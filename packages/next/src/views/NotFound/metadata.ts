@@ -1,6 +1,6 @@
-import type { I18nClient } from '@payloadcms/translations'
+import type { I18nClient } from '@altenar-payloadcms/translations'
 import type { Metadata } from 'next'
-import type { SanitizedConfig } from 'payload'
+import type { SanitizedConfig } from '@altenar/payload'
 
 import { generateMetadata } from '../../utilities/meta.js'
 

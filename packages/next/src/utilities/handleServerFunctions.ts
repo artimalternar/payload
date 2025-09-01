@@ -1,10 +1,10 @@
-import type { ServerFunction, ServerFunctionHandler } from 'payload'
+import type { ServerFunction, ServerFunctionHandler } from '@altenar/payload'
 
-import { copyDataFromLocaleHandler } from '@payloadcms/ui/rsc'
-import { buildFormStateHandler } from '@payloadcms/ui/utilities/buildFormState'
-import { buildTableStateHandler } from '@payloadcms/ui/utilities/buildTableState'
-import { getFolderResultsComponentAndDataHandler } from '@payloadcms/ui/utilities/getFolderResultsComponentAndData'
-import { schedulePublishHandler } from '@payloadcms/ui/utilities/schedulePublishHandler'
+import { copyDataFromLocaleHandler } from '@altenar-payloadcms/ui/rsc'
+import { buildFormStateHandler } from '@altenar-payloadcms/ui/utilities/buildFormState'
+import { buildTableStateHandler } from '@altenar-payloadcms/ui/utilities/buildTableState'
+import { getFolderResultsComponentAndDataHandler } from '@altenar-payloadcms/ui/utilities/getFolderResultsComponentAndData'
+import { schedulePublishHandler } from '@altenar-payloadcms/ui/utilities/schedulePublishHandler'
 
 import { renderDocumentHandler } from '../views/Document/handleServerFunction.js'
 import { renderDocumentSlotsHandler } from '../views/Document/renderDocumentSlots.js'

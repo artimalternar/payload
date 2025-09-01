@@ -1,6 +1,6 @@
-import type { AcceptedLanguages } from '@payloadcms/translations'
+import type { AcceptedLanguages } from '@altenar-payloadcms/translations'
 
-import { initI18n } from '@payloadcms/translations'
+import { initI18n } from '@altenar-payloadcms/translations'
 
 import type { SanitizedConfig } from '../config/types.js'
 

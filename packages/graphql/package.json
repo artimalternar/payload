@@ -1,18 +1,18 @@
 {
-  "name": "@payloadcms/graphql",
-  "version": "3.53.0",
+  "name": "@altenar-payloadcms/graphql",
+  "version": "3.54.15",
   "homepage": "https://payloadcms.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/payloadcms/payload.git",
+    "url": "https://github.com/artimalternar/payload",
     "directory": "packages/graphql"
   },
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "maintainers": [
     {
       "name": "Payload",
-      "email": "info@payloadcms.com",
+      "email": "payloadcms@altenar.com",
       "url": "https://payloadcms.com"
     }
   ],
@@ -59,14 +59,14 @@
     "tsx": "4.19.2"
   },
   "devDependencies": {
-    "@payloadcms/eslint-config": "workspace:*",
+    "@altenar-payloadcms/eslint-config": "workspace:*",
+    "@altenar/payload": "workspace:*",
     "@types/pluralize": "^0.0.33",
-    "graphql-http": "^1.22.0",
-    "payload": "workspace:*"
+    "graphql-http": "^1.22.0"
   },
   "peerDependencies": {
-    "graphql": "^16.8.1",
-    "payload": "workspace:*"
+    "@altenar/payload": "workspace:*",
+    "graphql": "^16.8.1"
   },
   "publishConfig": {
     "exports": {

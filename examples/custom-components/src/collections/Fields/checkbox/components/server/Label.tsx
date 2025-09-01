@@ -1,6 +1,6 @@
-import type { CheckboxFieldLabelServerComponent } from 'payload'
+import type { CheckboxFieldLabelServerComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomCheckboxFieldLabelServer: CheckboxFieldLabelServerComponent = ({

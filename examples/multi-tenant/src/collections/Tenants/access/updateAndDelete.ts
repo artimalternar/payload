@@ -1,6 +1,6 @@
 import { isSuperAdmin } from '@/access/isSuperAdmin'
 import { getUserTenantIDs } from '@/utilities/getUserTenantIDs'
-import { Access } from 'payload'
+import { Access } from '@altenar/payload'
 
 export const updateAndDeleteAccess: Access = ({ req }) => {
   if (!req.user) {

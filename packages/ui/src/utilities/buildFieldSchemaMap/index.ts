@@ -1,7 +1,7 @@
-import type { I18n } from '@payloadcms/translations'
-import type { Field, FieldSchemaMap, SanitizedConfig, TextField } from 'payload'
+import type { I18n } from '@altenar-payloadcms/translations'
+import type { Field, FieldSchemaMap, SanitizedConfig, TextField } from '@altenar/payload'
 
-import { confirmPassword, password } from 'payload/shared'
+import { confirmPassword, password } from '@altenar/payload/shared'
 
 import { traverseFields } from './traverseFields.js'
 

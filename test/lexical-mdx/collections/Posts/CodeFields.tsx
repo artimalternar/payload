@@ -1,8 +1,8 @@
 'use client'
 
-import type { CodeFieldClient, CodeFieldClientProps } from 'payload'
+import type { CodeFieldClient, CodeFieldClientProps } from '@altenar/payload'
 
-import { CodeField, useFormFields } from '@payloadcms/ui'
+import { CodeField, useFormFields } from '@altenar-payloadcms/ui'
 import React, { useMemo } from 'react'
 
 import { languages } from './shared.js'

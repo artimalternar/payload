@@ -1,12 +1,12 @@
-import type { JoinQuery, SanitizedJoins, Where } from 'payload'
+import type { JoinQuery, SanitizedJoins, Where } from '@altenar/payload'
 
 import {
   appendVersionToQueryKey,
   buildVersionCollectionFields,
   combineQueries,
   getQueryDraftsSort,
-} from 'payload'
-import { fieldShouldBeLocalized } from 'payload/shared'
+} from '@altenar/payload'
+import { fieldShouldBeLocalized } from '@altenar/payload/shared'
 
 import type { MongooseAdapter } from '../index.js'
 

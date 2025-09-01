@@ -1,6 +1,6 @@
-import type { SanitizedConfig } from 'payload'
+import type { SanitizedConfig } from '@altenar/payload'
 
-import { generateSchema } from '@payloadcms/graphql/utilities'
+import { generateSchema } from '@altenar-payloadcms/graphql/utilities'
 import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'

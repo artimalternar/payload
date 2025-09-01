@@ -1,6 +1,6 @@
 'use client'
 
-import type { Locale } from 'payload'
+import type { Locale } from '@altenar/payload'
 
 import { useSearchParams } from 'next/navigation.js'
 import React, { createContext, use, useEffect, useRef, useState } from 'react'

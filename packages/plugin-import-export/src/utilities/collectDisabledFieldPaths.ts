@@ -1,7 +1,7 @@
-import type { Field } from 'payload'
+import type { Field } from '@altenar/payload'
 
-import { traverseFields } from 'payload'
-import { fieldAffectsData } from 'payload/shared'
+import { traverseFields } from '@altenar/payload'
+import { fieldAffectsData } from '@altenar/payload/shared'
 
 /**
  * Recursively traverses a Payload field schema to collect all field paths

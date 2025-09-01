@@ -6,9 +6,9 @@ import {
   useAuth,
   useRouteTransition,
   useTranslation,
-} from '@payloadcms/ui'
+} from '@altenar-payloadcms/ui'
 import { useRouter } from 'next/navigation.js'
-import { formatAdminURL } from 'payload/shared'
+import { formatAdminURL } from '@altenar/payload/shared'
 import React, { useEffect } from 'react'
 
 import './index.scss'

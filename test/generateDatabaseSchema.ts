@@ -1,5 +1,5 @@
 import path from 'path'
-import { getPayload, type SanitizedConfig } from 'payload'
+import { getPayload, type SanitizedConfig } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import { generateDatabaseAdapter } from './generateDatabaseAdapter.js'

@@ -1,4 +1,4 @@
-import type { ImportMap, SanitizedConfig } from 'payload'
+import type { ImportMap, SanitizedConfig } from '@altenar/payload'
 
 export type Args = {
   /**

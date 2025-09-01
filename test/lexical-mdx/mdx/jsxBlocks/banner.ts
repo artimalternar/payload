@@ -1,6 +1,6 @@
-import type { Block } from 'payload'
+import type { Block } from '@altenar/payload'
 
-import { BlocksFeature, lexicalEditor, TreeViewFeature } from '@payloadcms/richtext-lexical'
+import { BlocksFeature, lexicalEditor, TreeViewFeature } from '@altenar-payloadcms/richtext-lexical'
 
 import { bannerTypes } from '../../collections/Posts/shared.js'
 import { InlineCodeBlock } from './inlineCode.js'

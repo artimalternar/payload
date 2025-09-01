@@ -1,4 +1,4 @@
-import type { ArrayField, Field } from 'payload'
+import type { ArrayField, Field } from '@altenar/payload'
 
 import type { LinkAppearances } from './link'
 

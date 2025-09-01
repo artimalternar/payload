@@ -1,20 +1,20 @@
 {
-  "name": "@payloadcms/eslint-plugin",
+  "name": "@altenar-payloadcms/eslint-plugin",
   "version": "3.28.0",
   "description": "Payload plugin for ESLint",
   "keywords": [],
   "homepage": "https://payloadcms.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/payloadcms/payload.git",
+    "url": "https://github.com/artimalternar/payload",
     "directory": "packages/eslint-plugin"
   },
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "maintainers": [
     {
       "name": "Payload",
-      "email": "info@payloadcms.com",
+      "email": "payloadcms@altenar.com",
       "url": "https://payloadcms.com"
     }
   ],

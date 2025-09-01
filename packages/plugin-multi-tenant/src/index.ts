@@ -1,5 +1,5 @@
-import type { AcceptedLanguages } from '@payloadcms/translations'
-import type { CollectionConfig, Config } from 'payload'
+import type { AcceptedLanguages } from '@altenar-payloadcms/translations'
+import type { CollectionConfig, Config } from '@altenar/payload'
 
 import chalk from 'chalk'
 
@@ -309,7 +309,7 @@ export const multiTenantPlugin =
           admin: {
             components: {
               Field: {
-                path: '@payloadcms/plugin-multi-tenant/client#WatchTenantCollection',
+                path: '@altenar-payloadcms/plugin-multi-tenant/client#WatchTenantCollection',
               },
             },
           },
@@ -434,7 +434,7 @@ export const multiTenantPlugin =
         useAsTitle: tenantCollection.admin?.useAsTitle || 'id',
         userHasAccessToAllTenants,
       },
-      path: '@payloadcms/plugin-multi-tenant/rsc#TenantSelectionProvider',
+      path: '@altenar-payloadcms/plugin-multi-tenant/rsc#TenantSelectionProvider',
     })
 
     /**
@@ -442,7 +442,7 @@ export const multiTenantPlugin =
      */
     if (globalCollectionSlugs.length) {
       incomingConfig.admin.components.actions.push({
-        path: '@payloadcms/plugin-multi-tenant/rsc#GlobalViewRedirect',
+        path: '@altenar-payloadcms/plugin-multi-tenant/rsc#GlobalViewRedirect',
         serverProps: {
           basePath,
           globalSlugs: globalCollectionSlugs,
@@ -469,7 +469,7 @@ export const multiTenantPlugin =
         ],
         label: pluginConfig.tenantSelectorLabel || undefined,
       },
-      path: '@payloadcms/plugin-multi-tenant/rsc#TenantSelector',
+      path: '@altenar-payloadcms/plugin-multi-tenant/rsc#TenantSelector',
     })
 
     /**

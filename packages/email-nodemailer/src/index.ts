@@ -1,10 +1,10 @@
 /* eslint-disable no-console */
 import type { Transporter } from 'nodemailer'
 import type SMTPConnection from 'nodemailer/lib/smtp-connection'
-import type { EmailAdapter } from 'payload'
+import type { EmailAdapter } from '@altenar/payload'
 
 import nodemailer from 'nodemailer'
-import { InvalidConfiguration } from 'payload'
+import { InvalidConfiguration } from '@altenar/payload'
 
 export type NodemailerAdapterArgs = {
   defaultFromAddress: string
@@ -52,7 +52,7 @@ async function buildEmail(emailConfig?: NodemailerAdapterArgs): Promise<{
     }
 
     return {
-      defaultFromAddress: 'info@payloadcms.com',
+      defaultFromAddress: 'payloadcms@altenar.com',
       defaultFromName: 'Payload',
       transport,
     }

@@ -1,10 +1,10 @@
-import type { I18nClient } from '@payloadcms/translations'
+import type { I18nClient } from '@altenar-payloadcms/translations'
 import type {
   ClientCollectionConfig,
   PaginatedDocs,
   RelationshipFieldClient,
   ResolvedFilterOptions,
-} from 'payload'
+} from '@altenar/payload'
 
 import type { DefaultFilterProps } from '../types.js'
 

@@ -1,6 +1,6 @@
-import type { ArrayField, Block, TextFieldSingleValidation } from 'payload'
+import type { ArrayField, Block, TextFieldSingleValidation } from '@altenar/payload'
 
-import { BlocksFeature, FixedToolbarFeature, lexicalEditor } from '@payloadcms/richtext-lexical'
+import { BlocksFeature, FixedToolbarFeature, lexicalEditor } from '@altenar-payloadcms/richtext-lexical'
 
 import { textFieldsSlug } from '../../slugs.js'
 

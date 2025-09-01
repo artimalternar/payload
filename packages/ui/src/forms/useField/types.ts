@@ -1,4 +1,4 @@
-import type { FieldState, FilterOptionsResult, Option, Row, Validate } from 'payload'
+import type { FieldState, FilterOptionsResult, Option, Row, Validate } from '@altenar/payload'
 
 export type Options = {
   disableFormData?: boolean

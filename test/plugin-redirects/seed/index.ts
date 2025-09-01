@@ -1,4 +1,4 @@
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
 import type { PayloadRequest } from '../../../packages/payload/types.js'
 

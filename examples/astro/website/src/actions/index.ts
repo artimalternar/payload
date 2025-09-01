@@ -1,6 +1,6 @@
 import { defineAction } from 'astro:actions'
 import { z } from 'astro:schema'
-import { getPayload } from 'payload'
+import { getPayload } from '@altenar/payload'
 import { config } from 'payload-app'
 
 export const server = {

@@ -1,6 +1,6 @@
-import type { FlattenedArrayField } from 'payload'
+import type { FlattenedArrayField } from '@altenar/payload'
 
-import { fieldShouldBeLocalized } from 'payload/shared'
+import { fieldShouldBeLocalized } from '@altenar/payload/shared'
 
 import type { DrizzleAdapter } from '../../types.js'
 import type {

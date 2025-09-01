@@ -59,7 +59,7 @@ describe('Server Functions', () => {
 
       await page.reload()
       await page.goto(`${serverURL}/admin/account`)
-      await expect(page.locator('h1[title="dev@payloadcms.com"]')).toBeVisible()
+      await expect(page.locator('h1[title="payloadcms-dev@altenar.com"]')).toBeVisible()
     })
 
     test('should refresh user from refresh server function', async () => {

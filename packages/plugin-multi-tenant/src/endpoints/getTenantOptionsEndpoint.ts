@@ -1,6 +1,6 @@
-import type { Endpoint } from 'payload'
+import type { Endpoint } from '@altenar/payload'
 
-import { APIError } from 'payload'
+import { APIError } from '@altenar/payload'
 
 import type { MultiTenantPluginConfig } from '../types.js'
 

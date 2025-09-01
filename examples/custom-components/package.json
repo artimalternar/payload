@@ -16,11 +16,11 @@
     "start": "cross-env NODE_OPTIONS=--no-deprecation next start"
   },
   "dependencies": {
-    "@payloadcms/db-mongodb": "latest",
-    "@payloadcms/graphql": "latest",
-    "@payloadcms/next": "latest",
-    "@payloadcms/richtext-lexical": "latest",
-    "@payloadcms/ui": "latest",
+    "@altenar-payloadcms/db-mongodb": "latest",
+    "@altenar-payloadcms/graphql": "latest",
+    "@altenar-payloadcms/next": "latest",
+    "@altenar-payloadcms/richtext-lexical": "latest",
+    "@altenar-payloadcms/ui": "latest",
     "cross-env": "^7.0.3",
     "dotenv": "^8.2.0",
     "graphql": "^16.9.0",

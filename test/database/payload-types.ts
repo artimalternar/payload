@@ -13,53 +13,53 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji";
 
 export interface Config {
   auth: {
@@ -70,56 +70,74 @@ export interface Config {
     noTimeStamps: NoTimeStamp;
     categories: Category;
     simple: Simple;
-    'categories-custom-id': CategoriesCustomId;
+    "categories-custom-id": CategoriesCustomId;
     posts: Post;
-    'error-on-unnamed-fields': ErrorOnUnnamedField;
-    'default-values': DefaultValue;
-    'relation-a': RelationA;
-    'relation-b': RelationB;
-    'pg-migrations': PgMigration;
-    'custom-schema': CustomSchema;
+    "error-on-unnamed-fields": ErrorOnUnnamedField;
+    "default-values": DefaultValue;
+    "relation-a": RelationA;
+    "relation-b": RelationB;
+    "pg-migrations": PgMigration;
+    "custom-schema": CustomSchema;
     places: Place;
-    'virtual-relations': VirtualRelation;
-    'fields-persistance': FieldsPersistance;
-    'custom-ids': CustomId;
-    'fake-custom-ids': FakeCustomId;
-    'relationships-migration': RelationshipsMigration;
-    'compound-indexes': CompoundIndex;
+    "virtual-relations": VirtualRelation;
+    "fields-persistance": FieldsPersistance;
+    "custom-ids": CustomId;
+    "fake-custom-ids": FakeCustomId;
+    "relationships-migration": RelationshipsMigration;
+    "compound-indexes": CompoundIndex;
     aliases: Alias;
-    'blocks-docs': BlocksDoc;
-    'unique-fields': UniqueField;
+    "blocks-docs": BlocksDoc;
+    "unique-fields": UniqueField;
     users: User;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
     noTimeStamps: NoTimeStampsSelect<false> | NoTimeStampsSelect<true>;
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
     simple: SimpleSelect<false> | SimpleSelect<true>;
-    'categories-custom-id': CategoriesCustomIdSelect<false> | CategoriesCustomIdSelect<true>;
+    "categories-custom-id":
+      | CategoriesCustomIdSelect<false>
+      | CategoriesCustomIdSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
-    'error-on-unnamed-fields': ErrorOnUnnamedFieldsSelect<false> | ErrorOnUnnamedFieldsSelect<true>;
-    'default-values': DefaultValuesSelect<false> | DefaultValuesSelect<true>;
-    'relation-a': RelationASelect<false> | RelationASelect<true>;
-    'relation-b': RelationBSelect<false> | RelationBSelect<true>;
-    'pg-migrations': PgMigrationsSelect<false> | PgMigrationsSelect<true>;
-    'custom-schema': CustomSchemaSelect<false> | CustomSchemaSelect<true>;
+    "error-on-unnamed-fields":
+      | ErrorOnUnnamedFieldsSelect<false>
+      | ErrorOnUnnamedFieldsSelect<true>;
+    "default-values": DefaultValuesSelect<false> | DefaultValuesSelect<true>;
+    "relation-a": RelationASelect<false> | RelationASelect<true>;
+    "relation-b": RelationBSelect<false> | RelationBSelect<true>;
+    "pg-migrations": PgMigrationsSelect<false> | PgMigrationsSelect<true>;
+    "custom-schema": CustomSchemaSelect<false> | CustomSchemaSelect<true>;
     places: PlacesSelect<false> | PlacesSelect<true>;
-    'virtual-relations': VirtualRelationsSelect<false> | VirtualRelationsSelect<true>;
-    'fields-persistance': FieldsPersistanceSelect<false> | FieldsPersistanceSelect<true>;
-    'custom-ids': CustomIdsSelect<false> | CustomIdsSelect<true>;
-    'fake-custom-ids': FakeCustomIdsSelect<false> | FakeCustomIdsSelect<true>;
-    'relationships-migration': RelationshipsMigrationSelect<false> | RelationshipsMigrationSelect<true>;
-    'compound-indexes': CompoundIndexesSelect<false> | CompoundIndexesSelect<true>;
+    "virtual-relations":
+      | VirtualRelationsSelect<false>
+      | VirtualRelationsSelect<true>;
+    "fields-persistance":
+      | FieldsPersistanceSelect<false>
+      | FieldsPersistanceSelect<true>;
+    "custom-ids": CustomIdsSelect<false> | CustomIdsSelect<true>;
+    "fake-custom-ids": FakeCustomIdsSelect<false> | FakeCustomIdsSelect<true>;
+    "relationships-migration":
+      | RelationshipsMigrationSelect<false>
+      | RelationshipsMigrationSelect<true>;
+    "compound-indexes":
+      | CompoundIndexesSelect<false>
+      | CompoundIndexesSelect<true>;
     aliases: AliasesSelect<false> | AliasesSelect<true>;
-    'blocks-docs': BlocksDocsSelect<false> | BlocksDocsSelect<true>;
-    'unique-fields': UniqueFieldsSelect<false> | UniqueFieldsSelect<true>;
+    "blocks-docs": BlocksDocsSelect<false> | BlocksDocsSelect<true>;
+    "unique-fields": UniqueFieldsSelect<false> | UniqueFieldsSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
@@ -127,20 +145,22 @@ export interface Config {
   globals: {
     header: Header;
     global: Global;
-    'global-2': Global2;
-    'global-3': Global3;
-    'virtual-relation-global': VirtualRelationGlobal;
+    "global-2": Global2;
+    "global-3": Global3;
+    "virtual-relation-global": VirtualRelationGlobal;
   };
   globalsSelect: {
     header: HeaderSelect<false> | HeaderSelect<true>;
     global: GlobalSelect<false> | GlobalSelect<true>;
-    'global-2': Global2Select<false> | Global2Select<true>;
-    'global-3': Global3Select<false> | Global3Select<true>;
-    'virtual-relation-global': VirtualRelationGlobalSelect<false> | VirtualRelationGlobalSelect<true>;
+    "global-2": Global2Select<false> | Global2Select<true>;
+    "global-3": Global3Select<false> | Global3Select<true>;
+    "virtual-relation-global":
+      | VirtualRelationGlobalSelect<false>
+      | VirtualRelationGlobalSelect<true>;
   };
-  locale: 'en' | 'es';
+  locale: "en" | "es";
   user: User & {
-    collection: 'users';
+    collection: "users";
   };
   jobs: {
     tasks: unknown;
@@ -187,7 +207,7 @@ export interface Category {
   };
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -208,12 +228,12 @@ export interface Post {
               nested?: unknown[] | null;
               id?: string | null;
               blockName?: string | null;
-              blockType: 'block-fourth';
+              blockType: "block-fourth";
             }[]
           | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'block-third';
+        blockType: "block-third";
       }[]
     | null;
   D1?: {
@@ -243,7 +263,7 @@ export interface Post {
         text?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'block-first';
+        blockType: "block-first";
       }[]
     | null;
   group?: {
@@ -263,7 +283,7 @@ export interface CategoriesCustomId {
   id: number;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -305,7 +325,7 @@ export interface DefaultValue {
   group?: {
     defaultValue?: string | null;
   };
-  select?: ('option0' | 'option1' | 'default') | null;
+  select?: ("option0" | "option1" | "default") | null;
   /**
    * @minItems 2
    * @maxItems 2
@@ -330,8 +350,8 @@ export interface RelationA {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -356,8 +376,8 @@ export interface RelationB {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -394,7 +414,7 @@ export interface PgMigration {
         relation6?: (string | null) | RelationB;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'myBlock';
+        blockType: "myBlock";
       }[]
     | null;
   updatedAt: string;
@@ -409,8 +429,8 @@ export interface CustomSchema {
   text?: string | null;
   localizedText?: string | null;
   relationship?: (string | RelationA)[] | null;
-  select?: ('a' | 'b' | 'c')[] | null;
-  radio?: ('a' | 'b' | 'c') | null;
+  select?: ("a" | "b" | "c")[] | null;
+  radio?: ("a" | "b" | "c") | null;
   array?:
     | {
         text?: string | null;
@@ -424,12 +444,12 @@ export interface CustomSchema {
         localizedText?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'block-second';
+        blockType: "block-second";
       }[]
     | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -476,7 +496,7 @@ export interface VirtualRelation {
   customIDValue?: string | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -487,7 +507,7 @@ export interface CustomId {
   title?: string | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -532,7 +552,7 @@ export interface RelationshipsMigration {
   id: string;
   relationship?: (string | null) | DefaultValue;
   relationship_2?: {
-    relationTo: 'default-values';
+    relationTo: "default-values";
     value: string | DefaultValue;
   } | null;
   updatedAt: string;
@@ -584,7 +604,7 @@ export interface BlocksDoc {
         text?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'cta';
+        blockType: "cta";
       }[]
     | null;
   testBlocks?:
@@ -592,7 +612,7 @@ export interface BlocksDoc {
         text?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'cta';
+        blockType: "cta";
       }[]
     | null;
   updatedAt: string;
@@ -640,96 +660,96 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'noTimeStamps';
+        relationTo: "noTimeStamps";
         value: string | NoTimeStamp;
       } | null)
     | ({
-        relationTo: 'categories';
+        relationTo: "categories";
         value: string | Category;
       } | null)
     | ({
-        relationTo: 'simple';
+        relationTo: "simple";
         value: string | Simple;
       } | null)
     | ({
-        relationTo: 'categories-custom-id';
+        relationTo: "categories-custom-id";
         value: number | CategoriesCustomId;
       } | null)
     | ({
-        relationTo: 'posts';
+        relationTo: "posts";
         value: string | Post;
       } | null)
     | ({
-        relationTo: 'error-on-unnamed-fields';
+        relationTo: "error-on-unnamed-fields";
         value: string | ErrorOnUnnamedField;
       } | null)
     | ({
-        relationTo: 'default-values';
+        relationTo: "default-values";
         value: string | DefaultValue;
       } | null)
     | ({
-        relationTo: 'relation-a';
+        relationTo: "relation-a";
         value: string | RelationA;
       } | null)
     | ({
-        relationTo: 'relation-b';
+        relationTo: "relation-b";
         value: string | RelationB;
       } | null)
     | ({
-        relationTo: 'pg-migrations';
+        relationTo: "pg-migrations";
         value: string | PgMigration;
       } | null)
     | ({
-        relationTo: 'custom-schema';
+        relationTo: "custom-schema";
         value: string | CustomSchema;
       } | null)
     | ({
-        relationTo: 'places';
+        relationTo: "places";
         value: string | Place;
       } | null)
     | ({
-        relationTo: 'virtual-relations';
+        relationTo: "virtual-relations";
         value: string | VirtualRelation;
       } | null)
     | ({
-        relationTo: 'fields-persistance';
+        relationTo: "fields-persistance";
         value: string | FieldsPersistance;
       } | null)
     | ({
-        relationTo: 'custom-ids';
+        relationTo: "custom-ids";
         value: string | CustomId;
       } | null)
     | ({
-        relationTo: 'fake-custom-ids';
+        relationTo: "fake-custom-ids";
         value: string | FakeCustomId;
       } | null)
     | ({
-        relationTo: 'relationships-migration';
+        relationTo: "relationships-migration";
         value: string | RelationshipsMigration;
       } | null)
     | ({
-        relationTo: 'compound-indexes';
+        relationTo: "compound-indexes";
         value: string | CompoundIndex;
       } | null)
     | ({
-        relationTo: 'aliases';
+        relationTo: "aliases";
         value: string | Alias;
       } | null)
     | ({
-        relationTo: 'blocks-docs';
+        relationTo: "blocks-docs";
         value: string | BlocksDoc;
       } | null)
     | ({
-        relationTo: 'unique-fields';
+        relationTo: "unique-fields";
         value: string | UniqueField;
       } | null)
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   updatedAt: string;
@@ -742,7 +762,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: string;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   key?: string | null;
@@ -829,13 +849,13 @@ export interface PostsSelect<T extends boolean = true> {
   blocks?:
     | T
     | {
-        'block-third'?:
+        "block-third"?:
           | T
           | {
               nested?:
                 | T
                 | {
-                    'block-fourth'?:
+                    "block-fourth"?:
                       | T
                       | {
                           nested?: T | {};
@@ -878,7 +898,7 @@ export interface PostsSelect<T extends boolean = true> {
   blocksWithIDs?:
     | T
     | {
-        'block-first'?:
+        "block-first"?:
           | T
           | {
               text?: T;
@@ -1015,7 +1035,7 @@ export interface CustomSchemaSelect<T extends boolean = true> {
   blocks?:
     | T
     | {
-        'block-second'?:
+        "block-second"?:
           | T
           | {
               text?: T;
@@ -1399,8 +1419,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

@@ -11,10 +11,10 @@ import type {
   SanitizedFieldsPermissions,
   SelectMode,
   SelectType,
-} from 'payload'
+} from '@altenar/payload'
 
-import { stripUnselectedFields } from 'payload'
-import { getFieldPaths } from 'payload/shared'
+import { stripUnselectedFields } from '@altenar/payload'
+import { getFieldPaths } from '@altenar/payload/shared'
 
 import type { AddFieldStatePromiseArgs } from './addFieldStatePromise.js'
 import type { RenderFieldMethod } from './types.js'

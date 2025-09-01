@@ -4,7 +4,7 @@ import type {
   SanitizedCollectionConfig,
   SanitizedGlobalConfig,
   ServerPropsFromView,
-} from 'payload'
+} from '@altenar/payload'
 
 export function getViewActions({
   editConfig,

@@ -6,10 +6,10 @@ import type {
   SanitizedFieldPermissions,
   StaticDescription,
   TabsFieldClientComponent,
-} from 'payload'
+} from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
-import { tabHasName, toKebabCase } from 'payload/shared'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { tabHasName, toKebabCase } from '@altenar/payload/shared'
 import React, { useCallback, useEffect, useState } from 'react'
 
 import { useCollapsible } from '../../elements/Collapsible/provider.js'

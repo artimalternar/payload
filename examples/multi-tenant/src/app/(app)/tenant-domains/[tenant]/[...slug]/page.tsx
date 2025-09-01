@@ -1,9 +1,9 @@
-import type { Where } from 'payload'
+import type { Where } from '@altenar/payload'
 
 import configPromise from '@payload-config'
 import { headers as getHeaders } from 'next/headers'
 import { notFound, redirect } from 'next/navigation'
-import { getPayload } from 'payload'
+import { getPayload } from '@altenar/payload'
 import React from 'react'
 
 import { RenderPage } from '../../../../components/RenderPage'

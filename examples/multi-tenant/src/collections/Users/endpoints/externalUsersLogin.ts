@@ -1,7 +1,7 @@
-import type { Collection, Endpoint } from 'payload'
+import type { Collection, Endpoint } from '@altenar/payload'
 
-import { headersWithCors } from '@payloadcms/next/utilities'
-import { APIError, generatePayloadCookie } from 'payload'
+import { headersWithCors } from '@altenar-payloadcms/next/utilities'
+import { APIError, generatePayloadCookie } from '@altenar/payload'
 
 // A custom endpoint that can be reached by POST request
 // at: /api/users/external-users/login

@@ -1,5 +1,5 @@
 'use client'
-import type { FieldPaths } from 'payload'
+import type { FieldPaths } from '@altenar/payload'
 import type { MarkOptional } from 'ts-essentials'
 
 import React from 'react'

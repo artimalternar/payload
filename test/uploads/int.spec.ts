@@ -1,11 +1,11 @@
 import type { AddressInfo } from 'net'
-import type { CollectionSlug, Payload } from 'payload'
+import type { CollectionSlug, Payload } from '@altenar/payload'
 
 import { randomUUID } from 'crypto'
 import fs from 'fs'
 import { createServer } from 'http'
 import path from 'path'
-import { _internal_safeFetchGlobal, createPayloadRequest, getFileByPath } from 'payload'
+import { _internal_safeFetchGlobal, createPayloadRequest, getFileByPath } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 import { promisify } from 'util'
 

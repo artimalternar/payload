@@ -4,9 +4,9 @@ import type {
   JsonObject,
   PayloadRequest,
   ValidationError,
-} from 'payload'
+} from '@altenar/payload'
 
-import { APIError, ValidationErrorName } from 'payload'
+import { APIError, ValidationErrorName } from '@altenar/payload'
 
 import type { NestedDocsPluginConfig } from '../types.js'
 

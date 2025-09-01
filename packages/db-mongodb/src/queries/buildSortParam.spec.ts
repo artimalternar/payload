@@ -1,6 +1,6 @@
-import type { Config, SanitizedConfig } from 'payload'
+import type { Config, SanitizedConfig } from '@altenar/payload'
 
-import { sanitizeConfig } from 'payload'
+import { sanitizeConfig } from '@altenar/payload'
 
 import { buildSortParam } from './buildSortParam.js'
 import { MongooseAdapter } from '../index.js'

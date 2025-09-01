@@ -4,8 +4,8 @@ import {
   _internal_resetJobSystemGlobals,
   type JobTaskStatus,
   type Payload,
-} from 'payload'
-import { wait } from 'payload/shared'
+} from '@altenar/payload'
+import { wait } from '@altenar/payload/shared'
 import { fileURLToPath } from 'url'
 
 import type { NextRESTClient } from '../helpers/NextRESTClient.js'

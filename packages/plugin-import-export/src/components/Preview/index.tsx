@@ -1,8 +1,8 @@
 'use client'
-import type { Column } from '@payloadcms/ui'
-import type { ClientField } from 'payload'
+import type { Column } from '@altenar-payloadcms/ui'
+import type { ClientField } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import {
   CodeEditorLazy,
   Table,
@@ -10,7 +10,7 @@ import {
   useConfig,
   useField,
   useTranslation,
-} from '@payloadcms/ui'
+} from '@altenar-payloadcms/ui'
 import React from 'react'
 
 import type {

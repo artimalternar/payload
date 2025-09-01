@@ -1,11 +1,11 @@
 // storage-adapter-import-placeholder
-import { mongooseAdapter } from '@payloadcms/db-mongodb'
-import { payloadCloudPlugin } from '@payloadcms/payload-cloud'
-import { formBuilderPlugin } from '@payloadcms/plugin-form-builder'
-import { nestedDocsPlugin } from '@payloadcms/plugin-nested-docs'
-import { redirectsPlugin } from '@payloadcms/plugin-redirects'
-import { seoPlugin } from '@payloadcms/plugin-seo'
-import { searchPlugin } from '@payloadcms/plugin-search'
+import { mongooseAdapter } from '@altenar-payloadcms/db-mongodb'
+import { payloadCloudPlugin } from '@altenar-payloadcms/payload-cloud'
+import { formBuilderPlugin } from '@altenar-payloadcms/plugin-form-builder'
+import { nestedDocsPlugin } from '@altenar-payloadcms/plugin-nested-docs'
+import { redirectsPlugin } from '@altenar-payloadcms/plugin-redirects'
+import { seoPlugin } from '@altenar-payloadcms/plugin-seo'
+import { searchPlugin } from '@altenar-payloadcms/plugin-search'
 import {
   BoldFeature,
   FixedToolbarFeature,
@@ -13,11 +13,11 @@ import {
   ItalicFeature,
   LinkFeature,
   lexicalEditor,
-} from '@payloadcms/richtext-lexical'
+} from '@altenar-payloadcms/richtext-lexical'
 import sharp from 'sharp' // editor-import
-import { UnderlineFeature } from '@payloadcms/richtext-lexical'
+import { UnderlineFeature } from '@altenar-payloadcms/richtext-lexical'
 import path from 'path'
-import { buildConfig } from 'payload'
+import { buildConfig } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import Categories from './collections/Categories'
@@ -29,7 +29,7 @@ import { seedHandler } from './endpoints/seedHandler'
 import { Footer } from './globals/Footer/config'
 import { Header } from './globals/Header/config'
 import { revalidateRedirects } from './hooks/revalidateRedirects'
-import { GenerateTitle, GenerateURL } from '@payloadcms/plugin-seo/types'
+import { GenerateTitle, GenerateURL } from '@altenar-payloadcms/plugin-seo/types'
 import { Page, Post } from 'src/payload-types'
 
 import { searchFields } from '@/search/fieldOverrides'

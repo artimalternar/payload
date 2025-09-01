@@ -1,4 +1,4 @@
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 import {
   lexicalEditor,
@@ -6,11 +6,11 @@ import {
   LinkFeature,
   TreeViewFeature,
   UploadFeature,
-} from '@payloadcms/richtext-lexical'
+} from '@altenar-payloadcms/richtext-lexical'
 import {
   LexicalPluginToLexicalFeature,
   SlateToLexicalFeature,
-} from '@payloadcms/richtext-lexical/migrate'
+} from '@altenar-payloadcms/richtext-lexical/migrate'
 
 import { lexicalMigrateFieldsSlug } from '../../slugs.js'
 import { getSimpleLexicalData } from './data.js'

@@ -1,4 +1,4 @@
-import type { Data, SanitizedDocumentPermissions, SanitizedPermissions } from 'payload'
+import type { Data, SanitizedDocumentPermissions, SanitizedPermissions } from '@altenar/payload'
 
 import * as qs from 'qs-esm'
 import React from 'react'

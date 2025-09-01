@@ -4,7 +4,7 @@
   "description": "Shared scripts for Payload internal tooling",
   "keywords": [],
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "type": "module",
   "exports": {
     ".": {
@@ -32,16 +32,16 @@
     "@tools/releaser": "workspace:*",
     "chalk": "^4.1.2",
     "changelogen": "^0.5.5",
-    "create-payload-app": "workspace:*",
+    "@altenar/create-payload-app": "workspace:*",
     "csv-stringify": "^6.5.2",
     "license-checker": "25.0.1",
     "open": "^10.1.0",
-    "payload": "workspace:*"
+    "@altenar/payload": "workspace:*"
   },
   "devDependencies": {
-    "@payloadcms/plugin-import-export": "workspace:*",
-    "@payloadcms/plugin-multi-tenant": "workspace:*",
-    "@payloadcms/richtext-lexical": "workspace:*",
-    "@payloadcms/translations": "workspace:*"
+    "@altenar-payloadcms/plugin-import-export": "workspace:*",
+    "@altenar-payloadcms/plugin-multi-tenant": "workspace:*",
+    "@altenar-payloadcms/richtext-lexical": "workspace:*",
+    "@altenar-payloadcms/translations": "workspace:*"
   }
 }

@@ -1,4 +1,4 @@
-import type { FieldSchemaJSON } from 'payload'
+import type { FieldSchemaJSON } from '@altenar/payload'
 
 import type { CollectionPopulationRequestHandler, LivePreviewMessageEvent } from './types.js'
 

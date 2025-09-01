@@ -1,9 +1,9 @@
 'use client'
-import type { ClientTranslationKeys, I18nClient } from '@payloadcms/translations'
-import type { ClientField } from 'payload'
+import type { ClientTranslationKeys, I18nClient } from '@altenar-payloadcms/translations'
+import type { ClientField } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
-import { fieldAffectsData, fieldIsHiddenOrDisabled, fieldIsID, tabHasName } from 'payload/shared'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { fieldAffectsData, fieldIsHiddenOrDisabled, fieldIsID, tabHasName } from '@altenar/payload/shared'
 
 import type { ReducedField } from '../elements/WhereBuilder/types.js'
 

@@ -1,4 +1,4 @@
-import type { I18n } from '@payloadcms/translations'
+import type { I18n } from '@altenar-payloadcms/translations'
 import type {
   Column,
   PaginatedDocs,
@@ -6,9 +6,9 @@ import type {
   SanitizedConfig,
   SanitizedGlobalConfig,
   TypeWithVersion,
-} from 'payload'
+} from '@altenar/payload'
 
-import { SortColumn } from '@payloadcms/ui'
+import { SortColumn } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 import { AutosaveCell } from './cells/AutosaveCell/index.js'

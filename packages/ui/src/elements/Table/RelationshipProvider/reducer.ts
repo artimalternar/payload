@@ -1,4 +1,4 @@
-import type { TypeWithID } from 'payload'
+import type { TypeWithID } from '@altenar/payload'
 
 import type { Documents } from './index.js'
 

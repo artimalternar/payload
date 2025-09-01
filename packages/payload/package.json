@@ -1,6 +1,6 @@
 {
-  "name": "payload",
-  "version": "3.53.0",
+  "name": "@altenar/payload",
+  "version": "3.54.15",
   "description": "Node, React, Headless CMS and Application Framework built on Next.js",
   "keywords": [
     "admin panel",
@@ -25,15 +25,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/payloadcms/payload.git",
+    "url": "https://github.com/artimalternar/payload",
     "directory": "packages/payload"
   },
   "license": "MIT",
-  "author": "Payload <dev@payloadcms.com> (https://payloadcms.com)",
+  "author": "Payload <payloadcms-dev@altenar.com> (https://payloadcms.com)",
   "maintainers": [
     {
       "name": "Payload",
-      "email": "info@payloadcms.com",
+      "email": "payloadcms@altenar.com",
       "url": "https://payloadcms.com"
     }
   ],
@@ -84,8 +84,8 @@
     "pretest": "pnpm build"
   },
   "dependencies": {
+    "@altenar-payloadcms/translations": "workspace:*",
     "@next/env": "^15.1.5",
-    "@payloadcms/translations": "workspace:*",
     "@types/busboy": "1.5.4",
     "ajv": "8.17.1",
     "bson-objectid": "2.0.4",
@@ -117,9 +117,9 @@
     "ws": "^8.16.0"
   },
   "devDependencies": {
+    "@altenar-payloadcms/eslint-config": "workspace:*",
     "@hyrious/esbuild-plugin-commonjs": "0.2.6",
     "@monaco-editor/react": "4.7.0",
-    "@payloadcms/eslint-config": "workspace:*",
     "@types/json-schema": "7.0.15",
     "@types/minimist": "1.2.2",
     "@types/nodemailer": "6.4.17",
@@ -164,7 +164,8 @@
       }
     },
     "main": "./dist/index.js",
-    "registry": "https://registry.npmjs.org/",
+    "registry": "https://https://artifactory.tech.altenar.net/artifactory/api/npm/npm-virtual-Frontend/",
     "types": "./dist/index.d.ts"
-  }
+  },
+  "namespace": "Payload"
 }

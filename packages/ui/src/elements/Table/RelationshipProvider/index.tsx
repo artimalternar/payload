@@ -1,5 +1,5 @@
 'use client'
-import type { TypeWithID } from 'payload'
+import type { TypeWithID } from '@altenar/payload'
 
 import React, { createContext, use, useCallback, useEffect, useReducer, useRef } from 'react'
 

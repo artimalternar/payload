@@ -1,4 +1,4 @@
-import type { SanitizedConfig } from 'payload'
+import type { SanitizedConfig } from '@altenar/payload'
 
 // Routes that require admin authentication
 const publicAdminRoutes: (keyof Pick<

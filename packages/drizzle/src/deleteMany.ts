@@ -1,4 +1,4 @@
-import type { DeleteMany } from 'payload'
+import type { DeleteMany } from '@altenar/payload'
 
 import { inArray } from 'drizzle-orm'
 import toSnakeCase from 'to-snake-case'

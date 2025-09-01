@@ -1,7 +1,7 @@
 'use client'
 
-import { Pill, useConfig, useTranslation } from '@payloadcms/ui'
-import { formatDate } from '@payloadcms/ui/shared'
+import { Pill, useConfig, useTranslation } from '@altenar-payloadcms/ui'
+import { formatDate } from '@altenar-payloadcms/ui/shared'
 import React from 'react'
 
 import './index.scss'

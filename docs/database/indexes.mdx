@@ -13,7 +13,7 @@ When your query runs, the database will not scan the entire document to find tha
 To index a field, set the `index` option to `true` in your field's config:
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export MyCollection: CollectionConfig = {
   // ...
@@ -48,7 +48,7 @@ In addition to indexing single fields, you can also create compound indexes that
 To create a compound index, use the `indexes` option in your [Collection Config](../configuration/collections):
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const MyCollection: CollectionConfig = {
   // ...
@@ -70,7 +70,7 @@ When you set `index: true` or `unique: true` on a localized field, MongoDB creat
 If you know you'll query specifically by a locale, index only those locale paths using the collection-level `indexes` option instead of setting `index: true` on the localized field. This approach gives you more control and helps avoid unnecessary indexes.
 
 ```ts
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig } from '@altenar/payload'
 
 export const Pages: CollectionConfig = {
   fields: [{ name: 'slug', type: 'text', localized: true }],

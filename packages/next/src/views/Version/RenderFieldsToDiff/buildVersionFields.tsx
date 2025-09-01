@@ -1,6 +1,6 @@
-import type { I18nClient } from '@payloadcms/translations'
+import type { I18nClient } from '@altenar-payloadcms/translations'
 
-import { RenderServerComponent } from '@payloadcms/ui/elements/RenderServerComponent'
+import { RenderServerComponent } from '@altenar-payloadcms/ui/elements/RenderServerComponent'
 import { dequal } from 'dequal/lite'
 import {
   type BaseVersionField,
@@ -16,7 +16,7 @@ import {
   type PayloadRequest,
   type SanitizedFieldPermissions,
   type VersionField,
-} from 'payload'
+} from '@altenar/payload'
 import {
   fieldIsID,
   fieldShouldBeLocalized,
@@ -24,7 +24,7 @@ import {
   getFieldPermissions,
   getUniqueListBy,
   tabHasName,
-} from 'payload/shared'
+} from '@altenar/payload/shared'
 
 import { diffComponents } from './fields/index.js'
 

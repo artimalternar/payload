@@ -69,7 +69,7 @@ In the root folder, you will see various files that relate to the configuration 
 
 #### Dev
 
-In the dev folder, you’ll find a basic payload project, created with `npx create-payload-app` and the blank template.
+In the dev folder, you’ll find a basic payload project, created with `npx @altenar/create-payload-app` and the blank template.
 
 **IMPORTANT**: Make a copy of the `.env.example` file and rename it to `.env`. Update the `DATABASE_URI` to match the database you are using and your plugin name. Update `PAYLOAD_SECRET` to a unique string.
 **You will not be able to run `pnpm/yarn dev` until you have created this `.env` file.**
@@ -215,4 +215,4 @@ In addition to the setup, here are other best practices aim we follow:
 
 # Questions
 
-Please contact [Payload](mailto:dev@payloadcms.com) with any questions about using this plugin template.
+Please contact [Payload](mailto:payloadcms-dev@altenar.com) with any questions about using this plugin template.

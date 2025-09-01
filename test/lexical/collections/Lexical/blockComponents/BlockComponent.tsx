@@ -3,8 +3,8 @@ import {
   BlockCollapsible,
   BlockEditButton,
   BlockRemoveButton,
-} from '@payloadcms/richtext-lexical/client'
-import { useFormFields } from '@payloadcms/ui'
+} from '@altenar-payloadcms/richtext-lexical/client'
+import { useFormFields } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const BlockComponent: React.FC = () => {

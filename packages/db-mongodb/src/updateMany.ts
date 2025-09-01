@@ -1,6 +1,6 @@
 import type { MongooseUpdateQueryOptions } from 'mongoose'
 
-import { flattenWhereToOperators, type UpdateMany } from 'payload'
+import { flattenWhereToOperators, type UpdateMany } from '@altenar/payload'
 
 import type { MongooseAdapter } from './index.js'
 

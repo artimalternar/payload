@@ -1,4 +1,4 @@
-import type { Block, Field } from 'payload'
+import type { Block, Field } from '@altenar/payload'
 
 import type { FieldConfig, PaymentFieldConfig } from '../../types.js'
 
@@ -597,7 +597,7 @@ const Payment = (fieldConfig: PaymentFieldConfig): Block => {
             type: 'text',
             admin: {
               components: {
-                Field: '@payloadcms/plugin-form-builder/client#DynamicFieldSelector',
+                Field: '@altenar-payloadcms/plugin-form-builder/client#DynamicFieldSelector',
               },
             },
           },
@@ -677,7 +677,7 @@ const Payment = (fieldConfig: PaymentFieldConfig): Block => {
             type: 'text',
             admin: {
               components: {
-                Field: '@payloadcms/plugin-form-builder/client#DynamicPriceSelector',
+                Field: '@altenar-payloadcms/plugin-form-builder/client#DynamicPriceSelector',
               },
             },
             label: 'Value',

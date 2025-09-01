@@ -1,7 +1,7 @@
 'use client'
-import type { CodeFieldLabelClientComponent } from 'payload'
+import type { CodeFieldLabelClientComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomCodeFieldLabelClient: CodeFieldLabelClientComponent = ({ field, path }) => {

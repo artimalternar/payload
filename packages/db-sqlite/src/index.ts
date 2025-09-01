@@ -1,5 +1,5 @@
-import type { Operators } from '@payloadcms/drizzle'
-import type { DatabaseAdapterObj, Payload } from 'payload'
+import type { Operators } from '@altenar-payloadcms/drizzle'
+import type { DatabaseAdapterObj, Payload } from '@altenar/payload'
 
 import {
   beginTransaction,
@@ -40,9 +40,9 @@ import {
   updateOne,
   updateVersion,
   upsert,
-} from '@payloadcms/drizzle'
+} from '@altenar-payloadcms/drizzle'
 import { like, notLike } from 'drizzle-orm'
-import { createDatabaseAdapter, defaultBeginTransaction } from 'payload'
+import { createDatabaseAdapter, defaultBeginTransaction } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import type { Args, SQLiteAdapter } from './types.js'

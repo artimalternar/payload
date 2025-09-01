@@ -39,7 +39,7 @@ If you do disable the `declare` pattern, you'll need to manually add a `declare`
 ```ts
 import { Config } from './payload-types'
 
-declare module 'payload' {
+declare module '@altenar/payload' {
   export interface GeneratedTypes extends Config {}
 }
 ```
@@ -103,7 +103,7 @@ This function takes the existing JSON schema as an argument and returns the modi
 For example, let's look at the following simple Payload Config:
 
 ```ts
-import type { Config } from 'payload'
+import type { Config } from '@altenar/payload'
 
 const config: Config = {
   serverURL: process.env.NEXT_PUBLIC_SERVER_URL,

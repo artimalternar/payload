@@ -6,7 +6,7 @@
 
 ## Packages
 
-/packages/create-payload-app/src/ @denolfe
+/packages/@altenar/create-payload-app/src/ @denolfe
 /packages/email-*/src/ @denolfe
 /packages/eslint-*/ @denolfe @AlessioGr
 /packages/plugin-cloud-storage/src/ @denolfe

@@ -1,4 +1,4 @@
-import type { Destroy } from 'payload'
+import type { Destroy } from '@altenar/payload'
 
 import type { DrizzleAdapter } from './types.js'
 

@@ -1,4 +1,4 @@
-import type { Document } from 'payload'
+import type { Document } from '@altenar/payload'
 
 import type { ToCSVFunction } from '../types.js'
 

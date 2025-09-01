@@ -1,4 +1,4 @@
-import type { AcceptedLanguages } from '@payloadcms/translations'
+import type { AcceptedLanguages } from '@altenar-payloadcms/translations'
 
 export type LanguageOptions = {
   label: string

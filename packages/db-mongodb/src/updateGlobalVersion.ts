@@ -1,6 +1,6 @@
 import type { MongooseUpdateQueryOptions } from 'mongoose'
 
-import { buildVersionGlobalFields, type TypeWithID, type UpdateGlobalVersionArgs } from 'payload'
+import { buildVersionGlobalFields, type TypeWithID, type UpdateGlobalVersionArgs } from '@altenar/payload'
 
 import type { MongooseAdapter } from './index.js'
 

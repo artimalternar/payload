@@ -1,8 +1,8 @@
 'use client'
 
-import { $isInlineBlockNode, createClientFeature } from '@payloadcms/richtext-lexical/client'
-import { $getSelection } from '@payloadcms/richtext-lexical/lexical'
-import { CloseMenuIcon } from '@payloadcms/ui'
+import { $isInlineBlockNode, createClientFeature } from '@altenar-payloadcms/richtext-lexical/client'
+import { $getSelection } from '@altenar-payloadcms/richtext-lexical/lexical'
+import { CloseMenuIcon } from '@altenar-payloadcms/ui'
 
 import { ModifyInlineBlockPlugin } from './plugin.js'
 

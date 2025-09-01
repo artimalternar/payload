@@ -1,5 +1,5 @@
 'use client'
-import type { I18nClient } from '@payloadcms/translations'
+import type { I18nClient } from '@altenar-payloadcms/translations'
 
 import React from 'react'
 

@@ -1,5 +1,5 @@
 import { defaultESLintIgnores, rootEslintConfig, rootParserOptions } from '../eslint.config.js'
-import payloadPlugin from '@payloadcms/eslint-plugin'
+import payloadPlugin from '@altenar-payloadcms/eslint-config'
 import playwright from 'eslint-plugin-playwright'
 
 /** @typedef {import('eslint').Linter.Config} Config */

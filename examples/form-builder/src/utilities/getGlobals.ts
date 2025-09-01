@@ -1,7 +1,7 @@
 import type { Config } from 'src/payload-types'
 
 import { unstable_cache } from 'next/cache'
-import { getPayload } from 'payload'
+import { getPayload } from '@altenar/payload'
 
 import configPromise from '../payload.config'
 

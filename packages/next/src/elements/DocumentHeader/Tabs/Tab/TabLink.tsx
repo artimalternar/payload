@@ -1,9 +1,9 @@
 'use client'
-import type { SanitizedConfig } from 'payload'
+import type { SanitizedConfig } from '@altenar/payload'
 
-import { Button } from '@payloadcms/ui'
+import { Button } from '@altenar-payloadcms/ui'
 import { useParams, usePathname, useSearchParams } from 'next/navigation.js'
-import { formatAdminURL } from 'payload/shared'
+import { formatAdminURL } from '@altenar/payload/shared'
 import React from 'react'
 
 export const DocumentTabLink: React.FC<{

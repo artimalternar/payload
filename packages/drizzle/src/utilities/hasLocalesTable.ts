@@ -1,6 +1,6 @@
-import type { Field } from 'payload'
+import type { Field } from '@altenar/payload'
 
-import { fieldAffectsData, fieldHasSubFields, fieldShouldBeLocalized } from 'payload/shared'
+import { fieldAffectsData, fieldHasSubFields, fieldShouldBeLocalized } from '@altenar/payload/shared'
 
 export const hasLocalesTable = ({
   fields,

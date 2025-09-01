@@ -1,8 +1,8 @@
 'use client'
 
-import type { OptionObject, UIField } from 'payload'
+import type { OptionObject, UIField } from '@altenar/payload'
 
-import { SelectInput, useField } from '@payloadcms/ui'
+import { SelectInput, useField } from '@altenar-payloadcms/ui'
 import { useEffect, useMemo } from 'react'
 
 interface Props {

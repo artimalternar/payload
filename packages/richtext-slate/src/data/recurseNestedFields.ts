@@ -1,6 +1,6 @@
-import type { Field, FlattenedBlock, PayloadRequest, PopulateType } from 'payload'
+import type { Field, FlattenedBlock, PayloadRequest, PopulateType } from '@altenar/payload'
 
-import { fieldAffectsData, fieldHasSubFields, fieldIsArrayType, tabHasName } from 'payload/shared'
+import { fieldAffectsData, fieldHasSubFields, fieldIsArrayType, tabHasName } from '@altenar/payload/shared'
 
 import { populate } from './populate.js'
 import { recurseRichText } from './richTextRelationshipPromise.js'

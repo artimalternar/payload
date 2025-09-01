@@ -1,8 +1,8 @@
-import type { I18nClient } from '@payloadcms/translations'
+import type { I18nClient } from '@altenar-payloadcms/translations'
 import type { Metadata } from 'next'
 
-import { RenderServerComponent } from '@payloadcms/ui/elements/RenderServerComponent'
-import { getClientConfig } from '@payloadcms/ui/utilities/getClientConfig'
+import { RenderServerComponent } from '@altenar-payloadcms/ui/elements/RenderServerComponent'
+import { getClientConfig } from '@altenar-payloadcms/ui/utilities/getClientConfig'
 import { notFound, redirect } from 'next/navigation.js'
 import {
   type AdminViewClientProps,
@@ -10,8 +10,8 @@ import {
   type ImportMap,
   parseDocumentID,
   type SanitizedConfig,
-} from 'payload'
-import { formatAdminURL } from 'payload/shared'
+} from '@altenar/payload'
+import { formatAdminURL } from '@altenar/payload/shared'
 import React from 'react'
 
 import { DefaultTemplate } from '../../templates/Default/index.js'

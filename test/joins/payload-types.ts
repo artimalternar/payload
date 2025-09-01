@@ -13,53 +13,53 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji";
 
 export interface Config {
   auth: {
@@ -70,133 +70,157 @@ export interface Config {
     users: User;
     posts: Post;
     categories: Category;
-    'hidden-posts': HiddenPost;
+    "hidden-posts": HiddenPost;
     uploads: Upload;
     versions: Version;
-    'categories-versions': CategoriesVersion;
+    "categories-versions": CategoriesVersion;
     singular: Singular;
-    'self-joins': SelfJoin;
-    'localized-posts': LocalizedPost;
-    'localized-categories': LocalizedCategory;
-    'restricted-categories': RestrictedCategory;
-    'categories-join-restricted': CategoriesJoinRestricted;
-    'restricted-posts': RestrictedPost;
-    'collection-restricted': CollectionRestricted;
-    'depth-joins-1': DepthJoins1;
-    'depth-joins-2': DepthJoins2;
-    'depth-joins-3': DepthJoins3;
-    'multiple-collections-parents': MultipleCollectionsParent;
-    'multiple-collections-1': MultipleCollections1;
-    'multiple-collections-2': MultipleCollections2;
+    "self-joins": SelfJoin;
+    "localized-posts": LocalizedPost;
+    "localized-categories": LocalizedCategory;
+    "restricted-categories": RestrictedCategory;
+    "categories-join-restricted": CategoriesJoinRestricted;
+    "restricted-posts": RestrictedPost;
+    "collection-restricted": CollectionRestricted;
+    "depth-joins-1": DepthJoins1;
+    "depth-joins-2": DepthJoins2;
+    "depth-joins-3": DepthJoins3;
+    "multiple-collections-parents": MultipleCollectionsParent;
+    "multiple-collections-1": MultipleCollections1;
+    "multiple-collections-2": MultipleCollections2;
     folders: Folder;
-    'example-pages': ExamplePage;
-    'example-posts': ExamplePost;
+    "example-pages": ExamplePage;
+    "example-posts": ExamplePost;
     folderPoly1: FolderPoly1;
     folderPoly2: FolderPoly2;
-    'payload-folders': FolderInterface;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "payload-folders": FolderInterface;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {
     users: {
-      posts: 'posts';
+      posts: "posts";
     };
     categories: {
-      relatedPosts: 'posts';
-      hasManyPosts: 'posts';
-      hasManyPostsLocalized: 'posts';
-      'group.relatedPosts': 'posts';
-      'group.camelCasePosts': 'posts';
-      arrayPosts: 'posts';
-      arrayHasManyPosts: 'posts';
-      localizedArrayPosts: 'posts';
-      blocksPosts: 'posts';
-      polymorphic: 'posts';
-      polymorphics: 'posts';
-      localizedPolymorphic: 'posts';
-      localizedPolymorphics: 'posts';
-      filtered: 'posts';
-      inTab: 'posts';
-      joinWithError: 'posts';
-      hiddenPosts: 'hidden-posts';
-      singulars: 'singular';
+      relatedPosts: "posts";
+      hasManyPosts: "posts";
+      hasManyPostsLocalized: "posts";
+      "group.relatedPosts": "posts";
+      "group.camelCasePosts": "posts";
+      arrayPosts: "posts";
+      arrayHasManyPosts: "posts";
+      localizedArrayPosts: "posts";
+      blocksPosts: "posts";
+      polymorphic: "posts";
+      polymorphics: "posts";
+      localizedPolymorphic: "posts";
+      localizedPolymorphics: "posts";
+      filtered: "posts";
+      inTab: "posts";
+      joinWithError: "posts";
+      hiddenPosts: "hidden-posts";
+      singulars: "singular";
     };
     uploads: {
-      relatedPosts: 'posts';
+      relatedPosts: "posts";
     };
-    'categories-versions': {
-      relatedVersions: 'versions';
-      relatedVersionsMany: 'versions';
+    "categories-versions": {
+      relatedVersions: "versions";
+      relatedVersionsMany: "versions";
     };
-    'self-joins': {
-      joins: 'self-joins';
+    "self-joins": {
+      joins: "self-joins";
     };
-    'localized-categories': {
-      relatedPosts: 'localized-posts';
+    "localized-categories": {
+      relatedPosts: "localized-posts";
     };
-    'restricted-categories': {
-      restrictedPosts: 'posts';
+    "restricted-categories": {
+      restrictedPosts: "posts";
     };
-    'categories-join-restricted': {
-      collectionRestrictedJoin: 'collection-restricted';
+    "categories-join-restricted": {
+      collectionRestrictedJoin: "collection-restricted";
     };
-    'depth-joins-1': {
-      joins: 'depth-joins-3';
+    "depth-joins-1": {
+      joins: "depth-joins-3";
     };
-    'depth-joins-2': {
-      joins: 'depth-joins-1';
+    "depth-joins-2": {
+      joins: "depth-joins-1";
     };
-    'multiple-collections-parents': {
-      children: 'multiple-collections-1' | 'multiple-collections-2';
+    "multiple-collections-parents": {
+      children: "multiple-collections-1" | "multiple-collections-2";
     };
     folders: {
-      children: 'folders' | 'example-pages' | 'example-posts';
+      children: "folders" | "example-pages" | "example-posts";
     };
-    'payload-folders': {
-      documentsAndFolders: 'payload-folders' | 'folderPoly1' | 'folderPoly2';
+    "payload-folders": {
+      documentsAndFolders: "payload-folders" | "folderPoly1" | "folderPoly2";
     };
   };
   collectionsSelect: {
     users: UsersSelect<false> | UsersSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
-    'hidden-posts': HiddenPostsSelect<false> | HiddenPostsSelect<true>;
+    "hidden-posts": HiddenPostsSelect<false> | HiddenPostsSelect<true>;
     uploads: UploadsSelect<false> | UploadsSelect<true>;
     versions: VersionsSelect<false> | VersionsSelect<true>;
-    'categories-versions': CategoriesVersionsSelect<false> | CategoriesVersionsSelect<true>;
+    "categories-versions":
+      | CategoriesVersionsSelect<false>
+      | CategoriesVersionsSelect<true>;
     singular: SingularSelect<false> | SingularSelect<true>;
-    'self-joins': SelfJoinsSelect<false> | SelfJoinsSelect<true>;
-    'localized-posts': LocalizedPostsSelect<false> | LocalizedPostsSelect<true>;
-    'localized-categories': LocalizedCategoriesSelect<false> | LocalizedCategoriesSelect<true>;
-    'restricted-categories': RestrictedCategoriesSelect<false> | RestrictedCategoriesSelect<true>;
-    'categories-join-restricted': CategoriesJoinRestrictedSelect<false> | CategoriesJoinRestrictedSelect<true>;
-    'restricted-posts': RestrictedPostsSelect<false> | RestrictedPostsSelect<true>;
-    'collection-restricted': CollectionRestrictedSelect<false> | CollectionRestrictedSelect<true>;
-    'depth-joins-1': DepthJoins1Select<false> | DepthJoins1Select<true>;
-    'depth-joins-2': DepthJoins2Select<false> | DepthJoins2Select<true>;
-    'depth-joins-3': DepthJoins3Select<false> | DepthJoins3Select<true>;
-    'multiple-collections-parents': MultipleCollectionsParentsSelect<false> | MultipleCollectionsParentsSelect<true>;
-    'multiple-collections-1': MultipleCollections1Select<false> | MultipleCollections1Select<true>;
-    'multiple-collections-2': MultipleCollections2Select<false> | MultipleCollections2Select<true>;
+    "self-joins": SelfJoinsSelect<false> | SelfJoinsSelect<true>;
+    "localized-posts": LocalizedPostsSelect<false> | LocalizedPostsSelect<true>;
+    "localized-categories":
+      | LocalizedCategoriesSelect<false>
+      | LocalizedCategoriesSelect<true>;
+    "restricted-categories":
+      | RestrictedCategoriesSelect<false>
+      | RestrictedCategoriesSelect<true>;
+    "categories-join-restricted":
+      | CategoriesJoinRestrictedSelect<false>
+      | CategoriesJoinRestrictedSelect<true>;
+    "restricted-posts":
+      | RestrictedPostsSelect<false>
+      | RestrictedPostsSelect<true>;
+    "collection-restricted":
+      | CollectionRestrictedSelect<false>
+      | CollectionRestrictedSelect<true>;
+    "depth-joins-1": DepthJoins1Select<false> | DepthJoins1Select<true>;
+    "depth-joins-2": DepthJoins2Select<false> | DepthJoins2Select<true>;
+    "depth-joins-3": DepthJoins3Select<false> | DepthJoins3Select<true>;
+    "multiple-collections-parents":
+      | MultipleCollectionsParentsSelect<false>
+      | MultipleCollectionsParentsSelect<true>;
+    "multiple-collections-1":
+      | MultipleCollections1Select<false>
+      | MultipleCollections1Select<true>;
+    "multiple-collections-2":
+      | MultipleCollections2Select<false>
+      | MultipleCollections2Select<true>;
     folders: FoldersSelect<false> | FoldersSelect<true>;
-    'example-pages': ExamplePagesSelect<false> | ExamplePagesSelect<true>;
-    'example-posts': ExamplePostsSelect<false> | ExamplePostsSelect<true>;
+    "example-pages": ExamplePagesSelect<false> | ExamplePagesSelect<true>;
+    "example-posts": ExamplePostsSelect<false> | ExamplePostsSelect<true>;
     folderPoly1: FolderPoly1Select<false> | FolderPoly1Select<true>;
     folderPoly2: FolderPoly2Select<false> | FolderPoly2Select<true>;
-    'payload-folders': PayloadFoldersSelect<false> | PayloadFoldersSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "payload-folders": PayloadFoldersSelect<false> | PayloadFoldersSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
   };
   globals: {};
   globalsSelect: {};
-  locale: 'en' | 'es';
+  locale: "en" | "es";
   user: User & {
-    collection: 'users';
+    collection: "users";
   };
   jobs: {
     tasks: unknown;
@@ -270,42 +294,42 @@ export interface Post {
   categoriesLocalized?: (string | Category)[] | null;
   polymorphic?:
     | ({
-        relationTo: 'categories';
+        relationTo: "categories";
         value: string | Category;
       } | null)
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null);
   polymorphics?:
     | (
         | {
-            relationTo: 'categories';
+            relationTo: "categories";
             value: string | Category;
           }
         | {
-            relationTo: 'users';
+            relationTo: "users";
             value: string | User;
           }
       )[]
     | null;
   localizedPolymorphic?:
     | ({
-        relationTo: 'categories';
+        relationTo: "categories";
         value: string | Category;
       } | null)
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null);
   localizedPolymorphics?:
     | (
         | {
-            relationTo: 'categories';
+            relationTo: "categories";
             value: string | Category;
           }
         | {
-            relationTo: 'users';
+            relationTo: "users";
             value: string | User;
           }
       )[]
@@ -337,7 +361,7 @@ export interface Post {
         category?: (string | null) | Category;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'block';
+        blockType: "block";
       }[]
     | null;
   first?: {
@@ -511,7 +535,7 @@ export interface Version {
   categoryVersions?: (string | CategoriesVersion)[] | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -532,7 +556,7 @@ export interface CategoriesVersion {
   };
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -677,11 +701,11 @@ export interface MultipleCollectionsParent {
   children?: {
     docs?: (
       | {
-          relationTo?: 'multiple-collections-1';
+          relationTo?: "multiple-collections-1";
           value: string | MultipleCollections1;
         }
       | {
-          relationTo?: 'multiple-collections-2';
+          relationTo?: "multiple-collections-2";
           value: string | MultipleCollections2;
         }
     )[];
@@ -726,15 +750,15 @@ export interface Folder {
   children?: {
     docs?: (
       | {
-          relationTo?: 'folders';
+          relationTo?: "folders";
           value: string | Folder;
         }
       | {
-          relationTo?: 'example-pages';
+          relationTo?: "example-pages";
           value: string | ExamplePage;
         }
       | {
-          relationTo?: 'example-posts';
+          relationTo?: "example-posts";
           value: string | ExamplePost;
         }
     )[];
@@ -790,22 +814,22 @@ export interface FolderInterface {
   documentsAndFolders?: {
     docs?: (
       | {
-          relationTo?: 'payload-folders';
+          relationTo?: "payload-folders";
           value: string | FolderInterface;
         }
       | {
-          relationTo?: 'folderPoly1';
+          relationTo?: "folderPoly1";
           value: string | FolderPoly1;
         }
       | {
-          relationTo?: 'folderPoly2';
+          relationTo?: "folderPoly2";
           value: string | FolderPoly2;
         }
     )[];
     hasNextPage?: boolean;
     totalDocs?: number;
   };
-  folderType?: ('folderPoly1' | 'folderPoly2')[] | null;
+  folderType?: ("folderPoly1" | "folderPoly2")[] | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -828,116 +852,116 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null)
     | ({
-        relationTo: 'posts';
+        relationTo: "posts";
         value: string | Post;
       } | null)
     | ({
-        relationTo: 'categories';
+        relationTo: "categories";
         value: string | Category;
       } | null)
     | ({
-        relationTo: 'hidden-posts';
+        relationTo: "hidden-posts";
         value: string | HiddenPost;
       } | null)
     | ({
-        relationTo: 'uploads';
+        relationTo: "uploads";
         value: string | Upload;
       } | null)
     | ({
-        relationTo: 'versions';
+        relationTo: "versions";
         value: string | Version;
       } | null)
     | ({
-        relationTo: 'categories-versions';
+        relationTo: "categories-versions";
         value: string | CategoriesVersion;
       } | null)
     | ({
-        relationTo: 'singular';
+        relationTo: "singular";
         value: string | Singular;
       } | null)
     | ({
-        relationTo: 'self-joins';
+        relationTo: "self-joins";
         value: string | SelfJoin;
       } | null)
     | ({
-        relationTo: 'localized-posts';
+        relationTo: "localized-posts";
         value: string | LocalizedPost;
       } | null)
     | ({
-        relationTo: 'localized-categories';
+        relationTo: "localized-categories";
         value: string | LocalizedCategory;
       } | null)
     | ({
-        relationTo: 'restricted-categories';
+        relationTo: "restricted-categories";
         value: string | RestrictedCategory;
       } | null)
     | ({
-        relationTo: 'categories-join-restricted';
+        relationTo: "categories-join-restricted";
         value: string | CategoriesJoinRestricted;
       } | null)
     | ({
-        relationTo: 'restricted-posts';
+        relationTo: "restricted-posts";
         value: string | RestrictedPost;
       } | null)
     | ({
-        relationTo: 'collection-restricted';
+        relationTo: "collection-restricted";
         value: string | CollectionRestricted;
       } | null)
     | ({
-        relationTo: 'depth-joins-1';
+        relationTo: "depth-joins-1";
         value: string | DepthJoins1;
       } | null)
     | ({
-        relationTo: 'depth-joins-2';
+        relationTo: "depth-joins-2";
         value: string | DepthJoins2;
       } | null)
     | ({
-        relationTo: 'depth-joins-3';
+        relationTo: "depth-joins-3";
         value: string | DepthJoins3;
       } | null)
     | ({
-        relationTo: 'multiple-collections-parents';
+        relationTo: "multiple-collections-parents";
         value: string | MultipleCollectionsParent;
       } | null)
     | ({
-        relationTo: 'multiple-collections-1';
+        relationTo: "multiple-collections-1";
         value: string | MultipleCollections1;
       } | null)
     | ({
-        relationTo: 'multiple-collections-2';
+        relationTo: "multiple-collections-2";
         value: string | MultipleCollections2;
       } | null)
     | ({
-        relationTo: 'folders';
+        relationTo: "folders";
         value: string | Folder;
       } | null)
     | ({
-        relationTo: 'example-pages';
+        relationTo: "example-pages";
         value: string | ExamplePage;
       } | null)
     | ({
-        relationTo: 'example-posts';
+        relationTo: "example-posts";
         value: string | ExamplePost;
       } | null)
     | ({
-        relationTo: 'folderPoly1';
+        relationTo: "folderPoly1";
         value: string | FolderPoly1;
       } | null)
     | ({
-        relationTo: 'folderPoly2';
+        relationTo: "folderPoly2";
         value: string | FolderPoly2;
       } | null)
     | ({
-        relationTo: 'payload-folders';
+        relationTo: "payload-folders";
         value: string | FolderInterface;
       } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   updatedAt: string;
@@ -950,7 +974,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: string;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   key?: string | null;
@@ -1396,8 +1420,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

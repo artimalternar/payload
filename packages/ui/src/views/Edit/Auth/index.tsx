@@ -1,6 +1,6 @@
 'use client'
 
-import { getFieldPermissions } from 'payload/shared'
+import { getFieldPermissions } from '@altenar/payload/shared'
 import React, { Fragment, useCallback, useEffect, useMemo, useState } from 'react'
 import { toast } from 'sonner'
 

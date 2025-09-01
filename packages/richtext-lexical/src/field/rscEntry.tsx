@@ -5,10 +5,10 @@ import type {
   RichTextFieldClient,
   RichTextField as RichTextFieldType,
   ServerComponentProps,
-} from 'payload'
+} from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
-import { renderField } from '@payloadcms/ui/forms/renderField'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { renderField } from '@altenar-payloadcms/ui/forms/renderField'
 import React from 'react'
 
 import type { SanitizedServerEditorConfig } from '../lexical/config/types.js'

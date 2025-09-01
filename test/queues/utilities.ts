@@ -3,7 +3,7 @@ import {
   countRunnableOrActiveJobsForQueue,
   createLocalReq,
   type Payload,
-} from 'payload'
+} from '@altenar/payload'
 
 export async function waitUntilAutorunIsDone({
   payload,

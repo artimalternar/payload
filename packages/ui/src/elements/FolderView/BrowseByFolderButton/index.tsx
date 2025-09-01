@@ -1,4 +1,4 @@
-import { formatAdminURL } from 'payload/shared'
+import { formatAdminURL } from '@altenar/payload/shared'
 import React from 'react'
 
 import { useConfig } from '../../../providers/Config/index.js'

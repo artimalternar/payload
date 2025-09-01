@@ -1,4 +1,4 @@
-import type { ClientField } from 'payload'
+import type { ClientField } from '@altenar/payload'
 
 import type { EnabledFeatures } from './types.js'
 

@@ -1,5 +1,5 @@
 import type { Page } from '@playwright/test'
-import type { CollectionSlug } from 'payload'
+import type { CollectionSlug } from '@altenar/payload'
 
 import { expect, test } from '@playwright/test'
 import path from 'path'

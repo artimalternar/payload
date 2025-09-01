@@ -14,7 +14,7 @@ npm install @payloadcms/db-sqlite
 ## Usage
 
 ```ts
-import { buildConfig } from 'payload/config'
+import { buildConfig } from '@altenar/payload/config'
 import { sqliteAdapter } from '@payloadcms/db-sqlite'
 
 export default buildConfig({

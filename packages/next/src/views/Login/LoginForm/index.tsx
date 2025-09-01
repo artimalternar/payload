@@ -4,8 +4,8 @@ import React from 'react'
 
 const baseClass = 'login__form'
 
-import type { UserWithToken } from '@payloadcms/ui'
-import type { FormState } from 'payload'
+import type { UserWithToken } from '@altenar-payloadcms/ui'
+import type { FormState } from '@altenar/payload'
 
 import {
   Form,
@@ -15,8 +15,8 @@ import {
   useAuth,
   useConfig,
   useTranslation,
-} from '@payloadcms/ui'
-import { formatAdminURL, getLoginOptions, getSafeRedirect } from 'payload/shared'
+} from '@altenar-payloadcms/ui'
+import { formatAdminURL, getLoginOptions, getSafeRedirect } from '@altenar/payload/shared'
 
 import type { LoginFieldProps } from '../LoginField/index.js'
 

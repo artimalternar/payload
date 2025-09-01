@@ -18,16 +18,16 @@
     "test:int": "cross-env NODE_OPTIONS=--no-deprecation vitest run --config ./vitest.config.mts"
   },
   "dependencies": {
-    "@payloadcms/db-mongodb": "workspace:*",
-    "@payloadcms/next": "workspace:*",
-    "@payloadcms/payload-cloud": "workspace:*",
-    "@payloadcms/richtext-lexical": "workspace:*",
-    "@payloadcms/ui": "workspace:*",
+    "@altenar-payloadcms/db-mongodb": "workspace:*",
+    "@altenar-payloadcms/next": "workspace:*",
+    "@altenar-payloadcms/payload-cloud": "workspace:*",
+    "@altenar-payloadcms/richtext-lexical": "workspace:*",
+    "@altenar-payloadcms/ui": "workspace:*",
     "cross-env": "^7.0.3",
     "dotenv": "16.4.7",
     "graphql": "^16.8.1",
     "next": "15.4.4",
-    "payload": "workspace:*",
+    "@altenar/payload": "workspace:*",
     "react": "19.1.0",
     "sharp": "0.34.2"
   },

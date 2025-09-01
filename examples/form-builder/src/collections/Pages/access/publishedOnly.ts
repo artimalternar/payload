@@ -1,4 +1,4 @@
-import type { Access } from 'payload'
+import type { Access } from '@altenar/payload'
 
 export const publishedOnly: Access = ({ req: { user } }) => {
   if (user) {

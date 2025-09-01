@@ -1,4 +1,4 @@
-import type { ClientCollectionConfig, ClientGlobalConfig } from 'payload'
+import type { ClientCollectionConfig, ClientGlobalConfig } from '@altenar/payload'
 
 import { createContext, use, useEffect, useState } from 'react'
 

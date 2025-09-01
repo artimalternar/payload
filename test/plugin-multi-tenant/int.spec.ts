@@ -1,6 +1,6 @@
 import path from 'path'
-import { NotFound, type Payload } from 'payload'
-import { wait } from 'payload/shared'
+import { NotFound, type Payload } from '@altenar/payload'
+import { wait } from '@altenar/payload/shared'
 import { fileURLToPath } from 'url'
 
 import type { NextRESTClient } from '../helpers/NextRESTClient.js'
@@ -16,7 +16,7 @@ let token: string
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
 
-describe('@payloadcms/plugin-multi-tenant', () => {
+describe('@altenar-payloadcms/plugin-multi-tenant', () => {
   beforeAll(async () => {
     ;({ payload, restClient } = await initPayloadInt(dirname))
 

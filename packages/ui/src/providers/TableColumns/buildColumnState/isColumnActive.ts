@@ -1,4 +1,4 @@
-import type { ColumnPreference } from 'payload'
+import type { ColumnPreference } from '@altenar/payload'
 
 export function isColumnActive({
   accessor,

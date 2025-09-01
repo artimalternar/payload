@@ -1,4 +1,4 @@
-import type { UIField } from 'payload'
+import type { UIField } from '@altenar/payload'
 
 interface FieldFunctionProps {
   descriptionOverrides?: {
@@ -53,7 +53,7 @@ export const OverviewField: FieldFunction = ({
             titleOverrides,
             titlePath,
           },
-          path: '@payloadcms/plugin-seo/client#OverviewComponent',
+          path: '@altenar-payloadcms/plugin-seo/client#OverviewComponent',
         },
       },
     },

@@ -1,4 +1,4 @@
-import type { TextareaField } from 'payload'
+import type { TextareaField } from '@altenar/payload'
 
 interface FieldFunctionProps {
   /**
@@ -20,7 +20,7 @@ export const MetaDescriptionField: FieldFunction = ({ hasGenerateFn = false, ove
           clientProps: {
             hasGenerateDescriptionFn: hasGenerateFn,
           },
-          path: '@payloadcms/plugin-seo/client#MetaDescriptionComponent',
+          path: '@altenar-payloadcms/plugin-seo/client#MetaDescriptionComponent',
         },
       },
     },

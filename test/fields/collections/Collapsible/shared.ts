@@ -1,18 +1,18 @@
-import type { RequiredDataFromCollection } from 'payload/types'
+import type { RequiredDataFromCollection } from "@altenar/payload/types";
 
-import type { CollapsibleField } from '../../payload-types.js'
+import type { CollapsibleField } from "../../payload-types.js";
 
 export const collapsibleDoc: RequiredDataFromCollection<CollapsibleField> = {
-  text: 'Seeded collapsible doc',
+  text: "Seeded collapsible doc",
   group: {
-    textWithinGroup: 'some text within a group',
+    textWithinGroup: "some text within a group",
     subGroup: {
-      textWithinSubGroup: 'hello, get out',
+      textWithinSubGroup: "hello, get out",
     },
   },
   arrayWithCollapsibles: [
     {
-      innerCollapsible: '',
+      innerCollapsible: "",
     },
   ],
-}
+};

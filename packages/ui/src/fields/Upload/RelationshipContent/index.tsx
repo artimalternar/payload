@@ -1,8 +1,8 @@
 'use client'
 
-import type { TypeWithID } from 'payload'
+import type { TypeWithID } from '@altenar/payload'
 
-import { formatFilesize, isImage } from 'payload/shared'
+import { formatFilesize, isImage } from '@altenar/payload/shared'
 import React from 'react'
 
 import type { ReloadDoc } from '../types.js'

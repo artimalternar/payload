@@ -1,5 +1,5 @@
 'use client'
-import { formatFilesize } from 'payload/shared'
+import { formatFilesize } from '@altenar/payload/shared'
 import React from 'react'
 
 export type FileMetaProps = {

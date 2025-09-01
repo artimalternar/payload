@@ -1,7 +1,7 @@
 'use client'
-import type { CheckboxFieldLabelClientComponent } from 'payload'
+import type { CheckboxFieldLabelClientComponent } from '@altenar/payload'
 
-import { FieldLabel } from '@payloadcms/ui'
+import { FieldLabel } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomCheckboxFieldLabelClient: CheckboxFieldLabelClientComponent = ({

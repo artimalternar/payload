@@ -1,5 +1,5 @@
 'use client'
-import type { DateFieldClient, DefaultCellComponentProps } from 'payload'
+import type { DateFieldClient, DefaultCellComponentProps } from '@altenar/payload'
 
 import React from 'react'
 

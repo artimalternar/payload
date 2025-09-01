@@ -1,4 +1,4 @@
-import type { WorkflowConfig } from 'payload'
+import type { WorkflowConfig } from '@altenar/payload'
 
 export const retries0Workflow: WorkflowConfig<'workflowRetries0'> = {
   slug: 'workflowRetries0',

@@ -1,7 +1,7 @@
 'use client'
-import type { TextareaFieldClientComponent } from 'payload'
+import type { TextareaFieldClientComponent } from '@altenar/payload'
 
-import { TextareaField } from '@payloadcms/ui'
+import { TextareaField } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomTextareaFieldClient: TextareaFieldClientComponent = (props) => {

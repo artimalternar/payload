@@ -1,6 +1,6 @@
-import type { Config, Field, GroupField, TabsField } from 'payload'
+import type { Config, Field, GroupField, TabsField } from '@altenar/payload'
 
-import { deepMergeSimple } from 'payload/shared'
+import { deepMergeSimple } from '@altenar/payload/shared'
 
 import type {
   GenerateDescription,

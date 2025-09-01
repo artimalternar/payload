@@ -1,7 +1,7 @@
-import type { CollectionSlug, FormState } from 'payload'
+import type { CollectionSlug, FormState } from '@altenar/payload'
 
 import { serialize } from 'object-to-formdata'
-import { reduceFieldsToValues } from 'payload/shared'
+import { reduceFieldsToValues } from '@altenar/payload/shared'
 
 import type { UploadHandlersContext } from '../../../providers/UploadHandlers/index.js'
 

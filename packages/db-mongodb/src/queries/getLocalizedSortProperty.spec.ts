@@ -1,6 +1,6 @@
-import type { Config, SanitizedConfig } from 'payload'
+import type { Config, SanitizedConfig } from '@altenar/payload'
 
-import { flattenAllFields, sanitizeConfig } from 'payload'
+import { flattenAllFields, sanitizeConfig } from '@altenar/payload'
 
 import { getLocalizedSortProperty } from './getLocalizedSortProperty.js'
 

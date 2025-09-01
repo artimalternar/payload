@@ -8,10 +8,10 @@ import {
   useAuth,
   useConfig,
   useTranslation,
-} from '@payloadcms/ui'
+} from '@altenar-payloadcms/ui'
 import { useRouter } from 'next/navigation.js'
-import { type FormState } from 'payload'
-import { formatAdminURL } from 'payload/shared'
+import { type FormState } from '@altenar/payload'
+import { formatAdminURL } from '@altenar/payload/shared'
 import React from 'react'
 
 type Args = {

@@ -1,4 +1,4 @@
-import type { I18nClient } from '@payloadcms/translations'
+import type { I18nClient } from '@altenar-payloadcms/translations'
 import type {
   ClientField,
   DefaultCellComponentProps,
@@ -7,9 +7,9 @@ import type {
   Field,
   Payload,
   ViewTypes,
-} from 'payload'
+} from '@altenar/payload'
 
-import { MissingEditorProp } from 'payload'
+import { MissingEditorProp } from '@altenar/payload'
 
 import { RenderCustomComponent } from '../../../elements/RenderCustomComponent/index.js'
 import { RenderServerComponent } from '../../../elements/RenderServerComponent/index.js'

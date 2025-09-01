@@ -14,10 +14,10 @@ import type {
   StaticDescription,
   ViewDescriptionClientProps,
   ViewDescriptionServerPropsOnly,
-} from 'payload'
+} from '@altenar/payload'
 
-import { Banner } from '@payloadcms/ui/elements/Banner'
-import { RenderServerComponent } from '@payloadcms/ui/elements/RenderServerComponent'
+import { Banner } from '@altenar-payloadcms/ui/elements/Banner'
+import { RenderServerComponent } from '@altenar-payloadcms/ui/elements/RenderServerComponent'
 import React from 'react'
 
 type Args = {

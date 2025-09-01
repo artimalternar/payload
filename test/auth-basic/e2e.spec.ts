@@ -1,5 +1,5 @@
 import type { Page } from '@playwright/test'
-import type { SanitizedConfig } from 'payload'
+import type { SanitizedConfig } from '@altenar/payload'
 
 import { expect, test } from '@playwright/test'
 import { devUser } from 'credentials.js'

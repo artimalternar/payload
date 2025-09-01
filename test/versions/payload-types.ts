@@ -13,53 +13,53 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | 'Pacific/Midway'
-  | 'Pacific/Niue'
-  | 'Pacific/Honolulu'
-  | 'Pacific/Rarotonga'
-  | 'America/Anchorage'
-  | 'Pacific/Gambier'
-  | 'America/Los_Angeles'
-  | 'America/Tijuana'
-  | 'America/Denver'
-  | 'America/Phoenix'
-  | 'America/Chicago'
-  | 'America/Guatemala'
-  | 'America/New_York'
-  | 'America/Bogota'
-  | 'America/Caracas'
-  | 'America/Santiago'
-  | 'America/Buenos_Aires'
-  | 'America/Sao_Paulo'
-  | 'Atlantic/South_Georgia'
-  | 'Atlantic/Azores'
-  | 'Atlantic/Cape_Verde'
-  | 'Europe/London'
-  | 'Europe/Berlin'
-  | 'Africa/Lagos'
-  | 'Europe/Athens'
-  | 'Africa/Cairo'
-  | 'Europe/Moscow'
-  | 'Asia/Riyadh'
-  | 'Asia/Dubai'
-  | 'Asia/Baku'
-  | 'Asia/Karachi'
-  | 'Asia/Tashkent'
-  | 'Asia/Calcutta'
-  | 'Asia/Dhaka'
-  | 'Asia/Almaty'
-  | 'Asia/Jakarta'
-  | 'Asia/Bangkok'
-  | 'Asia/Shanghai'
-  | 'Asia/Singapore'
-  | 'Asia/Tokyo'
-  | 'Asia/Seoul'
-  | 'Australia/Brisbane'
-  | 'Australia/Sydney'
-  | 'Pacific/Guam'
-  | 'Pacific/Noumea'
-  | 'Pacific/Auckland'
-  | 'Pacific/Fiji';
+  | "Pacific/Midway"
+  | "Pacific/Niue"
+  | "Pacific/Honolulu"
+  | "Pacific/Rarotonga"
+  | "America/Anchorage"
+  | "Pacific/Gambier"
+  | "America/Los_Angeles"
+  | "America/Tijuana"
+  | "America/Denver"
+  | "America/Phoenix"
+  | "America/Chicago"
+  | "America/Guatemala"
+  | "America/New_York"
+  | "America/Bogota"
+  | "America/Caracas"
+  | "America/Santiago"
+  | "America/Buenos_Aires"
+  | "America/Sao_Paulo"
+  | "Atlantic/South_Georgia"
+  | "Atlantic/Azores"
+  | "Atlantic/Cape_Verde"
+  | "Europe/London"
+  | "Europe/Berlin"
+  | "Africa/Lagos"
+  | "Europe/Athens"
+  | "Africa/Cairo"
+  | "Europe/Moscow"
+  | "Asia/Riyadh"
+  | "Asia/Dubai"
+  | "Asia/Baku"
+  | "Asia/Karachi"
+  | "Asia/Tashkent"
+  | "Asia/Calcutta"
+  | "Asia/Dhaka"
+  | "Asia/Almaty"
+  | "Asia/Jakarta"
+  | "Asia/Bangkok"
+  | "Asia/Shanghai"
+  | "Asia/Singapore"
+  | "Asia/Tokyo"
+  | "Asia/Seoul"
+  | "Australia/Brisbane"
+  | "Australia/Sydney"
+  | "Pacific/Guam"
+  | "Pacific/Noumea"
+  | "Pacific/Auckland"
+  | "Pacific/Fiji";
 
 export interface Config {
   auth: {
@@ -67,78 +67,104 @@ export interface Config {
   };
   blocks: {};
   collections: {
-    'disable-publish': DisablePublish;
+    "disable-publish": DisablePublish;
     posts: Post;
-    'autosave-posts': AutosavePost;
-    'autosave-with-draft-button-posts': AutosaveWithDraftButtonPost;
-    'autosave-multi-select-posts': AutosaveMultiSelectPost;
-    'autosave-with-validate-posts': AutosaveWithValidatePost;
-    'draft-posts': DraftPost;
-    'draft-with-max-posts': DraftWithMaxPost;
-    'draft-with-validate-posts': DraftWithValidatePost;
-    'error-on-unpublish': ErrorOnUnpublish;
-    'localized-posts': LocalizedPost;
-    'version-posts': VersionPost;
-    'custom-ids': CustomId;
+    "autosave-posts": AutosavePost;
+    "autosave-with-draft-button-posts": AutosaveWithDraftButtonPost;
+    "autosave-multi-select-posts": AutosaveMultiSelectPost;
+    "autosave-with-validate-posts": AutosaveWithValidatePost;
+    "draft-posts": DraftPost;
+    "draft-with-max-posts": DraftWithMaxPost;
+    "draft-with-validate-posts": DraftWithValidatePost;
+    "error-on-unpublish": ErrorOnUnpublish;
+    "localized-posts": LocalizedPost;
+    "version-posts": VersionPost;
+    "custom-ids": CustomId;
     diff: Diff;
     text: Text;
     media: Media;
     media2: Media2;
     users: User;
-    'payload-jobs': PayloadJob;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "payload-jobs": PayloadJob;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
-    'disable-publish': DisablePublishSelect<false> | DisablePublishSelect<true>;
+    "disable-publish": DisablePublishSelect<false> | DisablePublishSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
-    'autosave-posts': AutosavePostsSelect<false> | AutosavePostsSelect<true>;
-    'autosave-with-draft-button-posts': AutosaveWithDraftButtonPostsSelect<false> | AutosaveWithDraftButtonPostsSelect<true>;
-    'autosave-multi-select-posts': AutosaveMultiSelectPostsSelect<false> | AutosaveMultiSelectPostsSelect<true>;
-    'autosave-with-validate-posts': AutosaveWithValidatePostsSelect<false> | AutosaveWithValidatePostsSelect<true>;
-    'draft-posts': DraftPostsSelect<false> | DraftPostsSelect<true>;
-    'draft-with-max-posts': DraftWithMaxPostsSelect<false> | DraftWithMaxPostsSelect<true>;
-    'draft-with-validate-posts': DraftWithValidatePostsSelect<false> | DraftWithValidatePostsSelect<true>;
-    'error-on-unpublish': ErrorOnUnpublishSelect<false> | ErrorOnUnpublishSelect<true>;
-    'localized-posts': LocalizedPostsSelect<false> | LocalizedPostsSelect<true>;
-    'version-posts': VersionPostsSelect<false> | VersionPostsSelect<true>;
-    'custom-ids': CustomIdsSelect<false> | CustomIdsSelect<true>;
+    "autosave-posts": AutosavePostsSelect<false> | AutosavePostsSelect<true>;
+    "autosave-with-draft-button-posts":
+      | AutosaveWithDraftButtonPostsSelect<false>
+      | AutosaveWithDraftButtonPostsSelect<true>;
+    "autosave-multi-select-posts":
+      | AutosaveMultiSelectPostsSelect<false>
+      | AutosaveMultiSelectPostsSelect<true>;
+    "autosave-with-validate-posts":
+      | AutosaveWithValidatePostsSelect<false>
+      | AutosaveWithValidatePostsSelect<true>;
+    "draft-posts": DraftPostsSelect<false> | DraftPostsSelect<true>;
+    "draft-with-max-posts":
+      | DraftWithMaxPostsSelect<false>
+      | DraftWithMaxPostsSelect<true>;
+    "draft-with-validate-posts":
+      | DraftWithValidatePostsSelect<false>
+      | DraftWithValidatePostsSelect<true>;
+    "error-on-unpublish":
+      | ErrorOnUnpublishSelect<false>
+      | ErrorOnUnpublishSelect<true>;
+    "localized-posts": LocalizedPostsSelect<false> | LocalizedPostsSelect<true>;
+    "version-posts": VersionPostsSelect<false> | VersionPostsSelect<true>;
+    "custom-ids": CustomIdsSelect<false> | CustomIdsSelect<true>;
     diff: DiffSelect<false> | DiffSelect<true>;
     text: TextSelect<false> | TextSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
     media2: Media2Select<false> | Media2Select<true>;
     users: UsersSelect<false> | UsersSelect<true>;
-    'payload-jobs': PayloadJobsSelect<false> | PayloadJobsSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "payload-jobs": PayloadJobsSelect<false> | PayloadJobsSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
   };
   globals: {
-    'autosave-global': AutosaveGlobal;
-    'autosave-with-draft-button-global': AutosaveWithDraftButtonGlobal;
-    'draft-global': DraftGlobal;
-    'draft-with-max-global': DraftWithMaxGlobal;
-    'disable-publish-global': DisablePublishGlobal;
-    'localized-global': LocalizedGlobal;
-    'max-versions': MaxVersion;
+    "autosave-global": AutosaveGlobal;
+    "autosave-with-draft-button-global": AutosaveWithDraftButtonGlobal;
+    "draft-global": DraftGlobal;
+    "draft-with-max-global": DraftWithMaxGlobal;
+    "disable-publish-global": DisablePublishGlobal;
+    "localized-global": LocalizedGlobal;
+    "max-versions": MaxVersion;
   };
   globalsSelect: {
-    'autosave-global': AutosaveGlobalSelect<false> | AutosaveGlobalSelect<true>;
-    'autosave-with-draft-button-global': AutosaveWithDraftButtonGlobalSelect<false> | AutosaveWithDraftButtonGlobalSelect<true>;
-    'draft-global': DraftGlobalSelect<false> | DraftGlobalSelect<true>;
-    'draft-with-max-global': DraftWithMaxGlobalSelect<false> | DraftWithMaxGlobalSelect<true>;
-    'disable-publish-global': DisablePublishGlobalSelect<false> | DisablePublishGlobalSelect<true>;
-    'localized-global': LocalizedGlobalSelect<false> | LocalizedGlobalSelect<true>;
-    'max-versions': MaxVersionsSelect<false> | MaxVersionsSelect<true>;
+    "autosave-global": AutosaveGlobalSelect<false> | AutosaveGlobalSelect<true>;
+    "autosave-with-draft-button-global":
+      | AutosaveWithDraftButtonGlobalSelect<false>
+      | AutosaveWithDraftButtonGlobalSelect<true>;
+    "draft-global": DraftGlobalSelect<false> | DraftGlobalSelect<true>;
+    "draft-with-max-global":
+      | DraftWithMaxGlobalSelect<false>
+      | DraftWithMaxGlobalSelect<true>;
+    "disable-publish-global":
+      | DisablePublishGlobalSelect<false>
+      | DisablePublishGlobalSelect<true>;
+    "localized-global":
+      | LocalizedGlobalSelect<false>
+      | LocalizedGlobalSelect<true>;
+    "max-versions": MaxVersionsSelect<false> | MaxVersionsSelect<true>;
   };
-  locale: 'en' | 'es' | 'de';
+  locale: "en" | "es" | "de";
   user: User & {
-    collection: 'users';
+    collection: "users";
   };
   jobs: {
     tasks: {
@@ -178,7 +204,7 @@ export interface DisablePublish {
   title: string;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -208,8 +234,8 @@ export interface AutosavePost {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -233,7 +259,7 @@ export interface AutosavePost {
     | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -254,22 +280,22 @@ export interface DraftPost {
   id: string;
   title: string;
   description: string;
-  radio?: 'test' | null;
-  select?: ('test1' | 'test2')[] | null;
+  radio?: "test" | null;
+  select?: ("test1" | "test2")[] | null;
   blocksField?:
     | {
         text?: string | null;
         localized?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'block';
+        blockType: "block";
       }[]
     | null;
   relation?: (string | null) | DraftPost;
   restrictedToUpdate?: boolean | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -280,7 +306,7 @@ export interface AutosaveWithDraftButtonPost {
   title: string;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -289,10 +315,10 @@ export interface AutosaveWithDraftButtonPost {
 export interface AutosaveMultiSelectPost {
   id: string;
   title: string;
-  tag?: ('blog' | 'essay' | 'portfolio')[] | null;
+  tag?: ("blog" | "essay" | "portfolio")[] | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -303,7 +329,7 @@ export interface AutosaveWithValidatePost {
   title: string;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -313,21 +339,21 @@ export interface DraftWithMaxPost {
   id: string;
   title: string;
   description: string;
-  radio?: 'test' | null;
-  select?: ('test1' | 'test2')[] | null;
+  radio?: "test" | null;
+  select?: ("test1" | "test2")[] | null;
   blocksField?:
     | {
         text?: string | null;
         localized?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'block';
+        blockType: "block";
       }[]
     | null;
   relation?: (string | null) | DraftWithMaxPost;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -338,7 +364,7 @@ export interface DraftWithValidatePost {
   title: string;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -349,7 +375,7 @@ export interface ErrorOnUnpublish {
   title: string;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -361,7 +387,7 @@ export interface LocalizedPost {
   description?: string | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -397,14 +423,14 @@ export interface Diff {
             textInBlock?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'TextBlock';
+            blockType: "TextBlock";
           }
         | {
             textInCollapsibleInCollapsibleBlock?: string | null;
             textInRowInCollapsibleBlock?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'CollapsibleBlock';
+            blockType: "CollapsibleBlock";
           }
         | {
             namedTab1InBlock?: {
@@ -414,7 +440,7 @@ export interface Diff {
             textInRowInUnnamedTab2InBlock?: string | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'TabsBlock';
+            blockType: "TabsBlock";
           }
       )[]
     | null;
@@ -441,26 +467,26 @@ export interface Diff {
     | number
     | boolean
     | null;
-  radio?: ('option1' | 'option2') | null;
+  radio?: ("option1" | "option2") | null;
   relationship?: (string | null) | DraftPost;
   relationshipHasMany?: (string | DraftPost)[] | null;
   relationshipPolymorphic?:
     | ({
-        relationTo: 'draft-posts';
+        relationTo: "draft-posts";
         value: string | DraftPost;
       } | null)
     | ({
-        relationTo: 'text';
+        relationTo: "text";
         value: string | Text;
       } | null);
   relationshipHasManyPolymorphic?:
     | (
         | {
-            relationTo: 'draft-posts';
+            relationTo: "draft-posts";
             value: string | DraftPost;
           }
         | {
-            relationTo: 'text';
+            relationTo: "text";
             value: string | Text;
           }
       )[]
@@ -468,11 +494,11 @@ export interface Diff {
   relationshipHasManyPolymorphic2?:
     | (
         | {
-            relationTo: 'draft-posts';
+            relationTo: "draft-posts";
             value: string | DraftPost;
           }
         | {
-            relationTo: 'text';
+            relationTo: "text";
             value: string | Text;
           }
       )[]
@@ -485,8 +511,8 @@ export interface Diff {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
@@ -500,15 +526,15 @@ export interface Diff {
         version: number;
         [k: string]: unknown;
       }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      direction: ("ltr" | "rtl") | null;
+      format: "left" | "start" | "center" | "right" | "end" | "justify" | "";
       indent: number;
       version: number;
     };
     [k: string]: unknown;
   } | null;
   textInRow?: string | null;
-  select?: ('option1' | 'option2') | null;
+  select?: ("option1" | "option2") | null;
   namedTab1?: {
     textInNamedTab1?: string | null;
   };
@@ -519,7 +545,7 @@ export interface Diff {
   uploadHasMany?: (string | Media)[] | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -643,7 +669,7 @@ export interface PayloadJob {
     | {
         executedAt: string;
         completedAt: string;
-        taskSlug: 'inline' | 'schedulePublish';
+        taskSlug: "inline" | "schedulePublish";
         taskID: string;
         input?:
           | {
@@ -663,7 +689,7 @@ export interface PayloadJob {
           | number
           | boolean
           | null;
-        state: 'failed' | 'succeeded';
+        state: "failed" | "succeeded";
         error?:
           | {
               [k: string]: unknown;
@@ -676,7 +702,7 @@ export interface PayloadJob {
         id?: string | null;
       }[]
     | null;
-  taskSlug?: ('inline' | 'schedulePublish') | null;
+  taskSlug?: ("inline" | "schedulePublish") | null;
   queue?: string | null;
   waitUntil?: string | null;
   processing?: boolean | null;
@@ -691,84 +717,84 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'disable-publish';
+        relationTo: "disable-publish";
         value: string | DisablePublish;
       } | null)
     | ({
-        relationTo: 'posts';
+        relationTo: "posts";
         value: string | Post;
       } | null)
     | ({
-        relationTo: 'autosave-posts';
+        relationTo: "autosave-posts";
         value: string | AutosavePost;
       } | null)
     | ({
-        relationTo: 'autosave-with-draft-button-posts';
+        relationTo: "autosave-with-draft-button-posts";
         value: string | AutosaveWithDraftButtonPost;
       } | null)
     | ({
-        relationTo: 'autosave-multi-select-posts';
+        relationTo: "autosave-multi-select-posts";
         value: string | AutosaveMultiSelectPost;
       } | null)
     | ({
-        relationTo: 'autosave-with-validate-posts';
+        relationTo: "autosave-with-validate-posts";
         value: string | AutosaveWithValidatePost;
       } | null)
     | ({
-        relationTo: 'draft-posts';
+        relationTo: "draft-posts";
         value: string | DraftPost;
       } | null)
     | ({
-        relationTo: 'draft-with-max-posts';
+        relationTo: "draft-with-max-posts";
         value: string | DraftWithMaxPost;
       } | null)
     | ({
-        relationTo: 'draft-with-validate-posts';
+        relationTo: "draft-with-validate-posts";
         value: string | DraftWithValidatePost;
       } | null)
     | ({
-        relationTo: 'error-on-unpublish';
+        relationTo: "error-on-unpublish";
         value: string | ErrorOnUnpublish;
       } | null)
     | ({
-        relationTo: 'localized-posts';
+        relationTo: "localized-posts";
         value: string | LocalizedPost;
       } | null)
     | ({
-        relationTo: 'version-posts';
+        relationTo: "version-posts";
         value: string | VersionPost;
       } | null)
     | ({
-        relationTo: 'custom-ids';
+        relationTo: "custom-ids";
         value: string | CustomId;
       } | null)
     | ({
-        relationTo: 'diff';
+        relationTo: "diff";
         value: string | Diff;
       } | null)
     | ({
-        relationTo: 'text';
+        relationTo: "text";
         value: string | Text;
       } | null)
     | ({
-        relationTo: 'media';
+        relationTo: "media";
         value: string | Media;
       } | null)
     | ({
-        relationTo: 'media2';
+        relationTo: "media2";
         value: string | Media2;
       } | null)
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null)
     | ({
-        relationTo: 'payload-jobs';
+        relationTo: "payload-jobs";
         value: string | PayloadJob;
       } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   updatedAt: string;
@@ -781,7 +807,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: string;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   key?: string | null;
@@ -1205,7 +1231,7 @@ export interface PayloadMigrationsSelect<T extends boolean = true> {
 export interface AutosaveGlobal {
   id: string;
   title: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
   updatedAt?: string | null;
   createdAt?: string | null;
 }
@@ -1216,7 +1242,7 @@ export interface AutosaveGlobal {
 export interface AutosaveWithDraftButtonGlobal {
   id: string;
   title: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
   updatedAt?: string | null;
   createdAt?: string | null;
 }
@@ -1227,7 +1253,7 @@ export interface AutosaveWithDraftButtonGlobal {
 export interface DraftGlobal {
   id: string;
   title: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
   updatedAt?: string | null;
   createdAt?: string | null;
 }
@@ -1238,7 +1264,7 @@ export interface DraftGlobal {
 export interface DraftWithMaxGlobal {
   id: string;
   title: string;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
   updatedAt?: string | null;
   createdAt?: string | null;
 }
@@ -1249,7 +1275,7 @@ export interface DraftWithMaxGlobal {
 export interface DisablePublishGlobal {
   id: string;
   title?: string | null;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
   updatedAt?: string | null;
   createdAt?: string | null;
 }
@@ -1261,7 +1287,7 @@ export interface LocalizedGlobal {
   id: string;
   title?: string | null;
   content?: string | null;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
   updatedAt?: string | null;
   createdAt?: string | null;
 }
@@ -1272,7 +1298,7 @@ export interface LocalizedGlobal {
 export interface MaxVersion {
   id: string;
   title?: string | null;
-  _status?: ('draft' | 'published') | null;
+  _status?: ("draft" | "published") | null;
   updatedAt?: string | null;
   createdAt?: string | null;
 }
@@ -1360,18 +1386,18 @@ export interface MaxVersionsSelect<T extends boolean = true> {
  */
 export interface TaskSchedulePublish {
   input: {
-    type?: ('publish' | 'unpublish') | null;
+    type?: ("publish" | "unpublish") | null;
     locale?: string | null;
     doc?:
       | ({
-          relationTo: 'autosave-posts';
+          relationTo: "autosave-posts";
           value: string | AutosavePost;
         } | null)
       | ({
-          relationTo: 'draft-posts';
+          relationTo: "draft-posts";
           value: string | DraftPost;
         } | null);
-    global?: 'draft-global' | null;
+    global?: "draft-global" | null;
     user?: (string | null) | User;
   };
   output?: unknown;
@@ -1384,8 +1410,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
-  // @ts-ignore 
+declare module "@altenar/payload" {
+  // @ts-ignore
   export interface GeneratedTypes extends Config {}
 }

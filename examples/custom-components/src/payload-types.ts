@@ -11,23 +11,31 @@ export interface Config {
     users: UserAuthOperations;
   };
   collections: {
-    'custom-fields': CustomField;
-    'custom-views': CustomView;
-    'custom-root-views': CustomRootView;
+    "custom-fields": CustomField;
+    "custom-views": CustomView;
+    "custom-root-views": CustomRootView;
     users: User;
-    'payload-locked-documents': PayloadLockedDocument;
-    'payload-preferences': PayloadPreference;
-    'payload-migrations': PayloadMigration;
+    "payload-locked-documents": PayloadLockedDocument;
+    "payload-preferences": PayloadPreference;
+    "payload-migrations": PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
-    'custom-fields': CustomFieldsSelect<false> | CustomFieldsSelect<true>;
-    'custom-views': CustomViewsSelect<false> | CustomViewsSelect<true>;
-    'custom-root-views': CustomRootViewsSelect<false> | CustomRootViewsSelect<true>;
+    "custom-fields": CustomFieldsSelect<false> | CustomFieldsSelect<true>;
+    "custom-views": CustomViewsSelect<false> | CustomViewsSelect<true>;
+    "custom-root-views":
+      | CustomRootViewsSelect<false>
+      | CustomRootViewsSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
-    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    "payload-locked-documents":
+      | PayloadLockedDocumentsSelect<false>
+      | PayloadLockedDocumentsSelect<true>;
+    "payload-preferences":
+      | PayloadPreferencesSelect<false>
+      | PayloadPreferencesSelect<true>;
+    "payload-migrations":
+      | PayloadMigrationsSelect<false>
+      | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: string;
@@ -36,7 +44,7 @@ export interface Config {
   globalsSelect: {};
   locale: null;
   user: User & {
-    collection: 'users';
+    collection: "users";
   };
   jobs: {
     tasks: unknown;
@@ -85,7 +93,7 @@ export interface CustomField {
         content?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'text';
+        blockType: "text";
       }[]
     | null;
   blocksFieldClientComponent?:
@@ -93,7 +101,7 @@ export interface CustomField {
         content?: string | null;
         id?: string | null;
         blockName?: string | null;
-        blockType: 'text';
+        blockType: "text";
       }[]
     | null;
   checkboxFieldServerComponent?: boolean | null;
@@ -134,12 +142,12 @@ export interface CustomField {
    * @maxItems 2
    */
   pointFieldClientComponent?: [number, number] | null;
-  radioFieldServerComponent?: ('option-1' | 'option-2') | null;
-  radioFieldClientComponent?: ('option-1' | 'option-2') | null;
+  radioFieldServerComponent?: ("option-1" | "option-2") | null;
+  radioFieldClientComponent?: ("option-1" | "option-2") | null;
   relationshipFieldServerComponent?: (string | null) | CustomField;
   relationshipFieldClientComponent?: (string | null) | CustomField;
-  selectFieldServerComponent?: ('option-1' | 'option-2' | 'option-3') | null;
-  selectFieldClientComponent?: ('option-1' | 'option-2' | 'option-3') | null;
+  selectFieldServerComponent?: ("option-1" | "option-2" | "option-3") | null;
+  selectFieldClientComponent?: ("option-1" | "option-2" | "option-3") | null;
   textFieldServerComponent?: string | null;
   textFieldClientComponent?: string | null;
   textareaFieldServerComponent?: string | null;
@@ -192,24 +200,24 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
-        relationTo: 'custom-fields';
+        relationTo: "custom-fields";
         value: string | CustomField;
       } | null)
     | ({
-        relationTo: 'custom-views';
+        relationTo: "custom-views";
         value: string | CustomView;
       } | null)
     | ({
-        relationTo: 'custom-root-views';
+        relationTo: "custom-root-views";
         value: string | CustomRootView;
       } | null)
     | ({
-        relationTo: 'users';
+        relationTo: "users";
         value: string | User;
       } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   updatedAt: string;
@@ -222,7 +230,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: string;
   user: {
-    relationTo: 'users';
+    relationTo: "users";
     value: string | User;
   };
   key?: string | null;
@@ -389,7 +397,6 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-
-declare module 'payload' {
+declare module "@altenar/payload" {
   export interface GeneratedTypes extends Config {}
 }

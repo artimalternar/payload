@@ -1,4 +1,4 @@
-import type { UIField } from 'payload'
+import type { UIField } from '@altenar/payload'
 
 interface FieldFunctionProps {
   /**
@@ -39,7 +39,7 @@ export const PreviewField: FieldFunction = ({
             hasGenerateURLFn: hasGenerateFn,
             titlePath,
           },
-          path: '@payloadcms/plugin-seo/client#PreviewComponent',
+          path: '@altenar-payloadcms/plugin-seo/client#PreviewComponent',
         },
       },
     },

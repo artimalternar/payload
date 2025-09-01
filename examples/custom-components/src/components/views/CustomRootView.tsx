@@ -1,4 +1,4 @@
-import type { AdminViewProps } from 'payload'
+import type { AdminViewProps } from '@altenar/payload'
 
 import React from 'react'
 

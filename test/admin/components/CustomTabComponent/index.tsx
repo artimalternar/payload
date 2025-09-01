@@ -1,4 +1,4 @@
-import type { DocumentTabServerProps } from 'payload'
+import type { DocumentTabServerProps } from '@altenar/payload'
 
 import React from 'react'
 

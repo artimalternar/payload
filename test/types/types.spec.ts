@@ -7,9 +7,9 @@ import type {
   SelectType,
   TypeWithVersion,
   Where,
-} from 'payload'
+} from '@altenar/payload'
 
-import payload from 'payload'
+import payload from '@altenar/payload'
 import { describe, expect, test } from 'tstyche'
 
 import type {

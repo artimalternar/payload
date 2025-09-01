@@ -1,10 +1,10 @@
 'use client'
 
-import type { ListViewClientProps } from 'payload'
+import type { ListViewClientProps } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import { useRouter } from 'next/navigation.js'
-import { formatAdminURL, formatFilesize } from 'payload/shared'
+import { formatAdminURL, formatFilesize } from '@altenar/payload/shared'
 import React, { Fragment, useEffect } from 'react'
 
 import { useBulkUpload } from '../../elements/BulkUpload/index.js'

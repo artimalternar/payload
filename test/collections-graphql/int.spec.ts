@@ -1,9 +1,9 @@
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
 import { fileURLToPath } from 'node:url'
 import path from 'path'
-import { getFileByPath, mapAsync } from 'payload'
-import { wait } from 'payload/shared'
+import { getFileByPath, mapAsync } from '@altenar/payload'
+import { wait } from '@altenar/payload/shared'
 
 import type { NextRESTClient } from '../helpers/NextRESTClient.js'
 import type { Post } from './payload-types.js'

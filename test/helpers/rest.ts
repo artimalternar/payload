@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import type { PaginatedDocs, TypedUser, Where } from 'payload'
+import type { PaginatedDocs, TypedUser, Where } from '@altenar/payload'
 
 import * as qs from 'qs-esm'
 

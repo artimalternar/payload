@@ -1,7 +1,7 @@
 import type { PaginateOptions, PipelineStage, QueryOptions } from 'mongoose'
-import type { QueryDrafts } from 'payload'
+import type { QueryDrafts } from '@altenar/payload'
 
-import { buildVersionCollectionFields, combineQueries, flattenWhereToOperators } from 'payload'
+import { buildVersionCollectionFields, combineQueries, flattenWhereToOperators } from '@altenar/payload'
 
 import type { MongooseAdapter } from './index.js'
 

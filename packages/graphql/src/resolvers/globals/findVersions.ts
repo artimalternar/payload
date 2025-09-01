@@ -1,6 +1,6 @@
-import type { Document, PayloadRequest, SanitizedGlobalConfig, Where } from 'payload'
+import type { Document, PayloadRequest, SanitizedGlobalConfig, Where } from '@altenar/payload'
 
-import { findVersionsOperationGlobal, isolateObjectProperty } from 'payload'
+import { findVersionsOperationGlobal, isolateObjectProperty } from '@altenar/payload'
 
 import type { Context } from '../types.js'
 

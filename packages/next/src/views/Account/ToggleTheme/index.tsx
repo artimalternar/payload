@@ -1,6 +1,6 @@
 'use client'
 
-import { RadioGroupField, useTheme, useTranslation } from '@payloadcms/ui'
+import { RadioGroupField, useTheme, useTranslation } from '@altenar-payloadcms/ui'
 import React, { useCallback } from 'react'
 
 export const ToggleTheme: React.FC = () => {

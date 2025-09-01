@@ -1,7 +1,7 @@
 'use client'
-import type { TextFieldClientComponent } from 'payload'
+import type { TextFieldClientComponent } from '@altenar/payload'
 
-import { useField } from '@payloadcms/ui'
+import { useField } from '@altenar-payloadcms/ui'
 
 export const RenderTracker: TextFieldClientComponent = ({ path }) => {
   useField({ path })

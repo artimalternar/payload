@@ -1,4 +1,4 @@
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -21,9 +21,9 @@ import {
   usersSlug,
 } from './slugs.js'
 
-// import type { Payload } from 'payload'
+// import type { Payload } from '@altenar/payload'
 
-import { getFileByPath } from 'payload'
+import { getFileByPath } from '@altenar/payload'
 
 import { devUser } from '../credentials.js'
 import { seedDB } from '../helpers/seed.js'

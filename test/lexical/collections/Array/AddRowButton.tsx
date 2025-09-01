@@ -1,6 +1,6 @@
 'use client'
 
-import { useForm } from '@payloadcms/ui'
+import { useForm } from '@altenar-payloadcms/ui'
 
 const AddRowButton = () => {
   const { addFieldRow } = useForm()

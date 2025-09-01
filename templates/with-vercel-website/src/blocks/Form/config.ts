@@ -1,11 +1,11 @@
-import type { Block } from 'payload'
+import type { Block } from '@altenar/payload'
 
 import {
   FixedToolbarFeature,
   HeadingFeature,
   InlineToolbarFeature,
   lexicalEditor,
-} from '@payloadcms/richtext-lexical'
+} from '@altenar-payloadcms/richtext-lexical'
 
 export const FormBlock: Block = {
   slug: 'formBlock',

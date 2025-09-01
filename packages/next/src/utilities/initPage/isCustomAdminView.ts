@@ -1,4 +1,4 @@
-import type { AdminViewConfig, PayloadRequest, SanitizedConfig } from 'payload'
+import type { AdminViewConfig, PayloadRequest, SanitizedConfig } from '@altenar/payload'
 
 import { getRouteWithoutAdmin } from './shared.js'
 

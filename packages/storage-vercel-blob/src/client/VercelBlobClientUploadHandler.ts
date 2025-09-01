@@ -1,5 +1,5 @@
 'use client'
-import { createClientUploadHandler } from '@payloadcms/plugin-cloud-storage/client'
+import { createClientUploadHandler } from '@altenar-payloadcms/plugin-cloud-storage/client'
 import { upload } from '@vercel/blob/client'
 
 export type VercelBlobClientUploadHandlerExtra = {

@@ -7,7 +7,7 @@ import {
   type TypedUser,
   type TypeWithVersion,
   type Where,
-} from 'payload'
+} from '@altenar/payload'
 
 export const fetchVersion = async <TVersionData extends object = object>({
   id,

@@ -8,7 +8,7 @@ keywords: email, overview, config, configuration, documentation, Content Managem
 
 ## Introduction
 
-Payload has a few email adapters that can be imported to enable email functionality. The [@payloadcms/email-nodemailer](https://www.npmjs.com/package/@payloadcms/email-nodemailer) package will be the package most will want to install. This package provides an easy way to use [Nodemailer](https://nodemailer.com) for email and won't get in your way for those already familiar.
+Payload has a few email adapters that can be imported to enable email functionality. The [@altenar-payloadcms/email-nodemailer](https://www.npmjs.com/package/@altenar-payloadcms/email-nodemailer) package will be the package most will want to install. This package provides an easy way to use [Nodemailer](https://nodemailer.com) for email and won't get in your way for those already familiar.
 
 The email adapter should be passed into the `email` property of the Payload Config. This will allow Payload to send [auth-related emails](../authentication/email) for things like password resets, new user verification, and any other email sending needs you may have.
 
@@ -31,8 +31,8 @@ An email adapter will require at least the following fields:
 
 | Name       | Package                                                                                    | Description                                                                                                                                                                                     |
 | ---------- | ------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Nodemailer | [@payloadcms/email-nodemailer](https://www.npmjs.com/package/@payloadcms/email-nodemailer) | Use any [Nodemailer transport](https://nodemailer.com/transports), including SMTP, Resend, SendGrid, and more. This was provided by default in Payload 2.x. This is the easiest migration path. |
-| Resend     | [@payloadcms/email-resend](https://www.npmjs.com/package/@payloadcms/email-resend)         | Resend email via their REST API. This is preferred for serverless platforms such as Vercel because it is much more lightweight than the nodemailer adapter.                                     |
+| Nodemailer | [@altenar-payloadcms/email-nodemailer](https://www.npmjs.com/package/@altenar-payloadcms/email-nodemailer) | Use any [Nodemailer transport](https://nodemailer.com/transports), including SMTP, Resend, SendGrid, and more. This was provided by default in Payload 2.x. This is the easiest migration path. |
+| Resend     | [@altenar-payloadcms/email-resend](https://www.npmjs.com/package/@altenar-payloadcms/email-resend)         | Resend email via their REST API. This is preferred for serverless platforms such as Vercel because it is much more lightweight than the nodemailer adapter.                                     |
 
 ## Nodemailer Configuration
 
@@ -48,12 +48,12 @@ Simple Mail Transfer Protocol (SMTP) options can be passed in using the `transpo
 **Example email options using SMTP:**
 
 ```ts
-import { buildConfig } from 'payload'
-import { nodemailerAdapter } from '@payloadcms/email-nodemailer'
+import { buildConfig } from '@altenar/payload'
+import { nodemailerAdapter } from '@altenar-payloadcms/email-nodemailer'
 
 export default buildConfig({
   email: nodemailerAdapter({
-    defaultFromAddress: 'info@payloadcms.com',
+    defaultFromAddress: 'payloadcms@altenar.com',
     defaultFromName: 'Payload',
     // Nodemailer transportOptions
     transportOptions: {
@@ -71,13 +71,13 @@ export default buildConfig({
 **Example email options using nodemailer.createTransport:**
 
 ```ts
-import { buildConfig } from 'payload'
-import { nodemailerAdapter } from '@payloadcms/email-nodemailer'
+import { buildConfig } from '@altenar/payload'
+import { nodemailerAdapter } from '@altenar-payloadcms/email-nodemailer'
 import nodemailer from 'nodemailer'
 
 export default buildConfig({
   email: nodemailerAdapter({
-    defaultFromAddress: 'info@payloadcms.com',
+    defaultFromAddress: 'payloadcms@altenar.com',
     defaultFromName: 'Payload',
     // Any Nodemailer transport can be used
     transport: nodemailer.createTransport({
@@ -97,13 +97,13 @@ export default buildConfig({
 You also have the ability to bring your own nodemailer transport. This is an example of using the SendGrid nodemailer transport.
 
 ```ts
-import { buildConfig } from 'payload'
-import { nodemailerAdapter } from '@payloadcms/email-nodemailer'
+import { buildConfig } from '@altenar/payload'
+import { nodemailerAdapter } from '@altenar-payloadcms/email-nodemailer'
 import nodemailerSendgrid from 'nodemailer-sendgrid'
 
 export default buildConfig({
   email: nodemailerAdapter({
-    defaultFromAddress: 'info@payloadcms.com',
+    defaultFromAddress: 'payloadcms@altenar.com',
     defaultFromName: 'Payload',
     transportOptions: nodemailerSendgrid({
       apiKey: process.env.SENDGRID_API_KEY,
@@ -117,7 +117,7 @@ During development, if you pass nothing to `nodemailerAdapter`, it will use the 
 This will log the ethereal.email details to console on startup.
 
 ```ts
-import { nodemailerAdapter } from '@payloadcms/email-nodemailer'
+import { nodemailerAdapter } from '@altenar-payloadcms/email-nodemailer'
 
 export default buildConfig({
   email: nodemailerAdapter(),
@@ -133,12 +133,12 @@ The Resend adapter requires an API key to be passed in the options. This can be 
 | apiKey | The API key for the Resend service. |
 
 ```ts
-import { buildConfig } from 'payload'
-import { resendAdapter } from '@payloadcms/email-resend'
+import { buildConfig } from '@altenar/payload'
+import { resendAdapter } from '@altenar-payloadcms/email-resend'
 
 export default buildConfig({
   email: resendAdapter({
-    defaultFromAddress: 'dev@payloadcms.com',
+    defaultFromAddress: 'payloadcms-dev@altenar.com',
     defaultFromName: 'Payload CMS',
     apiKey: process.env.RESEND_API_KEY || '',
   }),

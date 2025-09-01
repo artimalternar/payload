@@ -1,7 +1,7 @@
 'use client'
 
-import type { FieldType } from '@payloadcms/ui'
-import type { UploadFieldClientProps } from 'payload'
+import type { FieldType } from '@altenar-payloadcms/ui'
+import type { UploadFieldClientProps } from '@altenar/payload'
 
 import {
   FieldLabel,
@@ -14,8 +14,8 @@ import {
   useForm,
   useLocale,
   useTranslation,
-} from '@payloadcms/ui'
-import { reduceToSerializableFields } from '@payloadcms/ui/shared'
+} from '@altenar-payloadcms/ui'
+import { reduceToSerializableFields } from '@altenar-payloadcms/ui/shared'
 import React, { useCallback } from 'react'
 
 import type { PluginSEOTranslationKeys, PluginSEOTranslations } from '../../translations/index.js'

@@ -1,5 +1,5 @@
 import type { PgTableFn } from 'drizzle-orm/pg-core'
-import type { DatabaseAdapterObj, Payload } from 'payload'
+import type { DatabaseAdapterObj, Payload } from '@altenar/payload'
 
 import {
   beginTransaction,
@@ -40,7 +40,7 @@ import {
   updateOne,
   updateVersion,
   upsert,
-} from '@payloadcms/drizzle'
+} from '@altenar-payloadcms/drizzle'
 import {
   columnToCodeConverter,
   countDistinct,
@@ -54,9 +54,9 @@ import {
   init,
   insert,
   requireDrizzleKit,
-} from '@payloadcms/drizzle/postgres'
+} from '@altenar-payloadcms/drizzle/postgres'
 import { pgEnum, pgSchema, pgTable } from 'drizzle-orm/pg-core'
-import { createDatabaseAdapter, defaultBeginTransaction } from 'payload'
+import { createDatabaseAdapter, defaultBeginTransaction } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import type { Args, VercelPostgresAdapter } from './types.js'
@@ -191,7 +191,7 @@ export function vercelPostgresAdapter(args: Args = {}): DatabaseAdapterObj<Verce
       migrateReset,
       migrateStatus,
       migrationDir,
-      packageName: '@payloadcms/db-vercel-postgres',
+      packageName: '@altenar-payloadcms/db-vercel-postgres',
       payload,
       queryDrafts,
       // @ts-expect-error - vestiges of when tsconfig was not strict. Feel free to improve
@@ -225,6 +225,6 @@ export type {
   GeneratedDatabaseSchema,
   VercelPostgresAdapter,
 } from './types.js'
-export type { MigrateDownArgs, MigrateUpArgs } from '@payloadcms/drizzle/postgres'
-export { geometryColumn } from '@payloadcms/drizzle/postgres'
+export type { MigrateDownArgs, MigrateUpArgs } from '@altenar-payloadcms/drizzle/postgres'
+export { geometryColumn } from '@altenar-payloadcms/drizzle/postgres'
 export { sql } from 'drizzle-orm'

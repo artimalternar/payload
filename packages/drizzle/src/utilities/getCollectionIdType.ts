@@ -1,4 +1,4 @@
-import type { Collection } from 'payload'
+import type { Collection } from '@altenar/payload'
 
 import type { DrizzleAdapter } from '../types.js'
 

@@ -1,5 +1,5 @@
 import type { MongooseUpdateQueryOptions, UpdateQuery } from 'mongoose'
-import type { UpdateOne } from 'payload'
+import type { UpdateOne } from '@altenar/payload'
 
 import type { MongooseAdapter } from './index.js'
 

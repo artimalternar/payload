@@ -1,7 +1,7 @@
-import type { Payload, TypeWithID } from 'payload'
+import type { Payload, TypeWithID } from '@altenar/payload'
 
 import path from 'path'
-import { getFileByPath } from 'payload'
+import { getFileByPath } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import type { NextRESTClient } from '../helpers/NextRESTClient.js'

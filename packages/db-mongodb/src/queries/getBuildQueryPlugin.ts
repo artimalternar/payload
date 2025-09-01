@@ -1,6 +1,6 @@
-import type { FlattenedField, Payload, Where } from 'payload'
+import type { FlattenedField, Payload, Where } from '@altenar/payload'
 
-import { APIError } from 'payload'
+import { APIError } from '@altenar/payload'
 
 import { parseParams } from './parseParams.js'
 

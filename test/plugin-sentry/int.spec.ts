@@ -1,4 +1,4 @@
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
 import path from 'path'
 import { fileURLToPath } from 'url'
@@ -10,7 +10,7 @@ let payload: Payload
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
 
-describe('@payloadcms/plugin-sentry', () => {
+describe('@altenar-payloadcms/plugin-sentry', () => {
   beforeAll(async () => {
     ;({ payload } = await initPayloadInt(dirname))
   })

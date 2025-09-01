@@ -1,8 +1,8 @@
-import type { CollectionPreferences, ListQuery, ServerFunction, VisibleEntities } from 'payload'
+import type { CollectionPreferences, ListQuery, ServerFunction, VisibleEntities } from '@altenar/payload'
 
-import { getClientConfig } from '@payloadcms/ui/utilities/getClientConfig'
+import { getClientConfig } from '@altenar-payloadcms/ui/utilities/getClientConfig'
 import { headers as getHeaders } from 'next/headers.js'
-import { getAccessResults, isEntityHidden, parseCookies } from 'payload'
+import { getAccessResults, isEntityHidden, parseCookies } from '@altenar/payload'
 
 import { renderListView } from './index.js'
 

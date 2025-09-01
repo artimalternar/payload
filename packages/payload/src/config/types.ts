@@ -5,7 +5,7 @@ import type {
   I18nClient,
   I18nOptions,
   TFunction,
-} from '@payloadcms/translations'
+} from '@altenar-payloadcms/translations'
 import type { BusboyConfig } from 'busboy'
 import type GraphQL from 'graphql'
 import type { GraphQLFormattedError } from 'graphql'

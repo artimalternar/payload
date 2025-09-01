@@ -1,9 +1,9 @@
 'use client'
-import type { ReactSelectOption } from '@payloadcms/ui'
-import type { ViewTypes } from 'payload'
+import type { ReactSelectOption } from '@altenar-payloadcms/ui'
+import type { ViewTypes } from '@altenar/payload'
 
-import { getTranslation } from '@payloadcms/translations'
-import { ConfirmationModal, SelectInput, useModal, useTranslation } from '@payloadcms/ui'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { ConfirmationModal, SelectInput, useModal, useTranslation } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 import type {

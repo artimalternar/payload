@@ -1,6 +1,6 @@
 'use client'
 
-import { useAuth, useForm, useTranslation } from '@payloadcms/ui'
+import { useAuth, useForm, useTranslation } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const TestButton: React.FC = () => {

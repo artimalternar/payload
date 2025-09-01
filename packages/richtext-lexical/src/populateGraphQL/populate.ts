@@ -1,6 +1,6 @@
-import type { PayloadRequest, SelectType } from 'payload'
+import type { PayloadRequest, SelectType } from '@altenar/payload'
 
-import { createDataloaderCacheKey } from 'payload'
+import { createDataloaderCacheKey } from '@altenar/payload'
 
 type PopulateArguments = {
   collectionSlug: string

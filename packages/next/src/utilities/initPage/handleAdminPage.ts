@@ -3,7 +3,7 @@ import type {
   SanitizedCollectionConfig,
   SanitizedConfig,
   SanitizedGlobalConfig,
-} from 'payload'
+} from '@altenar/payload'
 
 import { getRouteWithoutAdmin, isAdminRoute } from './shared.js'
 

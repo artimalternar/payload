@@ -22,9 +22,9 @@
     "start": "next start"
   },
   "dependencies": {
-    "@payloadcms/db-mongodb": "latest",
-    "@payloadcms/next": "latest",
-    "@payloadcms/richtext-lexical": "latest",
+    "@altenar-payloadcms/db-mongodb": "latest",
+    "@altenar-payloadcms/next": "latest",
+    "@altenar-payloadcms/richtext-lexical": "latest",
     "cross-env": "^7.0.3",
     "graphql": "^16.8.1",
     "next": "15.2.3",

@@ -1,5 +1,5 @@
 'use client'
-import type { RenderedField } from 'payload'
+import type { RenderedField } from '@altenar/payload'
 
 import { createContext, use } from 'react'
 import {

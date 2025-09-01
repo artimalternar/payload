@@ -1,4 +1,4 @@
-import type { GenericTranslationsObject } from '@payloadcms/translations'
+import type { GenericTranslationsObject } from '@altenar-payloadcms/translations'
 
 export const ar: GenericTranslationsObject = {
   $schema: './translation-schema.json',

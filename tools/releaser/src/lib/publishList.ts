@@ -16,7 +16,7 @@ export const packagePublishList = [
   'richtext-slate',
   'richtext-lexical',
 
-  'create-payload-app',
+  '@altenar/create-payload-app',
 
   // DB Adapters
   'drizzle',

@@ -1,4 +1,4 @@
-import type { FieldHook } from 'payload'
+import type { FieldHook } from '@altenar/payload'
 
 import type { User } from '../../payload-types'
 

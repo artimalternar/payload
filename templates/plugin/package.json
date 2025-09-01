@@ -47,13 +47,13 @@
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.2.0",
-    "@payloadcms/db-mongodb": "3.37.0",
-    "@payloadcms/db-postgres": "3.37.0",
-    "@payloadcms/db-sqlite": "3.37.0",
-    "@payloadcms/eslint-config": "3.9.0",
-    "@payloadcms/next": "3.37.0",
-    "@payloadcms/richtext-lexical": "3.37.0",
-    "@payloadcms/ui": "3.37.0",
+    "@altenar-payloadcms/db-mongodb": "3.37.0",
+    "@altenar-payloadcms/db-postgres": "3.37.0",
+    "@altenar-payloadcms/db-sqlite": "3.37.0",
+    "@altenar-payloadcms/eslint-config": "3.9.0",
+    "@altenar-payloadcms/next": "3.37.0",
+    "@altenar-payloadcms/richtext-lexical": "3.37.0",
+    "@altenar-payloadcms/ui": "3.37.0",
     "@playwright/test": "^1.52.0",
     "@swc-node/register": "1.10.9",
     "@swc/cli": "0.6.0",
@@ -115,5 +115,5 @@
       "unrs-resolver"
     ]
   },
-  "registry": "https://registry.npmjs.org/"
+  "registry": "https://https://artifactory.tech.altenar.net/artifactory/api/npm/npm-virtual-Frontend/"
 }

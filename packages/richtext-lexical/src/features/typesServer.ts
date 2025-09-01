@@ -1,4 +1,4 @@
-import type { GenericLanguages, I18n, I18nClient } from '@payloadcms/translations'
+import type { GenericLanguages, I18n, I18nClient } from '@altenar-payloadcms/translations'
 import type { JSONSchema4 } from 'json-schema'
 import type {
   Klass,
@@ -22,7 +22,7 @@ import type {
   SanitizedConfig,
   ValidateOptions,
   ValidationFieldError,
-} from 'payload'
+} from '@altenar/payload'
 
 import type { ServerEditorConfig } from '../lexical/config/types.js'
 import type { Transformer } from '../packages/@lexical/markdown/index.js'

@@ -1,4 +1,4 @@
-import type { CollectionAdminOptions, CollectionConfig, UploadConfig } from 'payload'
+import type { CollectionAdminOptions, CollectionConfig, UploadConfig } from '@altenar/payload'
 
 export type CollectionOverride = {
   admin: CollectionAdminOptions

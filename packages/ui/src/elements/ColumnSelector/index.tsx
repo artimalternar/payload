@@ -1,7 +1,7 @@
 'use client'
-import type { SanitizedCollectionConfig, StaticLabel } from 'payload'
+import type { SanitizedCollectionConfig, StaticLabel } from '@altenar/payload'
 
-import { fieldIsHiddenOrDisabled, fieldIsID } from 'payload/shared'
+import { fieldIsHiddenOrDisabled, fieldIsID } from '@altenar/payload/shared'
 import React, { useId, useMemo } from 'react'
 
 import { FieldLabel } from '../../fields/FieldLabel/index.js'

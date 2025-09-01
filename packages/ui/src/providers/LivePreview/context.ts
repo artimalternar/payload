@@ -1,6 +1,6 @@
 'use client'
-import type { LivePreviewConfig } from 'payload'
-import type { fieldSchemaToJSON } from 'payload/shared'
+import type { LivePreviewConfig } from '@altenar/payload'
+import type { fieldSchemaToJSON } from '@altenar/payload/shared'
 import type { Dispatch } from 'react'
 import type React from 'react'
 

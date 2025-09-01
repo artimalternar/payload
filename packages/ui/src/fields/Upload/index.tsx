@@ -1,6 +1,6 @@
 'use client'
 
-import type { UploadFieldClientProps } from 'payload'
+import type { UploadFieldClientProps } from '@altenar/payload'
 
 import React, { useMemo } from 'react'
 

@@ -224,14 +224,14 @@ async function installAndConfigurePayload(
 async function installDeps(projectDir: string, packageManager: PackageManager, dbType: DbType) {
   const packagesToInstall = [
     'payload',
-    '@payloadcms/next',
-    '@payloadcms/richtext-lexical',
-    '@payloadcms/payload-cloud',
+    '@altenar-payloadcms/next',
+    '@altenar-payloadcms/richtext-lexical',
+    '@altenar-payloadcms/payload-cloud',
   ].map((pkg) => `${pkg}@latest`)
 
   packagesToInstall.push(`@payloadcms/db-${dbType}@latest`)
 
-  // Match graphql version of @payloadcms/next
+  // Match graphql version of @altenar-payloadcms/next
   packagesToInstall.push('graphql@^16.8.1')
 
   return await installPackages({ packageManager, packagesToInstall, projectDir })

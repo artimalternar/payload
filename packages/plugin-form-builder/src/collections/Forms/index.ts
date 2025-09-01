@@ -1,6 +1,6 @@
-import type { Block, CollectionConfig, Field } from 'payload'
+import type { Block, CollectionConfig, Field } from '@altenar/payload'
 
-import { deepMergeWithSourceArrays } from 'payload'
+import { deepMergeWithSourceArrays } from '@altenar/payload'
 
 import type { FormBuilderPluginConfig } from '../../types.js'
 

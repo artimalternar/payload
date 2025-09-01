@@ -1,5 +1,5 @@
 import path from 'path'
-import { getFileByPath, type Payload } from 'payload'
+import { getFileByPath, type Payload } from '@altenar/payload'
 import { fileURLToPath } from 'url'
 
 import type { DraftPost } from './payload-types.js'

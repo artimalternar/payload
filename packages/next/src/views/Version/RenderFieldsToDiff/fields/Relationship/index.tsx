@@ -3,10 +3,10 @@ import type {
   RelationshipField,
   RelationshipFieldDiffServerComponent,
   TypeWithID,
-} from 'payload'
+} from '@altenar/payload'
 
-import { getTranslation, type I18nClient } from '@payloadcms/translations'
-import { FieldDiffContainer, getHTMLDiffComponents } from '@payloadcms/ui/rsc'
+import { getTranslation, type I18nClient } from '@altenar-payloadcms/translations'
+import { FieldDiffContainer, getHTMLDiffComponents } from '@altenar-payloadcms/ui/rsc'
 
 import './index.scss'
 

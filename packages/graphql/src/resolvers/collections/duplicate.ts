@@ -1,6 +1,6 @@
-import type { Collection, CollectionSlug, DataFromCollectionSlug, PayloadRequest } from 'payload'
+import type { Collection, CollectionSlug, DataFromCollectionSlug, PayloadRequest } from '@altenar/payload'
 
-import { duplicateOperation, isolateObjectProperty } from 'payload'
+import { duplicateOperation, isolateObjectProperty } from '@altenar/payload'
 
 import type { Context } from '../types.js'
 

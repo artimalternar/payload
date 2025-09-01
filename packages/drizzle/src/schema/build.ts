@@ -1,6 +1,6 @@
-import type { FlattenedField, SanitizedCompoundIndex } from 'payload'
+import type { FlattenedField, SanitizedCompoundIndex } from '@altenar/payload'
 
-import { InvalidConfiguration } from 'payload'
+import { InvalidConfiguration } from '@altenar/payload'
 import toSnakeCase from 'to-snake-case'
 
 import type {

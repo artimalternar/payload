@@ -1,8 +1,8 @@
 'use client'
 
-import type { OptionObject } from 'payload'
+import type { OptionObject } from '@altenar/payload'
 
-import { toast, useAuth, useConfig } from '@payloadcms/ui'
+import { toast, useAuth, useConfig } from '@altenar-payloadcms/ui'
 import { useRouter } from 'next/navigation.js'
 import React, { createContext } from 'react'
 

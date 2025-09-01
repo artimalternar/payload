@@ -14,8 +14,8 @@ import {
   type SelectMode,
   type SelectType,
   type Where,
-} from 'payload'
-import { fieldIsVirtual, fieldShouldBeLocalized } from 'payload/shared'
+} from '@altenar/payload'
+import { fieldIsVirtual, fieldShouldBeLocalized } from '@altenar/payload/shared'
 import toSnakeCase from 'to-snake-case'
 
 import type { BuildQueryJoinAliases, DrizzleAdapter } from '../types.js'

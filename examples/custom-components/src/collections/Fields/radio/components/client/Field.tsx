@@ -1,7 +1,7 @@
 'use client'
-import type { RadioFieldClientComponent } from 'payload'
+import type { RadioFieldClientComponent } from '@altenar/payload'
 
-import { RadioGroupField } from '@payloadcms/ui'
+import { RadioGroupField } from '@altenar-payloadcms/ui'
 import React from 'react'
 
 export const CustomRadioFieldClient: RadioFieldClientComponent = (props) => {

@@ -1,6 +1,6 @@
-import type { FieldHook, Where } from 'payload'
+import type { FieldHook, Where } from '@altenar/payload'
 
-import { ValidationError } from 'payload'
+import { ValidationError } from '@altenar/payload'
 
 import { getUserTenantIDs } from '../../../utilities/getUserTenantIDs'
 import { extractID } from '@/utilities/extractID'

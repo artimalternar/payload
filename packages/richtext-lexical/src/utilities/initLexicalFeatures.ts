@@ -1,7 +1,7 @@
-import type { I18nClient } from '@payloadcms/translations'
+import type { I18nClient } from '@altenar-payloadcms/translations'
 
-import { type ClientFieldSchemaMap, type FieldSchemaMap, type Payload } from 'payload'
-import { getFromImportMap } from 'payload/shared'
+import { type ClientFieldSchemaMap, type FieldSchemaMap, type Payload } from '@altenar/payload'
+import { getFromImportMap } from '@altenar/payload/shared'
 
 import type { FeatureProviderProviderClient } from '../features/typesClient.js'
 import type { SanitizedServerEditorConfig } from '../lexical/config/types.js'

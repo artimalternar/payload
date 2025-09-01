@@ -1,4 +1,4 @@
-import type { FlattenedField, Payload } from 'payload'
+import type { FlattenedField, Payload } from '@altenar/payload'
 
 import toSnakeCase from 'to-snake-case'
 

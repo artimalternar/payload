@@ -6,9 +6,9 @@ import type {
   ClientConfig,
   ClientField,
   VersionField,
-} from 'payload'
+} from '@altenar/payload'
 
-import { getUniqueListBy } from 'payload/shared'
+import { getUniqueListBy } from '@altenar/payload/shared'
 
 /**
  * Get the fields for a row in an iterable field for comparison.

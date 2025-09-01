@@ -15,11 +15,11 @@
     "start": "cross-env NODE_OPTIONS=--no-deprecation next start"
   },
   "dependencies": {
-    "@payloadcms/db-mongodb": "latest",
-    "@payloadcms/email-nodemailer": "latest",
-    "@payloadcms/next": "latest",
-    "@payloadcms/richtext-lexical": "latest",
-    "@payloadcms/ui": "latest",
+    "@altenar-payloadcms/db-mongodb": "latest",
+    "@altenar-payloadcms/email-nodemailer": "latest",
+    "@altenar-payloadcms/next": "latest",
+    "@altenar-payloadcms/richtext-lexical": "latest",
+    "@altenar-payloadcms/ui": "latest",
     "cross-env": "^7.0.3",
     "dotenv": "^8.2.0",
     "ejs": "3.1.10",
@@ -31,7 +31,7 @@
     "react-dom": "19.0.0"
   },
   "devDependencies": {
-    "@payloadcms/graphql": "latest",
+    "@altenar-payloadcms/graphql": "latest",
     "@swc/core": "^1.6.13",
     "@types/ejs": "^3.1.5",
     "@types/react": "19.0.1",

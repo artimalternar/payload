@@ -1,4 +1,4 @@
-import type { Payload } from 'payload'
+import type { Payload } from '@altenar/payload'
 
 import * as AWS from '@aws-sdk/client-s3'
 import path from 'path'
@@ -16,7 +16,7 @@ let restClient: NextRESTClient
 
 let payload: Payload
 
-describe('@payloadcms/storage-s3', () => {
+describe('@altenar-payloadcms/storage-s3', () => {
   let TEST_BUCKET: string
   let client: AWS.S3Client
 

@@ -11,7 +11,7 @@ Global Hooks are [Hooks](./overview) that run on [Global](../configuration/globa
 To add Hooks to a Global, use the `hooks` property in your [Global Config](../configuration/globals):
 
 ```ts
-import type { GlobalConfig } from 'payload'
+import type { GlobalConfig } from '@altenar/payload'
 
 export const GlobalWithHooks: GlobalConfig = {
   // ...
@@ -32,7 +32,7 @@ export const GlobalWithHooks: GlobalConfig = {
 All Global Hooks accept an array of [synchronous or asynchronous functions](./overview#async-vs-synchronous). Each Global Hook receives specific arguments based on its own type, and has the ability to modify specific outputs.
 
 ```ts
-import type { GlobalConfig } from 'payload';
+import type { GlobalConfig } from '@altenar/payload';
 
 const GlobalWithHooks: GlobalConfig = {
   // ...
@@ -59,7 +59,7 @@ Please do note that this does not run before client-side validation. If you rend
 3. `validate` runs on the server
 
 ```ts
-import type { GlobalBeforeValidateHook } from 'payload'
+import type { GlobalBeforeValidateHook } from '@altenar/payload'
 
 const beforeValidateHook: GlobalBeforeValidateHook = async ({
   data,
@@ -85,7 +85,7 @@ The following arguments are provided to the `beforeValidate` hook:
 Immediately following validation, `beforeChange` hooks will run within the `update` operation. At this stage, you can be confident that the data that will be saved to the document is valid in accordance to your field validations. You can optionally modify the shape of data to be saved.
 
 ```ts
-import type { GlobalBeforeChangeHook } from 'payload'
+import type { GlobalBeforeChangeHook } from '@altenar/payload'
 
 const beforeChangeHook: GlobalBeforeChangeHook = async ({
   data,
@@ -111,7 +111,7 @@ The following arguments are provided to the `beforeChange` hook:
 After a global is updated, the `afterChange` hook runs. Use this hook to purge caches of your applications, sync site data to CRMs, and more.
 
 ```ts
-import type { GlobalAfterChangeHook } from 'payload'
+import type { GlobalAfterChangeHook } from '@altenar/payload'
 
 const afterChangeHook: GlobalAfterChangeHook = async ({
   doc,
@@ -138,7 +138,7 @@ The following arguments are provided to the `afterChange` hook:
 Runs before `findOne` global operation is transformed for output by `afterRead`. This hook fires before hidden fields are removed and before localized fields are flattened into the requested locale. Using this Hook will provide you with all locales and all hidden fields via the `doc` argument.
 
 ```ts
-import type { GlobalBeforeReadHook } from 'payload'
+import type { GlobalBeforeReadHook } from '@altenar/payload'
 
 const beforeReadHook: GlobalBeforeReadHook = async ({
   doc,
@@ -160,7 +160,7 @@ The following arguments are provided to the `beforeRead` hook:
 Runs as the last step before a global is returned. Flattens locales, hides protected fields, and removes fields that users do not have access to.
 
 ```ts
-import type { GlobalAfterReadHook } from 'payload'
+import type { GlobalAfterReadHook } from '@altenar/payload'
 
 const afterReadHook: GlobalAfterReadHook = async ({
   doc,
@@ -191,5 +191,5 @@ import type {
   GlobalAfterChangeHook,
   GlobalBeforeReadHook,
   GlobalAfterReadHook,
-} from 'payload'
+} from '@altenar/payload'
 ```

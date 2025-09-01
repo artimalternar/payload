@@ -2,8 +2,8 @@
 import type { ElementFormatType } from 'lexical'
 
 import { useLexicalComposerContext } from '@lexical/react/LexicalComposerContext.js'
-import { getTranslation } from '@payloadcms/translations'
-import { Button, useConfig, usePayloadAPI, useTranslation } from '@payloadcms/ui'
+import { getTranslation } from '@altenar-payloadcms/translations'
+import { Button, useConfig, usePayloadAPI, useTranslation } from '@altenar-payloadcms/ui'
 import { $getNodeByKey } from 'lexical'
 import React, { useCallback, useReducer, useRef, useState } from 'react'
 

@@ -1,6 +1,6 @@
 'use client'
 
-import type { PublishButtonClientProps } from 'payload'
+import type { PublishButtonClientProps } from '@altenar/payload'
 
 import { useModal } from '@faceless-ui/modal'
 import * as qs from 'qs-esm'

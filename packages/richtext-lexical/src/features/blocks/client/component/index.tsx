@@ -19,22 +19,22 @@ import {
   useFormSubmitted,
   useServerFunctions,
   useTranslation,
-} from '@payloadcms/ui'
-import { abortAndIgnore } from '@payloadcms/ui/shared'
-import { deepCopyObjectSimpleWithoutReactComponents, reduceFieldsToValues } from 'payload/shared'
+} from '@altenar-payloadcms/ui'
+import { abortAndIgnore } from '@altenar-payloadcms/ui/shared'
+import { deepCopyObjectSimpleWithoutReactComponents, reduceFieldsToValues } from '@altenar/payload/shared'
 import React, { useCallback, useEffect, useMemo, useRef } from 'react'
 
 const baseClass = 'lexical-block'
 
 import { useLexicalComposerContext } from '@lexical/react/LexicalComposerContext'
-import { getTranslation } from '@payloadcms/translations'
+import { getTranslation } from '@altenar-payloadcms/translations'
 import { $getNodeByKey } from 'lexical'
 import {
   type BlocksFieldClient,
   type ClientBlock,
   type CollapsedPreferences,
   type FormState,
-} from 'payload'
+} from '@altenar/payload'
 import { v4 as uuid } from 'uuid'
 
 import type { BlockFields } from '../../server/nodes/BlocksNode.js'

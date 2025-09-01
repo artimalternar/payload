@@ -1,5 +1,5 @@
 'use client'
-import type { FormState } from 'payload'
+import type { FormState } from '@altenar/payload'
 
 import {
   Form,
@@ -9,9 +9,9 @@ import {
   useDocumentInfo,
   useServerFunctions,
   useTranslation,
-} from '@payloadcms/ui'
-import { abortAndIgnore } from '@payloadcms/ui/shared'
-import { deepCopyObjectSimpleWithoutReactComponents } from 'payload/shared'
+} from '@altenar-payloadcms/ui'
+import { abortAndIgnore } from '@altenar-payloadcms/ui/shared'
+import { deepCopyObjectSimpleWithoutReactComponents } from '@altenar/payload/shared'
 import React, { useCallback, useEffect, useRef, useState } from 'react'
 import { v4 as uuid } from 'uuid'
 

@@ -1,4 +1,4 @@
-import type { NumberField } from 'payload'
+import type { NumberField } from '@altenar/payload'
 
 type Args = {
   field: NumberField

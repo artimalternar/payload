@@ -1,4 +1,4 @@
-import { APIError } from 'payload'
+import { APIError } from '@altenar/payload'
 
 export const subscriptionDeleted = async (args) => {
   const {

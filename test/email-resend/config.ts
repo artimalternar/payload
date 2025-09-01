@@ -2,7 +2,7 @@ import { fileURLToPath } from 'node:url'
 import path from 'path'
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
-import { resendAdapter } from '@payloadcms/email-resend'
+import { resendAdapter } from '@altenar-payloadcms/email-resend'
 
 import { buildConfigWithDefaults } from '../buildConfigWithDefaults.js'
 import { devUser } from '../credentials.js'
@@ -19,7 +19,7 @@ export default buildConfigWithDefaults({
   // See email-resend README for more information
   email: resendAdapter({
     apiKey: process.env.RESEND_API_KEY || '',
-    defaultFromAddress: 'dev@payloadcms.com',
+    defaultFromAddress: 'payloadcms-dev@altenar.com',
     defaultFromName: 'Payload CMS',
   }),
   onInit: async (payload) => {
@@ -34,7 +34,7 @@ export default buildConfigWithDefaults({
     const email = await payload.sendEmail({
       subject: 'This was sent on init',
       text: 'This is my message body',
-      to: 'dev@payloadcms.com',
+      to: 'payloadcms-dev@altenar.com',
     })
 
     payload.logger.info({ email, msg: 'Email sent' })
